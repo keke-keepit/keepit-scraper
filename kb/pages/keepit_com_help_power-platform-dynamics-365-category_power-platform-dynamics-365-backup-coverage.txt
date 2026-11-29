@@ -1,12 +1,11 @@
 Source URL: https://www.keepit.com/help/power-platform-dynamics-365-category/power-platform-dynamics-365-backup-coverage/
 Content type: Web page
-Last modified: 2026-07-04T00:35:54+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-27T15:40:12+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
 Power Platform / Dynamics 365 backup coverage
-The table below shows the detailed backup and restore coverage for Microsoft Power Platform and Dynamics 365 data.
 The table below shows the detailed backup and restore coverage for Microsoft Power Platform and Dynamics 365 data.
 The following entities are not supported due to API limitations.
 Standard entities exceptions

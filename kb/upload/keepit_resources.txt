@@ -1,5 +1,5 @@
 KEEPIT KNOWLEDGE BASE — RESOURCES
-Generated: 2026-11-22
+Generated: 2026-11-29
 Pages: 97
 ============================================================
 
@@ -444,8 +444,8 @@ Keepit has the solution. With true third-party cloud backup, Keepit offers you i
 
 Source URL: https://www.keepit.com/resources/events/
 Content type: Web page
-Last modified: 2026-11-10T21:08:59+01:00
-Retrieved: 2026-11-15
+Last modified: 2026-11-25T11:20:32+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
@@ -455,9 +455,9 @@ Keepit: The amplified case for data sovereignty in the age of AI
 Date and Time: November 11 at 11:30 a.m. (CET) Room: 117 Session code: SPS53
 Data integrity is the precondition for trustworthy AI. When the data feeding your AI is incomplete or detached from its origin, the outputs carry that uncertainty. That integrity depends on sovereignty — the ability to access, recover, and verify your data independently. Leave this session with a practical framework for evaluating true recoverability, and a stronger sense of why sovereignty, governance, and AI strategy are inseparable.
 You will leave this session with:
-A clearer understanding of why data sovereignty is foundational to a trustworthy single point of truth
-A framework for evaluating whether your organization can truly access and recover its data independently of the platforms it runs on
-Practical insight into how SaaS environments quietly erode data control — and what the accountability gap looks like in practice
+- A clearer understanding of why data sovereignty is foundational to a trustworthy single point of truth
+- A framework for evaluating whether your organization can truly access and recover its data independently of the platforms it runs on
+- Practical insight into how SaaS environments quietly erode data control — and what the accountability gap looks like in practice
 Kim Larsen, Group Chief Information Security Officer (CISO), Keepit
 Europe
 November 16-17, 2026 | London, UKGartner IT Infrastructure, Operations & Cloud Strategies Conference 2026
@@ -469,18 +469,18 @@ Date and Time: November 16 at 12:00 p.m. (GMT)
 Room: Maritime Suite 25 Session code: SPS1
 As organizations depend more on SaaS and AI, data sovereignty is no longer just about where data resides, but who controls it. I&O leaders will learn how to assess their ability to access, verify, and recover critical data independently. Drawing on real-world resilience experience, this session explores how independent recoverability can reduce cloud dependency, strengthen operational resilience, and support an AI-driven future.
 You will leave this session with:
-Why data sovereignty increasingly means control and recoverability, not just residency.
-How SaaS and AI dependencies are changing the operational risk landscape.
-How to test whether your organization can independently access and recover critical data.
+- Why data sovereignty increasingly means control and recoverability, not just residency.
+- How SaaS and AI dependencies are changing the operational risk landscape.
+- How to test whether your organization can independently access and recover critical data.
 Kim Larsen, Group CISO at Keepit
 Keepit: Data Sovereignty in Practice â SaaS Recovery Scenarios for the AI Era
 Date and Time: November 17 at 1:30 p.m. (GMT)
 Room: Theatre 3 Session code: TH30
 As AI increases our reliance on SaaS data, what happens when that data is deleted, compromised, or unavailable? This session walks through practical SaaS recovery scenarios and the operational decisions behind them. See how independent access, verified recovery, and a trusted copy of critical data can help I&O teams protect the data AI depends on, reduce recovery risk, and strengthen operational resilience.
 Takeaways
-See three SaaS recovery scenarios where AI and growing SaaS dependency challenge common recovery assumptions.
-Understand what independent recovery requires when critical data is deleted, compromised, or unavailable.
-Learn how to test recoverability and identify gaps before they impact SaaS operations and AI initiatives.
+- See three SaaS recovery scenarios where AI and growing SaaS dependency challenge common recovery assumptions.
+- Understand what independent recovery requires when critical data is deleted, compromised, or unavailable.
+- Learn how to test recoverability and identify gaps before they impact SaaS operations and AI initiatives.
 Cyber Security Festival is Denmark's cybersecurity event, hosted by Computerworld and TDC Erhverv. On Nov. 18-19 at TAP1 in Copenhagen, it brings together more than 80 speakers and 1,800-plus IT security professionals from public and private organizations for two days of sessions on threat intelligence, AI-driven attacks, cloud security, compliance (NIS2, the AI Act, CRA), and operational resilience.
 Keepit is there among the leading vendors. Catch Morten Aagaard, information security analyst at Keepit, on stage unpacking what real SaaS outages expose about hyperscaler dependence, and swing by booth 2 to talk SaaS data protection and independent backup.
 When the cloud goes dark — resilience lessons from the field
@@ -488,7 +488,7 @@ Date and Time: November 18 at 10:55–11:15 Location: Blue Stage (Blå Scene)
 Hybrid threats don't announce themselves. They combine cyberattacks, infrastructure sabotage, and geopolitical pressure — and cloud services are a primary target. In this session, Morten Aagaard walks through real-world scenarios where SaaS availability fails and what that exposes for organizations built on hyperscaler infrastructure.
 The session makes the case for keeping backup data outside the platforms it protects, in a location where data residency meets the regulatory requirements that apply to your organization. For European organizations, that means solutions built for European sovereignty requirements — not adapted from global hyperscaler stacks.
 Attendees will leave with a clearer picture of where single-vendor dependencies create blind spots, why data sovereignty is a resilience issue as much as a compliance one, and how independent cloud backup changes the recovery equation when primary access is lost.
-AI is a high-stakes game. You can’t control every risk it brings, but you can make sure you always have the power to undo it. Meet our team at the Keepit booth to see how an independent, always-recoverable source of known-good data turns AI from a gamble into a confident move.
+AI is a high-stakes game. You can’t control every risk it brings, but you can make sure you always have the power to undo it. Meet our team at booth #334 to see how an independent, always-recoverable source of known-good data turns AI from a gamble into a confident move.
 Use LSC45EDC to save $450 on a full conference pass here.
 Keepit: Beyond SaaS Backup â Building Recovery Readiness with Quanta Services
 December 9 | 2:45 - 3:15 p.m. (PST)
@@ -496,9 +496,9 @@ Room: Murano 3301A
 Session Code: SPS39
 When identity is compromised, how do you recover the SaaS environment it controls? Jon Shale, Director, Infrastructure & Operations at Quanta Services, and Michael Amsinck, CPTO at Keepit, discuss how Quanta approaches SaaS resilience across Entra ID, Microsoft 365, Salesforce, and code repositories. Learn how independent backup and restore testing protect critical operations against ransomware and how AI will shape the future of SaaS recovery.
 Takeaways
-Understand why identity recovery is critical to SaaS resilience.
-Learn how to prioritize protection across identity, collaboration, CRM, and code repositories.
-Explore how independent backups and restore testing strengthen operational recovery.
+- Understand why identity recovery is critical to SaaS resilience.
+- Learn how to prioritize protection across identity, collaboration, CRM, and code repositories.
+- Explore how independent backups and restore testing strengthen operational recovery.
 Jon Shale, Director, Infrastructure & Operations, Quanta Services
 
 ------------------------------------------------------------

@@ -1,11 +1,12 @@
 Source URL: https://www.keepit.com/help/microsoft-365-category/what-counts-as-a-seat-in-a-microsoft-365-connector/
 Content type: Web page
-Last modified: 2026-06-30T00:19:54+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-27T11:47:37+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
 What counts as a seat in a Microsoft 365 connector
+Important: This counting model applies to customers on legacy packages purchased before October 16, 2026. For customers who purchased packages after this date, see the new Microsoft 365 counting model.
 What is a seat
 At Keepit, we use "seat" as the metric to measure your consumption of our services. Each seat you purchase represents a licensed user or an item from your organization. These are products to which you can assign Keepit services.
 In our Microsoft 365 connector, we have four licensing areas (resources) where we count seats:
@@ -30,7 +31,6 @@ Additional information
 - Public Folders are not counted as seats.
 - If a shared mailbox is selected for backup and meets all the same requirements as a user, then it is counted as a seat.
 - An inactive user is treated the same as a deleted user. While it may still have a license, it won't be backed up or counted as a seat. 
- 
 Seats in SharePoint / Groups & Teams
 Requirements for a user to count as a seat
 Since it is not possible to directly select users, we look at which users actually have access to the resources we are backing up.

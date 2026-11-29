@@ -1,0 +1,31 @@
+Source URL: https://www.keepit.com/help/microsoft-365-category/what-counts-as-a-seat-in-a-microsoft-365-mailbox-and-onedrive-backup/
+Content type: Web page
+Last modified: 2026-11-27T11:47:39+01:00
+Retrieved: 2026-11-29
+
+============================================================
+
+What counts as a seat in a Microsoft 365 Mailbox and OneDrive backup
+This article explains how Microsoft 365 seats are counted for all customers on Core Continuity, Business Resilience, and Enterprise Resilience packages. A user counts as one seat, even if you back up both their Mailbox and OneDrive.
+What is a seat
+Keepit uses "seat" as the metric to measure your consumption of our services. Each seat you purchase represents a licensed user or item from your organization.
+For a full breakdown of which Microsoft 365 license corresponds to which Keepit seat type, see How Microsoft products are counted as Keepit seats.
+Requirements for a user to count as a seat
+Mailbox and OneDrive are counted separately but follow the same pattern. To qualify as a seat, all of the following must be true:
+- The user is selected for backup in the connector configuration, either directly or through a group.
+- The user is active.
+- The user has an assigned Microsoft 365 license with an appropriate plan enabled. This includes licenses such as Enterprise Mobility + Security E3, which may not include a mailbox but have the Exchange foundation in the product plan.
+- The user belongs to the tenant and is not a guest.
+If all of the above are met, the user counts as one seat for Mailbox or OneDrive respectively.
+How Mailbox and OneDrive seats combine
+Keepit counts each unique user as one seat, no matter how many data areas you back up for that user.
+- If a user has both Mailbox and OneDrive selected for backup, Keepit counts one seat.
+- If a user has only Mailbox selected, Keepit also counts one seat.
+Keepit doesn’t add the Mailbox and OneDrive counts together. Instead, the total seat count for your account is the higher of the two: the number of Mailbox seats or the number of OneDrive seats.
+Example: Your account has 100 users with Mailbox backup and 80 of those users also have OneDrive backup. Keepit counts 100 seats.
+Additional information
+- A seat automatically includes the backup of In-Place archives.
+- Public folders are not counted as seats.
+- If a shared mailbox is selected for backup and meets all the same requirements as a user, it counts as a seat.
+- An inactive user is treated the same as a deleted user. Even if the user still has a license, they won't be backed up or counted as a seat.
+Important: This counting model applies to customers who purchased packages after October 16, 2026. For customers who purchased legacy packages before this date, see the What counts as a seat in a Microsoft 365 connector.

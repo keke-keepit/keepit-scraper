@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — HELP
-Generated: 2026-11-22
-Pages: 380
+Generated: 2026-11-29
+Pages: 381
 ============================================================
 
 Source URL: https://www.keepit.com/help/
@@ -5080,8 +5080,8 @@ Note: Some fields retrieved from the Users endpoint come from the Autodesk Profi
 
 Source URL: https://www.keepit.com/help/autodesk-forma-category/create-an-autodesk-forma-connector/
 Content type: Web page
-Last modified: 2026-09-02T16:34:50+02:00
-Retrieved: 2026-09-06
+Last modified: 2026-11-23T12:13:51+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
@@ -5089,6 +5089,8 @@ Create an Autodesk Forma connector
 Requirements
 Before you begin, make sure you have:
 - Autodesk Platform Services (APS) activated on your Autodesk account. To acquire it, see Autodesk Platform Services on the Autodesk website.
+- A separate integration application for each Autodesk Hub you want to connect.
+Note: Each Autodesk Hub requires its own separate integration application. Do not reuse an integration application that is already assigned to another Hub. If you are connecting an additional Hub, create a new integration application for it first.
 The authorized user must also meet the following conditions:
 - Assigned the Hub Admin role.
 - Assigned to the project.
@@ -5110,7 +5112,7 @@ Part 2: Register Keepit in Autodesk Forma
 1. Sign in to your Autodesk Forma instance.
 2. Go to Hub Admin > Custom Integrations.
 3. Select Add custom integration. A dialog appears.
-4. In the Autodesk Platform Services Client ID field, enter the Client ID from Part 1, step 5.
+4. In the Autodesk Platform Services Client ID field, enter the Client ID created specifically for this Hub in Part 1, step 5.
 5. Enter a name for the integration in the Name field.
 6. (Optional) Enter a description in the Description field.
 7. Note the Hub ID shown in the dialog. You need it in Part 3. Then select Next.
@@ -17289,12 +17291,13 @@ File format
 
 Source URL: https://www.keepit.com/help/microsoft-365-category/what-counts-as-a-seat-in-a-microsoft-365-connector/
 Content type: Web page
-Last modified: 2026-06-30T00:19:54+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-27T11:47:37+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
 What counts as a seat in a Microsoft 365 connector
+Important: This counting model applies to customers on legacy packages purchased before October 16, 2026. For customers who purchased packages after this date, see the new Microsoft 365 counting model.
 What is a seat
 At Keepit, we use "seat" as the metric to measure your consumption of our services. Each seat you purchase represents a licensed user or an item from your organization. These are products to which you can assign Keepit services.
 In our Microsoft 365 connector, we have four licensing areas (resources) where we count seats:
@@ -17319,7 +17322,6 @@ Additional information
 - Public Folders are not counted as seats.
 - If a shared mailbox is selected for backup and meets all the same requirements as a user, then it is counted as a seat.
 - An inactive user is treated the same as a deleted user. While it may still have a license, it won't be backed up or counted as a seat. 
- 
 Seats in SharePoint / Groups & Teams
 Requirements for a user to count as a seat
 Since it is not possible to directly select users, we look at which users actually have access to the resources we are backing up.
@@ -17346,6 +17348,40 @@ Global admin service accounts that are used to set up backups/create connectors 
 Subsites
 Since it is impossible to be a member of a subsite without being a member of the top-level site, there is no reason to count users of subsites.
 This means that we only count users of the top-level sites and ignore subsites.
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/help/microsoft-365-category/what-counts-as-a-seat-in-a-microsoft-365-mailbox-and-onedrive-backup/
+Content type: Web page
+Last modified: 2026-11-27T11:47:39+01:00
+Retrieved: 2026-11-29
+
+============================================================
+
+What counts as a seat in a Microsoft 365 Mailbox and OneDrive backup
+This article explains how Microsoft 365 seats are counted for all customers on Core Continuity, Business Resilience, and Enterprise Resilience packages. A user counts as one seat, even if you back up both their Mailbox and OneDrive.
+What is a seat
+Keepit uses "seat" as the metric to measure your consumption of our services. Each seat you purchase represents a licensed user or item from your organization.
+For a full breakdown of which Microsoft 365 license corresponds to which Keepit seat type, see How Microsoft products are counted as Keepit seats.
+Requirements for a user to count as a seat
+Mailbox and OneDrive are counted separately but follow the same pattern. To qualify as a seat, all of the following must be true:
+- The user is selected for backup in the connector configuration, either directly or through a group.
+- The user is active.
+- The user has an assigned Microsoft 365 license with an appropriate plan enabled. This includes licenses such as Enterprise Mobility + Security E3, which may not include a mailbox but have the Exchange foundation in the product plan.
+- The user belongs to the tenant and is not a guest.
+If all of the above are met, the user counts as one seat for Mailbox or OneDrive respectively.
+How Mailbox and OneDrive seats combine
+Keepit counts each unique user as one seat, no matter how many data areas you back up for that user.
+- If a user has both Mailbox and OneDrive selected for backup, Keepit counts one seat.
+- If a user has only Mailbox selected, Keepit also counts one seat.
+Keepit doesn’t add the Mailbox and OneDrive counts together. Instead, the total seat count for your account is the higher of the two: the number of Mailbox seats or the number of OneDrive seats.
+Example: Your account has 100 users with Mailbox backup and 80 of those users also have OneDrive backup. Keepit counts 100 seats.
+Additional information
+- A seat automatically includes the backup of In-Place archives.
+- Public folders are not counted as seats.
+- If a shared mailbox is selected for backup and meets all the same requirements as a user, it counts as a seat.
+- An inactive user is treated the same as a deleted user. Even if the user still has a license, they won't be backed up or counted as a seat.
+Important: This counting model applies to customers who purchased packages after October 16, 2026. For customers who purchased legacy packages before this date, see the What counts as a seat in a Microsoft 365 connector.
 
 ------------------------------------------------------------
 
@@ -22699,14 +22735,16 @@ Additional information
 
 Source URL: https://www.keepit.com/help/platform-category/sign-in-session-timeout/
 Content type: Web page
-Last modified: 2026-06-23T23:00:03+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-23T15:16:21+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
 Sign-in session timeout
-For your security, you will be automatically signed out after 15 minutes of inactivity. To keep your session active, interact with the page by moving your mouse, clicking a link, or refreshing it at least once every 15 minutes.
-If your session times out, you'll need to re-enter your password to sign back in. Once signed in, you can continue right where you left off.
+Keepit signs you out automatically after 15 minutes of inactivity. To keep your session active, interact with the page at least once every 15 minutes. For example, move your mouse, select a link, or refresh the page.
+If your session times out, sign in again. Where you land depends on how you sign in:
+- If you sign in with a password, Keepit returns you to the page you were on when the session timed out.
+- If you sign in with SSO, Keepit opens the Dashboard after you return from your identity provider. Go to the page you were working on to continue.
 
 ------------------------------------------------------------
 
@@ -26520,13 +26558,12 @@ The Power Apps service User permission lets the connector export canvas app pack
 
 Source URL: https://www.keepit.com/help/power-platform-dynamics-365-category/power-platform-dynamics-365-backup-coverage/
 Content type: Web page
-Last modified: 2026-07-04T00:35:54+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-27T15:40:12+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
 Power Platform / Dynamics 365 backup coverage
-The table below shows the detailed backup and restore coverage for Microsoft Power Platform and Dynamics 365 data.
 The table below shows the detailed backup and restore coverage for Microsoft Power Platform and Dynamics 365 data.
 The following entities are not supported due to API limitations.
 Standard entities exceptions

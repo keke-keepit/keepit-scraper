@@ -1,5 +1,29 @@
 # Keepit KB Changelog
 
+## 2026-11-29
+
+Added (4):
+- https://www.keepit.com/blog/saas-disaster-recovery-maturity-ai/
+- https://www.keepit.com/customer-2026-test/
+- https://www.keepit.com/help/microsoft-365-category/what-counts-as-a-seat-in-a-microsoft-365-mailbox-and-onedrive-backup/
+- https://www.keepit.com/new-customer-stories-overview/
+
+Removed (1):
+- https://www.keepit.com/customers/keskisuomalainen/
+
+Modified (11):
+- https://www.keepit.com/blog/disaster-recovery-maturity-framework/
+- https://www.keepit.com/help/autodesk-forma-category/create-an-autodesk-forma-connector/
+- https://www.keepit.com/help/microsoft-365-category/what-counts-as-a-seat-in-a-microsoft-365-connector/
+- https://www.keepit.com/help/platform-category/sign-in-session-timeout/
+- https://www.keepit.com/help/power-platform-dynamics-365-category/power-platform-dynamics-365-backup-coverage/
+- https://www.keepit.com/partners/managed-service-providers/
+- https://www.keepit.com/resources/events/
+- https://www.keepit.com/services/backup-azure-devops/
+- https://www.keepit.com/services/backup-jira-confluence/
+- https://www.keepit.com/services/backup-salesforce/
+- https://www.keepit.com/blog/cada-sovereign-cloud-recovery/
+
 ## 2026-11-22
 
 Added (4):

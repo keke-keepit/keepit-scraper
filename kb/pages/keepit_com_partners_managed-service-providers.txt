@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/partners/managed-service-providers/
 Content type: Web page
-Last modified: 2026-10-12T17:53:28+02:00
-Retrieved: 2026-10-18
+Last modified: 2026-10-12T18:18:49+02:00
+Retrieved: 2026-11-29
 
 ============================================================
 
@@ -19,12 +19,6 @@ Predictable profitability for recurring revenue
 Flat pricing. Unlimited storage. Flexible long-term retention options. Unlimited restores. Unlimited profit potential.
 Regional data sovereignty and support for MSPs
 Choose where customer data is stored, with direct access to every version, regional support, and no hyperscaler lock-in.
-Read IF Blueprint partner story 
-We don’t see a need to offer our clients any other solution - nothing beats Keepit quite frankly.
-Read IT Relation partner story 
-Keepit’s solution allows us to easily administer many customers, making our job easy all while ensuring a great customer journey.
-Read Quorum partner story 
-Keepit's support offering truly exceeds the standard. Their support team really goes the extra miles and genuinely cares for our needs.
 Keepit gives you control
 USA
 Canada
@@ -45,4 +39,17 @@ Flat per-seat pricing with unlimited storage and no surprise fees.
 Built for compliance 
 ISO-certified with GDPR and NIS2 support and full audit logs. 
 Powerful Architecture 
-Fully automated for modern cloud environments
+Fully automated for modern cloud environments  
+Grow with an award-winning solution
+Frequently asked questions
+The best backup software for a multi-tenant MSP environment should provide centralized management across customers, predictable pricing, broad SaaS application coverage, and flexible data-location options. MSPs should also look for immutable backup, fast recovery, and automation that reduces administrative overhead.
+Keepit’s Partner Management Console gives MSPs a unified view of all customers, making it easier to manage multiple client environments from one platform. Keepit supports Microsoft 365, Entra ID, Google Workspace, Salesforce, Jira, Okta, and other SaaS applications, helping MSPs reduce the need to manage separate backup tools for different applications.
+Keepit uses flat per-seat pricing with flexible storage, retention, and restores, helping MSPs build predictable recurring revenue without surprise backup fees. MSPs can also choose where each customer's data is stored, with regional data options and no hyperscaler lock-in.
+Keepit provides immutable backups designed to prevent data from being changed, deleted, or tampered with, as well as federated search and recovery capabilities. Its data centers run on Keepit's own hardware and are managed by Keepit, with locations including the USA, Canada, Australia, UK, Denmark, Germany, and Switzerland.
+MSPs need backup that supports many clients with clear separation, predictable per-user pricing, simple onboarding, and consistent restore procedures across tenants. The platform should let technicians protect many customer tenants, restore individual items quickly, and report on protection status.
+Keepit is designed for managed service providers and partners through the Keepit Partner Network, with multi-tenant management, independent immutable storage and granular restore. One example is ITS Zug, which simplified multi-tenant Microsoft 365 backup with Keepit. MSPs can review partner options and program details on the Keepit managed service providers page.
+Rather than relying on a single recommendation, MSPs should assess managed backup providers against reliability criteria: independent and immutable storage, proven restore performance, multi-tenant administration, transparent system status, responsive support, partner program terms, and certifications such as ISO/IEC 27001. Ask each provider for references from MSPs with a similar client mix, and run a pilot that includes a restore for a client tenant.
+Keepit is one option for MSPs. It offers a partner program through the Keepit Partner Network, holds ISO/IEC 27001 certification, and publishes system status at status.keepit.com.
+Cloud backup is the storage and software that copies data to a cloud environment. Managed backup adds an operator who runs, monitors, and restores the backups on your behalf, usually under a service-level agreement (SLA). Many organizations combine the two: they use cloud backup technology and have a managed service provider handle daily operations, monitoring, and restore requests.
+For SaaS data, backup placement varies. Some copies sit outside the application vendor’s infrastructure, while others remain within the same cloud environment as production. Where the copy is stored determines how well it survives a provider-side incident, so check this when you evaluate options.
+Keepit offers SaaS cloud backup that can be delivered directly or through managed service providers and value added resellers in the Keepit Partner Network. Whichever model you choose, confirm who is responsible for monitoring, restore testing, and incident response.

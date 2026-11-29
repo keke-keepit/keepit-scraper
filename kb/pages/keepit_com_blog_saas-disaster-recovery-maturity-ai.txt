@@ -1,0 +1,47 @@
+Source URL: https://www.keepit.com/blog/saas-disaster-recovery-maturity-ai/
+Content type: Web page
+Last modified: 2026-11-27T10:18:31+01:00
+Retrieved: 2026-11-29
+
+============================================================
+
+From firefighting to foresight: A SaaS DR maturity framework for the AI era
+Almost every business with more than a handful of people has a fire extinguisher. Ideally, somebody knows where it is, how it works, and whether it’s past its expiration date. Ideally. In plenty of organizations, it’s mostly a comforting thought: “There’s one under the sink. Probably.”
+Larger organizations run fire drills. They have procedures to make sure nobody gets left in the building, and someone actually owns fire safety. This isn’t because they’re planning on a fire. They’ve just decided they don’t want to improvise if one starts.
+The distance between “we have backup” and “we can recover” looks a lot like the distance between that possibly imaginary extinguisher and a fire drill. That’s why we built a disaster recovery maturity framework specifically for SaaS. Established frameworks for disaster recovery and business continuity exist, but none of them deal with the realities of SaaS, where the provider runs the service and you’re still responsible for your data.
+The framework describes five stages of maturity, from “Reactive” to “Managed,” with the characteristics that mark each stage and small, concrete steps for moving to the next one. It isn’t tied to any vendor or application, and it’s built on what we’ve seen in real customer environments, not on how things look on paper.
+Since I introduced the framework last year, the thing that has changed most is AI. So this year, we updated the framework to account for it.
+What AI actually changes
+My colleague Jakob recently asked whether AI changes the fundamentals of security. His answer is no, but the stakes are higher. I agree, but I’ll approach the question from the recovery side.
+First, I have to admit some skepticism. Nearly every analyst conversation about AI comes with a warning that we’re all about to drown in data. Our own data doesn’t show that, at least not yet. Data volumes trend according to application usage; even the busiest AI users are not suddenly 10x-ing their data generation.
+What AI does change is who, or what, is touching your data. As I’ve written before, LLMs are like cats. You can train them and reward good behavior, but there’s still a nonzero chance they’ll do exactly what they feel like instead. Give an agent broad permissions across several systems, and a mistake may not stay in one place. AI also changes the pace of mistakes and attacks. A compromise or unwanted change can spread rapidly before anyone can step in to mitigate it.
+Four reasons recovery matters more now
+- Incidents are a when, not an if. Ransomware, AI-powered attackers who can find and exploit weaknesses faster, and outages at your hyperscaler or SaaS provider all have to be planned for. The business has to keep running through them and recover quickly afterward.
+- AI multiplies the risks you already have. More attack surface, faster exploitation, less predictable data growth, and more chances for something to delete or overwrite data it shouldn’t.
+- Agents act on business data. Resilience now includes telling an agent’s changes from a person’s and having reliable data to go back to when a change was wrong.
+- Regulators want proof, not policies. Residency, retention, and recoverability have to be demonstrated, not just documented.
+Four questions worth asking now
+- Is your backup data trustworthy enough to base decisions on? Being available isn’t enough. Your backup data has to be verifiable, governed, and immutable.
+- Are your AI agents’ configurations, and the models and skills they depend on, backed up and recoverable? If they’re becoming business infrastructure, they need the same recovery planning as everything else.
+- Do your production data and your backup depend on the same provider, region, or sub-processor chain? A second copy in the same place gives you redundancy, but it doesn’t give you independence.
+- Could your backup records show an auditor or an insurer how mature your practice actually is?
+Where AI shows up in the five stages
+The framework places an organization in one of five stages: “Reactive,” where every recovery is improvised; “Basic,” where small recoveries work but big ones are a gamble; “Structured,” where common recoveries are documented, tested, and staffed; “Proactive,” where gaps get found and fixed before they cause failures; and “Managed,” where disaster recovery is a core business function owned by leadership.
+Those stages haven’t changed, and AI doesn’t add a sixth. What this year’s update adds are new markers inside each stage that show where you really stand:
+- “Reactive”: Nobody knows whether backup storage can be reached with production credentials, or by an AI agent.
+- “Basic”: Backups may share credentials or a platform with production. Alerts exist, but nobody reviews them systematically.
+- “Structured”: Anomaly detection is on, and someone reads the alerts. Backup isolation has been verified, and it stays verified as agent use grows. Identity backup is in place, though identity testing usually lags.
+- “Proactive”: Identity systems are tested as often as productivity apps, and at least one recovery workflow runs end to end on its own, with people overseeing it rather than starting it.
+- “Managed”: Security and recovery are connected, so detecting a threat can start a recovery. At the frontier, the organization proves its data is sound before AI acts on it.
+Most organizations won’t land neatly on one stage, and that’s fine. Maturity isn’t a single number. I once talked with a 50,000-seat enterprise that had its on-premises disaster recovery squared away, right down to plans for a metro-wide power outage. When I asked about their SaaS recovery strategy, they told me, quite literally, that whoever yelled the most during an outage would probably get recovered first.
+It cuts the other way, too. The SaaS app that runs the digital signs in your lobby doesn’t need to reach “Structured.” Your ERP (enterprise resource planning) and collaboration platforms probably do though.
+Access during the outage, restore after it
+One new marker deserves its own mention. SaaS separates data from access, and the framework now measures both sides of that. Can people reach critical data while the service is down? And can you fully restore it, in the order the business needs, once the service is back? Those are different capabilities, and plenty of organizations are strong at one and weak at the other.
+Here’s a piece you can fix today for free: A very large industrial customer once told me their biggest ongoing disaster recovery problem was reaching people when email was down. You don’t need a product for that. You need a way to reach everyone who needs to know when you’re in a recovery, without using your primary collaboration tools. Maybe it’s time to bring back the good old paper phone book.
+Muscle memory beats good intentions
+Our Annual Data Report 2026 found two things that bear directly on this. Identity systems are tested only about a quarter as often as productivity systems, even though losing identity can block recovery of everything else. And high-profile global outages didn’t lead to more recovery testing.
+That second finding stuck with me. Resilience isn’t the ability to push a button and get your data back. You need that button, but it’s only the first step. Resilience is the repeated ability to recover, consistently, and it comes from muscle memory. We know the next big event is coming. We just don’t know what it’ll be or when.
+Start closest to where you are
+The framework works a bit like the pamphlets in a doctor’s waiting room. It isn’t there so you can diagnose yourself, it’s there to orient you so the conversation you have next is a better one.
+Start with whatever is closest to where you are and aim for improvement, not perfection. You don’t have to boil the ocean if all you’re trying to do is make a cup of coffee.
+Find out where your organization stands. Download the SaaS disaster recovery maturity framework.

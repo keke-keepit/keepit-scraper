@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/blog/cada-sovereign-cloud-recovery/
 Content type: Web page
-Last modified: 2026-10-15T09:11:05+02:00
-Retrieved: 2026-10-18
+Last modified: 2026-11-26T10:03:36+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
@@ -39,3 +39,4 @@ When a procurement or risk assessment asks where the data lives and who controls
 Restore from the copy using credentials and infrastructure that don’t depend on the primary service. If recovery requires the failed provider’s console or accounts, the copy isn’t independent, whatever its assurance level.
 If there’s one thing to take away: Control 
 CADA would give Europe a shared way to measure who controls its cloud, and that’s overdue. Use it, then ask the question the assurance levels leave to you: If this service had a bad day tomorrow, where would we recover from? Sovereignty tells you who can reach your data. Recoverability tells you whether you can get it back. The organizations that come through a disruption intact are the ones that have planned for both and have control over both.
+Want to learn more about the path to cloud sovereignty and how Keepit can help? Read our guide to understanding the EU Cloud Sovereignty Framework.

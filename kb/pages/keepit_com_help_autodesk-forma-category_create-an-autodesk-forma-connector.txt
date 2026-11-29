@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/help/autodesk-forma-category/create-an-autodesk-forma-connector/
 Content type: Web page
-Last modified: 2026-09-02T16:34:50+02:00
-Retrieved: 2026-09-06
+Last modified: 2026-11-23T12:13:51+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
@@ -9,6 +9,8 @@ Create an Autodesk Forma connector
 Requirements
 Before you begin, make sure you have:
 - Autodesk Platform Services (APS) activated on your Autodesk account. To acquire it, see Autodesk Platform Services on the Autodesk website.
+- A separate integration application for each Autodesk Hub you want to connect.
+Note: Each Autodesk Hub requires its own separate integration application. Do not reuse an integration application that is already assigned to another Hub. If you are connecting an additional Hub, create a new integration application for it first.
 The authorized user must also meet the following conditions:
 - Assigned the Hub Admin role.
 - Assigned to the project.
@@ -30,7 +32,7 @@ Part 2: Register Keepit in Autodesk Forma
 1. Sign in to your Autodesk Forma instance.
 2. Go to Hub Admin > Custom Integrations.
 3. Select Add custom integration. A dialog appears.
-4. In the Autodesk Platform Services Client ID field, enter the Client ID from Part 1, step 5.
+4. In the Autodesk Platform Services Client ID field, enter the Client ID created specifically for this Hub in Part 1, step 5.
 5. Enter a name for the integration in the Name field.
 6. (Optional) Enter a description in the Description field.
 7. Note the Hub ID shown in the dialog. You need it in Part 3. Then select Next.

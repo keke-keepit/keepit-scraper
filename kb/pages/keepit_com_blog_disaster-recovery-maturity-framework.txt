@@ -1,13 +1,12 @@
 Source URL: https://www.keepit.com/blog/disaster-recovery-maturity-framework/
 Content type: Web page
-Last modified: 2026-01-21T14:36:56+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-27T10:06:35+01:00
+Retrieved: 2026-11-29
 
 ============================================================
 
-Introducing a DR maturity framework for SaaS (part 1/6)
+Introducing a DR maturity framework for SaaS
 Why a maturity model for SaaS, why now, and how to tell where you are
-This six-part blog series introduces Keepit’s practical, vendor-neutral maturity framework for SaaS disaster recovery (DR). Built on more than 20 years of real-world experience, it helps you orient yourself to where you are today and what to improve next. This post sets the stage; each of the next five posts will focus on one maturity stage, with a real-world example, the common attributes at that stage, and the concrete steps that move an organization forward.
 Decades ago, the Carnegie Mellon Software Engineering Institute created what they called a Capability Maturity Model (CMM), a revolutionary attempt to establish the first standardized model of organizational maturity in software engineering. The SEI CMM helped organizations understand how mature their engineering processes were, along with steps on how to reach higher levels of software quality by increasing organizational maturity.
 There are no SaaS-specific models that focus on disaster recovery for SaaS applications. We recognize the value of a standardized and public model, so we decided to develop one — but why would SaaS data protection need a specific maturity model?
 What makes SaaS DR different
