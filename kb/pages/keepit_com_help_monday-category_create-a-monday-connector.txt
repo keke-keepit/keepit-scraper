@@ -1,14 +1,21 @@
 Source URL: https://www.keepit.com/help/monday-category/create-a-monday-connector/
 Content type: Web page
-Last modified: 2026-06-22T13:15:42+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-03T09:23:16+01:00
+Retrieved: 2026-12-06
 
 ============================================================
 
 Create a Monday connector
-Requirements
-We recommend creating a dedicated user with admin permissions in your monday.com account.
-These permissions ensure the user has the access needed to back up and restore data.
+Prerequisites
+- You have: a dedicated user with admin permissions in your monday.com account. This user needs the access required to back up and restore data.
+- For private and shareable boards: the user is a member of each board you want to protect. For details, see the next section.
+Private and shareable boards
+An admin role in monday.com doesn't grant access to private or shareable boards. Each board's subscriber list controls access, independent of account-level permissions.
+To back up and restore these boards, the account that the Keepit connector uses must be a member of each board. Without board-level membership, backup and restore fail with authorization errors, even if the account is an admin.
+Recommended setup
+Create a dedicated team in monday.com, for example, Backup Admins. Then assign this team as team_owner on every private or shareable board you want to protect.
+Team membership persists independently of individual users, so access isn't lost when people leave or change roles. A team is also easier to maintain than per-user access.
+Note: To assign the team as an owner of a private board, leave the Allow guests on this team checkbox cleared when you create the team.
 Create a connector
 Follow these steps to create a monday.com connector and set up your backup configuration.
 1. On the Connectors page, selectâ¯Add connectorâ¯>â¯Add monday.com Ñonnector.â¯

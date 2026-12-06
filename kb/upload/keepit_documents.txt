@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — DOCUMENTS (PDFs)
-Generated: 2026-11-29
-Documents: 185
+Generated: 2026-12-06
+Documents: 186
 ============================================================
 
 Source URL: https://cppa.ca.gov/regulations/pdf/ccpa_statute.pdf
@@ -17284,6 +17284,952 @@ recovery service.
 Keepit – Dedicated to SaaS data protection, 
 loved by customers.
 Visit: Keepit.com
+
+------------------------------------------------------------
+
+Source URL: https://lp.keepit.com/hubfs/content-assets/EN/Data-Sovereignty-in-a-Fast-Changing-World.pdf
+Content type: PDF document
+Title: unknown
+Pages: 27
+Retrieved: 2026-12-06
+
+============================================================
+
+Data Sovereignty 
+in a Fast-Changing 
+World
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+November 2026
+Simon Robinson | Chief Analyst, Storage
+This Omdia research and eBook was commissioned by Keepit
+and is distributed under license from TechTarget, Inc.
+
+Data Sovereignty in a Fast-Changing World
+2
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Research objectives
+Several factors, including the rapid adoption of AI, growing industry- and government-level data regulation, the growth of 
+public cloud, and rising geopolitical tensions, are combining to ensure that data sovereignty is now a critical conversation for 
+organizations worldwide, with potentially significant implications for both technology and broader business strategy. Simply 
+put, data sovereignty considerations are prompting IT and business decision makers globally to reevaluate where and how 
+they deploy and run both existing and new IT workloads and their associated data.  
+ 
+As these considerations become commonplace, it is more critical than ever to understand the dynamics behind data 
+sovereignty. What role does data sovereignty play in broader overall IT strategies? What considerations are involved in 
+ensuring data sovereignty initiatives are successful? What are the most significant challenges organizations are facing with 
+these initiatives? Are data sovereignty considerations driving changes in technology strategy and choices for technologies and 
+vendors? Who are the critical decision makers? 
+ 
+To gain further insights into these questions, Omdia surveyed 450 IT storage and data professionals in North America (US 
+and Canada), the United Kingdom, Germany, France, Spain, and Italy involved with or responsible for evaluating, purchasing, 
+managing, and building data sovereignty solutions in their organization.
+This study sought to: 
+Identify how organizations are prioritizing data 
+sovereignty based on their requirements.
+Understand the organizational strategies and frameworks 
+favored by organizations.
+Determine how attitudes around and approaches to 
+data sovereignty differ across geographic regions.
+Monitor the impact of data sovereignty on technology 
+and vendor decisions.
+
+Data Sovereignty in a Fast-Changing World
+3
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Key findings
+Data sovereignty is already a key 
+enterprise priority.
+Page 4
+Complexity and pace of change are key 
+challenges.
+Page 16
+Data sovereignty is impacting data locality 
+and supplier decisions.
+Page 20
+Data sovereignty is primarily about control.
+Page 8
+Data sovereignty is a team sport, but CIOs are 
+in the driving seat.
+Page 12
+
+Data Sovereignty in a Fast-Changing World
+4
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Data sovereignty is already a key enterprise 
+priority
+
+Data Sovereignty in a Fast-Changing World
+5
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Almost all respondents regard data sovereignty as critically or very important to their organizations, 
+underscoring the degree to which it has seized attention across all regions, verticals, and company 
+sizes. Only small variations are detected in relative importance; respondents in the UK (61%), Italy (60%), 
+and France (60%) are slightly more likely to designate it as critically important, versus North American 
+respondents at 54%. Further underscoring its strategic significance, more than a quarter of respondents 
+identify data sovereignty as the top priority for their organization. At a regional level, 36% of respondents in 
+Spain assign it with this level of priority, and 21% of respondents in North America do as well. With a further 
+62% of overall respondents noting that the importance of data sovereignty has significantly increased in the 
+past three years, it is clear that it is now an executive- and board-level consideration for many. 
+Data sovereignty is critical to most organizations
+Importance of data sovereignty to overall strategy.
+41%
+Very important
+410+590=
+57%
+Critically important
+570+430=
+1%
+Moderately important
+10+990=
+1%
+Somewhat important
+10+990=
+26%
+It is our top organizational priority
+260+740=
+Change in importance of data sovereignty to organizations 
+over the past three years.
+62%
+Significantly increased
+620+380=
+10%
+Somewhat increased
+100+900=
+2%
+Slightly increased
+20+980=
+
+Data Sovereignty in a Fast-Changing World
+6
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+85%
+of organizations agree 
+that data sovereignty 
+requirements will 
+become more 
+harmonized 
+internationally over 
+the coming years.
+Data sovereignty requirements have evolved significantly in recent years, and 80% do not expect this to slow down any 
+time soon; in fact, they indicate these requirements will become even more demanding. Despite this, a clear majority also 
+believe that the current fragmented nature of data sovereignty requirements will harmonize over the coming years, which 
+may help reduce the management burden over time. 
+A clear majority expect data sovereignty requirements to intensify over the 
+medium term
+Expectations for data sovereignty’s evolution over the next three to five years.
+47%
+Become moderately 
+more stringent
+1%
+Become much less stringent
+33%
+Become significantly more 
+stringent
+3%
+Become moderately less 
+stringent
+16%
+Remain relatively stable
+1%
+Too uncertain to predict
+470+530=
+10+990=
+330+670=
+30+970=
+160+840=
+10+990=
+6
+Back to Contents
+
+Data Sovereignty in a Fast-Changing World
+7
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Back to Contents
+Organizations appear to be matching the priority they are assigning to data sovereignty with commensurate infrastructure 
+spending that actually enables them to deliver against it, with 88% significantly or moderately increasing investment over 
+the next two years. This was highest for respondents in Spain (42%), though notably, 41% of North American respondents 
+are also planning significant increases, underscoring that this is a topic that now resonates globally.
+More than a third are significantly increasing data sovereignty infrastructure 
+investments
+Expected change to overall investment in data sovereignty-related infrastructure over the next two years.
+36+64+T
+36%
+Significantly increase 52+48+T
+52%
+Moderately increase 9+91+T
+9%
+Slightly increase 2+98+T
+2%
+Stay the same
+86%
+of organizations say 
+they have specific 
+budgets allocated for 
+data sovereignty-
+related infrastructure 
+purchases.
+7
+Back to Contents
+
+Data Sovereignty in a Fast-Changing World
+8
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Data sovereignty is primarily about control
+
+Data Sovereignty in a Fast-Changing World
+9
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+There is a broad consensus around how organizations are defining data sovereignty, with 45% indicating it is primarily about the ability to exercise control over data, including 
+where it is stored, who has access to it, and where it may be processed. In Spain, two-thirds of respondents made this selection.
+That said, more than half view the definition slightly differently, with many respondents prioritizing legal framework, geographic location, and compliance aspects. For instance, 
+22% of respondents in North America say it is primarily about processing data in specific geographic boundaries, versus 13% in the UK and just 6% in France. This highlights that 
+data sovereignty is an evolving topic around which there is no overall consensus; hence, implementations will vary widely across organizations and regions.
+Organizations see sovereignty as data control
+How organizations primarily define data sovereignty.
+45%
+6%
+Control over data including 
+storage location, access rights, 
+and processing jurisdiction
+Operational control, visibility, 
+and governance
+16%
+2%
+The legal framework governing 
+where data can be stored and 
+who can access it
+The ability to maintain data 
+independence from foreign 
+government access
+16%
+2%
+The requirement that data is 
+stored and processed within 
+specific geographic boundaries
+National control over data 
+generated within a country’s 
+borders
+12%
+Compliance with local data 
+protection and privacy regulations
+
+Data Sovereignty in a Fast-Changing World
+10
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+All factors
+Most important factor
+All important factors driving organizations’ focus on data sovereignty, including most important.
+With an average of 4.6 selections, it is clear that data sovereignty 
+strategies are being developed to fulfill multiple requirements. For 
+some, certain factors have been in effect for some time and span 
+general requirements, such as general risk mitigation and data 
+security, while others, such as the impact of AI and geopolitical 
+considerations, are much newer.
+However, compliance-related issues are the strongest driver overall, 
+with more than double the level of selections than the nearest 
+alternative. This is the case for every region except for France (16%), 
+where data breaches and cybersecurity concerns are the top driver 
+(18%). Geopolitical considerations appear to have less weight in the 
+UK, with just 24% of selections, versus 44% in France and 42% in each 
+of Germany, Spain, and even North America.
+A broad range of factors is driving the focus 
+on data sovereignty
+57%
+49%
+44%
+43%
+39%
+38%
+38%
+36%
+33%
+32%
+27%
+24%
+30%
+11%
+12%
+14%
+4%
+2%
+6%
+6%
+4%
+4%
+3%
+3%
+Regulatory compliance requirements (GDPR, CCPA, etc.)
+Data breach or cybersecurity concerns
+General risk mitigation and data security
+GenAI adoption, LLMs, and data-sharing ecosystems
+Geopolitical considerations (e.g., U.S. CLOUD Act)
+Digital sovereignty initiatives
+Industry-speciﬁc regulations
+Corporate governance and board directives
+Customer demands and expectations
+Government or public sector requirements
+National security concerns
+Competitive differentiation
+
+Data Sovereignty in a Fast-Changing World
+11
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+All components
+Most critical component
+All components of data sovereignty considered essential, including most critical.
+When asked how they are building their data sovereignty 
+capabilities, most are bringing multiple requirements together. 
+An average of 5.5 selections further highlights the broad and 
+diverse nature of this space. Understanding data ownership 
+and compliance with local laws and regulations top the list, but 
+additional factors are also key for many, with legal jurisdiction, 
+data protection and encryption, and physical data locations all 
+emerging as important. 
+The ability to enable control over data access and processing 
+is a priority for almost a quarter, with respondents in Germany 
+and Spain more likely to select this option, at 30% and 28% of 
+selections, respectively.
+Data sovereignty components are many 
+and varied
+60%
+56%
+55%
+53%
+53%
+47%
+46%
+44%
+37%
+35%
+35%
+33%
+23%
+8%
+13%
+8%
+10%
+5%
+9%
+8%
+3%
+4%
+4%
+4%
+Control over data access and processing
+Data ownership rights
+Compliance with local regulations
+Legal jurisdiction over data
+Encryption and data protection standards
+Physical data location or residency
+AI model governance
+Protection from foreign government surveillance and control
+Encryption key ownership
+AI inference location
+Operational control by local entities
+Use of local or national technology providers
+
+Data Sovereignty in a Fast-Changing World
+12
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Data sovereignty is a team sport, but CIOs are 
+in the driving seat
+
+Data Sovereignty in a Fast-Changing World
+13
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+IT leadership roles involved in data sovereignty decision making, including primary owner.
+Involvement with the IT function in data sovereignty decision making is broad, with strong representation from senior leadership across infrastructure, security, and AI, again 
+highlighting the strategic nature of the issue. There is some regional variation, with CISO involvement more prominent in France (72%) and infrastructure leaders more involved in 
+Spain (84%).
+When it comes to primary decision-making authority and accountability within IT around sovereignty, the CIO (or equivalent) is in the driving seat for almost half of respondents 
+overall, reaching a peak of 70% for respondents in France.
+CIOs are driving data sovereignty
+CIO or equivalent
+Head of data or software engineering
+660+340=
+380+620=
+490+510=
+50+950=
+66%
+38%
+49%
+5%
+Head of IT infrastructure or operations
+Head of IT support
+650+350=
+290+710=
+220+780=
+30+970=
+0+1000=
+65%
+29%
+22%
+3%
+0%
+CISO or equivalent
+Cloud leadership
+530+470=
+180+820=
+140+860=
+53%
+18%
+14%
+Chief AI officer (or equivalent)
+400+600=
+60+940=
+40%
+6%
+All roles
+Primary owner
+
+Data Sovereignty in a Fast-Changing World
+14
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Roles outside of IT leadership involved in data sovereignty decision making.
+Data sovereignty decision making extends well beyond the 
+boundaries of the IT department, with broad participation from 
+senior leadership across the business. Most notably, this is 
+from the executive leadership team, though participation from 
+GRC, privacy/data protection, and AI governance (and even legal 
+leadership) is high. 
+On average, respondents selected four options. This, again, 
+underscores that data sovereignty is far from a technology-only 
+issue, cutting across a range of factors with strategic security, 
+compliance, legal, and AI-related implications, as well as pure 
+technology.
+Broad participation in data sovereignty 
+decision making across the business
+48%
+41%
+40%
+38%
+36%
+32%
+24%
+22%
+20%
+20%
+19%
+16%
+2%
+Executive leadership or C-suite
+Chief data officer (or equivalent)
+Governance, compliance, risk leadership
+Privacy officer or data protection officer
+AI governance leadership
+Legal or general counsel
+Board of directors
+Business unit leaders
+Procurement and vendor management
+Platform engineering leadership
+Government relations and public policy
+Finance
+None (i.e., IT makes these decisions independently)
+
+Data Sovereignty in a Fast-Changing World
+15
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Part of broader digital sovereignty framework
+Dedicated data sovereignty governance 
+committee
+15+85+U
+32+68+U
+15%
+32%
+6+94+U
+24+76+U
+6%
+24%
+Part of our risk and compliance committee 
+structure
+Part of a broader data governance framework
+1+99+U
+21+79+U
+1%
+21%
+In development
+Dedicated AI governance committee
+Respondent organizations are broadly already well organized when it comes to formal governance frameworks and committees for data sovereignty issues.
+Almost a third have a dedicated data sovereignty governance committee, peaking at 42% for respondents in Spain, while almost a quarter incorporate sovereignty into 
+broader data governance frameworks. The use of dedicated AI governance committees for over a fifth of respondents is notable; this format is popular for around a quarter 
+of respondents in all regions aside from Germany (18%) and Spain (at just 6%), perhaps reflecting the relatively lower rate of AI adoption in the country.
+Range of approaches to managing sovereignty
+Organizations’ formal governance framework or committee specifically for data sovereignty.
+
+Data Sovereignty in a Fast-Changing World
+16
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Complexity and pace of change are key 
+challenges
+
+17
+Back to Contents
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Data Sovereignty in a Fast-Changing World
+All challenges
+Most important challenge
+Challenges encountered when managing data sovereignty requirements, including most significant challenge.
+40%
+40%
+37%
+36%
+35%
+32%
+32%
+31%
+29%
+26%
+24%
+23%
+19%
+18%
+18%
+22%
+16%
+10%
+14%
+10%
+7%
+10%
+9%
+9%
+Integration with existing infrastructure
+Keeping pace with changing requirements or regulations
+Balancing sovereignty with business agility
+Complexity of multi-jurisdictional requirements or regulations
+Cost of compliance
+Technical implementation difficulties
+Data mobility and accessibility constraints
+Vendor or cloud provider limitations
+Cross-functional alignment and coordination
+Limited internal expertise
+Lack of clear regulatory guidance
+Adding cross-border visibility
+Given the wide-ranging nature of data sovereignty, it 
+is no surprise that many organizations are struggling 
+with a range of issues when managing requirements; 
+it is clear that the dynamic and evolving nature of data 
+sovereignty, combined with the need to embed it into 
+existing processes and infrastructure, makes it a multi-
+faceted issue that will impact every organization slightly 
+differently.
+Though complexity of multi-jurisdictional requirements 
+is most frequently selected as the single most 
+significant challenge, this is closely followed by a 
+handful of additional challenges: integration, balancing 
+sovereignty with business agility, keeping pace with 
+changes, and cost. Leaders need to consider many of 
+these factors when formulating a strategy.
+Range of challenges in 
+managing data sovereignty 
+requirements
+
+Data Sovereignty in a Fast-Changing World
+18
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Types of data considered most difficult to bring into compliance with data sovereignty requirements.
+29%
+Data held by third parties, 
+partners, or suppliers
+15%
+Primary production data
+35%
+AI training data, prompts, 
+and model outputs
+16%
+Disaster recovery replicas  
+and secondary sites
+23%
+Backup and archive data
+15%
+Endpoint and edge data
+23%
+SaaS application data
+14%
+Log, telemetry, and 
+monitoring data
+18%
+Test, development, and 
+analytics copies
+1%
+Don’t know
+290+710=
+150+850=
+350+650=
+160+840=
+230+770=
+150+850=
+230+770=
+140+860=
+180+820=
+10+990=
+Though organizations are struggling with multiple data types when it comes to meeting data sovereignty 
+requirements, AI data stands out as the single largest culprit; this is not surprising given its nascent, quickly 
+evolving, and fast-growing nature. This is particularly high for respondents in North America (41%) and France 
+(40%).
+There are other regional variations. In Germany, for example, backup and SaaS data follow closely behind AI data; 
+in the UK and Spain, it is data held by third parties. This, again, highlights the sheer diversity of modern data 
+environments and the fact that sovereignty requirements can apply to some or all of it.
+AI data is driving the greatest data sovereignty compliance headaches
+85% 
+organizations agree that 
+AI is significantly impacting 
+the way they approach 
+data sovereignty.
+85+15+S
+
+Data Sovereignty in a Fast-Changing World
+19
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Organizations’ overall understanding of their data.
+Maturity and completeness of organizations’ approaches 
+to data classification.
+How big is the data classification gap? 
+A similar question asked two different ways reveals an interesting potential gap around organizations’ understanding of their data. 
+On one hand, almost every respondent says their overall understanding is good or excellent. But asked specifically about the 
+maturity and completeness of their approach to data classification—arguably a critical element in overall data understanding—and 
+only half say it is comprehensive. Almost half have partial, limited, or minimal processes in place, potentially exposing gaps in their 
+ability to achieve effective data sovereignty. There are also wide regional variations, with 58% of respondents in Spain selecting 
+comprehensive processes, versus just 34% in Italy.
+51%
+Comprehensive
+8%
+Limited
+39%
+Partial
+1%
+Minimal
+510+490=
+80+920=
+390+610=
+10+990=
+52%
+Good
+520+480=
+47%
+Excellent
+470+530=
+1%
+Poor
+10+990=
+
+Data Sovereignty in a Fast-Changing World
+20
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Data sovereignty is impacting data locality 
+and supplier decisions
+
+Data Sovereignty in a Fast-Changing World
+21
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Impact of data sovereignty on organizations’ future data storage distribution.
+Distribution of organizations’ data storage between locations.
+On-premises
+Regional, national, or industry-specific cloud 
+service provider
+320+680=
+200+800=
+290+710=
+220+780=
+32%
+20%
+29%
+22%
+Hyperscale public cloud (e.g., AWS, Google 
+Cloud, Microsoft Azure)
+Colocation facility operated by my 
+organization
+310+690=
+170+830=
+350+650=
+150+850=
+31%
+17%
+35%
+15%
+Today
+In 24 months
+62%
+4%
+Data sovereignty will have a significant 
+impact on my organization’s future 
+data storage distribution
+Data sovereignty will have a minor 
+impact on my organization’s 
+future data storage distribution
+34%
+1%
+Data sovereignty will have a moderate 
+impact on my organization’s future 
+data storage distribution
+Data sovereignty will have little or 
+no impact on my organization’s 
+future data storage distribution
+Most (96%) respondents say data sovereignty will have a moderate or significant impact on future data 
+distribution, suggesting large-scale movement of data is likely. However, actual plans around shifts in data 
+distribution are modest, with overall data location movement trending principally away from on-premises and 
+colocation and toward hyperscale and regional, national, or industry-specific clouds. 
+Sovereignty impacts data distribution, but off-premises shift continues
+
+Data Sovereignty in a Fast-Changing World
+22
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Level of concern that geopolitical or legal action could interrupt organizations’ access to technology it 
+already depends on.
+3%
+Not at all 
+concerned
+30+970=
+37%
+Very concerned
+370+630=
+17%
+Extremely 
+concerned
+170+830=
+30%
+Moderately 
+concerned
+300+700=
+12%
+Slightly 
+concerned
+120+880=
+74%
+of organizations agree that geopolitical events 
+are the primary driver of their organization’s 
+evolving approach to sovereignty overall.
+72%
+of organizations indicate they are actively 
+exploring ways to become less reliant on 
+technologies from US-headquartered suppliers.
+Geopolitics are a key factor 
+driving data sovereignty strategies
+More than half of respondents (54%) are extremely or very concerned that foreign governments, 
+legal action, or similar could interrupt access to key technologies that they rely on, highlighting the 
+extent to which geopolitical dynamics are a key part of evolving data sovereignty concerns.
+
+Data Sovereignty in a Fast-Changing World
+23
+Back to Contents
+Organizations are looking for multiple 
+technology capabilities (the average number 
+of selections was five) that will help them 
+enforce or adhere to their data sovereignty 
+requirements. These are wide-ranging, 
+reflecting the diverse nature of the topic, 
+though two features stand out: data residency 
+guarantees and compliance certifications. 
+This suggests that IT leaders are looking 
+for capabilities that offer assurance around 
+sovereignty compliance, which may be difficult 
+to offer in practice in such a fast-evolving 
+regulatory and geopolitical landscape.
+Data residency and 
+compliance are essential 
+sovereignty capabilities
+Data sovereignty capabilities considered important when selecting a data infrastructure or data storage supplier.
+48%
+Data residency guarantees
+47%
+Compliance certifications
+41%
+Operate and administer 
+platform without connectivity 
+to supplier-hosted cloud, 
+portal, or management service
+41%
+Sovereign cloud offerings
+40%
+Data portability options
+39%
+In-country data center 
+locations
+36%
+Restrict, log, and audit 
+supplier remote access to 
+systems and data
+35%
+Continuity of service 
+if the supplier’s home 
+jurisdiction restricts export 
+or support
+34%
+Jurisdiction-aware policy 
+enforcement
+33%
+Local support and operations 
+staff (e.g., EU residents)
+27%
+Provider’s country of origin 
+or headquarters
+27%
+Cross-border monitoring
+480+520=
+400+600=
+340+660=
+470+530=
+390+610=
+330+670=
+410+590=
+360+640=
+270+730=
+410+590=
+350+650=
+270+730=
+© 2026 TechTarget, Inc. All Rights Reserved. 
+Unauthorized reproduction prohibited.
+23
+Back to Contents
+
+Data Sovereignty in a Fast-Changing World
+24
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Trade-offs anticipated or accepted to guarantee data sovereignty.
+47%
+Higher management or 
+operational costs
+26%
+Reduced functionality
+50%
+Higher infrastructure costs
+26%
+Reduced availability or uptime
+41%
+Greater internal operational 
+responsibility (more infrastructure 
+managed by our own staff)
+24%
+Reduced collaboration
+38%
+Reduced flexibility
+4%
+We won’t accept trade-offs
+30%
+Higher vendor or 
+supplier lock-in
+1%
+Other (please specify)
+470+530=
+260+740=
+500+500=
+260+740=
+410+590=
+240+760=
+380+620=
+40+960=
+300+700=
+10+990=
+With only 4% of respondents unwilling to accept any trade-offs, it is clear that the 
+vast majority of organizations understand that data sovereignty comes at a cost. Half 
+understand that this results in higher infrastructure costs, with a similar amount also 
+prepared for increased operational costs and even less flexibility. However, there is less 
+tolerance for reduced levels of uptime or availability or reduced functionality, highlighting 
+that, though many are willing to pay more for a sovereign solution, they do not want this 
+to impact their ability to innovate.
+Half of users are prepared to pay more to guarantee 
+data sovereignty
+83% 
+of organizations agree 
+there are always tradeoffs 
+to consider to ensure 
+data sovereignty.
+83+17+S
+
+Data Sovereignty in a Fast-Changing World
+25
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+As organizations adopt AI and agentic workflows, trusted and recoverable data becomes a business-
+critical foundation. Keepit delivers that foundation through a comprehensive SaaS data protection and 
+recovery platform purpose-built for the cloud. Keepit owns and operates its own independent, vendor-
+neutral cloud, keeping customers’ critical data immutable in a separate, dedicated infrastructure, with 
+no third-party sub-processors, to boost cyber resilience. Headquartered in Copenhagen with offices, 
+data centers, and partners worldwide, Keepit is trusted by more than 25,000 customers for its effortless 
+backup and recovery of cloud data.
+For more information, visit www.keepit.com or follow Keepit on LinkedIn.
+About
+Learn more
+
+Data Sovereignty in a Fast-Changing World
+26
+© 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
+Back to Contents
+Research methodology and demographics 
+To gather data for this report, Omdia conducted a comprehensive online survey of IT professionals from private- and public-sector organizations in North America (US and 
+Canada), the United Kingdom, Germany, France, Spain, and Italy between August 18, 2026, and August 31, 2026. To qualify for this survey, IT professionals had to be involved with 
+or responsible for evaluating, purchasing, managing, and building data sovereignty solutions in their organization. All respondents were provided an incentive to complete the 
+survey in the form of cash awards and/or cash equivalents. 
+After filtering out unqualified respondents, removing duplicate responses, and screening the remaining completed responses (on several criteria) for data integrity, we were left 
+with a final total sample of 450 IT professionals.
+Respondents’ organizations by number of employees. 
+Respondents’ organizations by years in operation.
+Respondents’ organizations by industry.
+1,000 to
+2,499, 26%
+2,500 to
+4,999, 25%
+500 to
+999, 18%
+5,000 to
+9,999, 18%
+20,000 or
+more, 8%
+10,000 to
+19,999, 5%
+11 to 20
+years, 44% 
+21 to 50
+years, 29%
+More than
+50 years, 14% 
+ 5 to 10
+years, 12%
+Less than 
+5 years, 1% 
+Financial, 21%
+Manufacturing, 
+14%
+Retail/wholesale, 13%
+Technology, 11%
+Healthcare, 8%
+Comnmunications
+and media, 7%
+Business
+services, 6% 
+Other, 20%
+
+©2026 TechTarget, Inc. d/b/a Informa TechTarget. All rights reserved. The Informa TechTarget name and logo are subject to license. All other logos are trademarks of their respective owners. Informa TechTarget reserves the right 
+to make changes in specifications and other information contained in this document without prior notice.
+Information contained in this publication has been obtained by sources Informa TechTarget considers to be reliable but is not warranted by Informa TechTarget. This publication may contain opinions of Informa TechTarget, which 
+are subject to change. This publication may include forecasts, projections, and other predictive statements that represent Informa TechTarget’s assumptions and expectations in light of currently available information. These 
+forecasts are based on industry trends and involve variables and uncertainties. Consequently, Informa TechTarget makes no warranty as to the accuracy of specific forecasts, projections or predictive statements contained herein. 
+Any reproduction or redistribution of this publication, in whole or in part, whether in hard-copy format, electronically, or otherwise to persons not authorized to receive it, without the express consent of Informa TechTarget, is in 
+violation of U.S. copyright law and will be subject to an action for civil damages and, if applicable, criminal prosecution. Should you have any questions, please contact Client Relations at cr@esg-global.com.
+Omdia provides focused and actionable market intelligence, demand-side research, analyst advisory services, GTM strategy guidance, 
+solution validations, and custom content supporting enterprise technology buying and selling. 
+ © 2026 TechTarget, Inc. All Rights Reserved. Unauthorized reproduction prohibited.
 
 ------------------------------------------------------------
 

@@ -1,5 +1,22 @@
 # Keepit KB Changelog
 
+## 2026-12-06
+
+Added (5):
+- https://www.keepit.com/blog/what-is-cada/
+- https://www.keepit.com/data-sovereignty-in-a-fast-changing-world/
+- https://www.keepit.com/press/omdia-ebook-eu/
+- https://www.keepit.com/press/omdia-ebook-us/
+- https://lp.keepit.com/hubfs/content-assets/EN/Data-Sovereignty-in-a-Fast-Changing-World.pdf
+
+Modified (6):
+- https://www.keepit.com/help/microsoft-365-category/recover-teams-chats/
+- https://www.keepit.com/help/monday-category/create-a-monday-connector/
+- https://www.keepit.com/press/
+- https://www.keepit.com/resources/events/
+- https://www.keepit.com/security/ransomware-recovery/
+- https://www.keepit.com/services/
+
 ## 2026-11-29
 
 Added (4):

@@ -1,0 +1,30 @@
+Source URL: https://www.keepit.com/press/omdia-ebook-eu/
+Content type: Web page
+Last modified: 2026-12-03T13:57:13+01:00
+Retrieved: 2026-12-06
+
+============================================================
+
+More than half of IT leaders fear geopolitics could cut off technology they rely on, Omdia study finds
+Keepit-commissioned research shows data sovereignty has become a question of control, and that AI and backup data are among the hardest areas to bring into line
+Copenhagen, Denmark — December 3, 2026 – More than half of IT leaders (54%) are extremely or very concerned that geopolitical or legal action could interrupt their access to technology they already depend on according to new research from Omdia commissioned by Keepit, a SaaS data protection and recovery platform.
+The study, Data Sovereignty in a Fast-Changing World, surveyed 450 IT professionals in the United Kingdom, Germany, France, Spain, Italy, and North Americaâ.â
+Three âkey âtakeââaways from the research:
+- Geopolitics has made sovereignty a business-continuity risk. 54% are extremely or very concerned that geopolitical or legal action could cut off technology they depend on. 72% are exploring ways to rely less on U.S.-headquartered suppliersâ.â
+- Sovereignty means control, not just location. Respondents most often define sovereignty as control over their data, and that shapes how they buy: 41% value being able to run a platform without connecting to a supplier-hosted cloud, portal, or management serviceâ.â
+- ââAI and backup are the blind spots, and resilience can’t be traded away. AI data tops the list of data that’s hardest to bring into compliance, with backup close behind (23%)â.â Only 26% would accept reduced uptime in exchange for sovereignty. âââââ
+Respondents most often define data sovereignty as control over their data, including where it is stored, who can access it, and where it is processed. That definition shapes how they choose suppliers: 41% say the ability to operate and administer a platform without connectivity to a supplier-hosted cloud, portal, or management service is important when selecting a data infrastructure or storage supplier.
+AI and backup are sovereignty blind spotsâ
+â
+AI training data, prompts, and model outputs top the list of data that organizations find hardest to bring into compliance with sovereignty requirements. Backup is close behind: copies of data are proving harder to govern than the production data they protect, and nearly a quarter of respondents (23%) name backup and archive data as a top challenge. In Germany, backup and SaaS data topped the list.
+Resilience is not negotiableâ â
+Most organizations accept that sovereignty comes with trade-offs such as higher costs. Far fewer will give up availability: only ââ26% would accept reduced uptime in exchange for data sovereignty.
+“Data sovereignty is no longer just about where data is stored. Organizations increasingly see it as a question of control: who can access their data, where it is processed, and whether they can keep operating if a supplier or a jurisdiction becomes a risk. AI is accelerating that shift and adding new types of data that are harder to govern than anything before,” said Chief Analyst, Storage, at Omdia, Simon Robinson.
+"Sovereignty is now a question of who can switch access to your data off," said Kim Larsen, group chief information security officer at Keepit. "If your backups sit with the same provider as your production data, one outage, legal order, or policy change can take away both at once. We built Keepit on our own independent data centers, separate from any SaaS vendor or hyperscaler, so organizations keep control of their SaaS data and can recover it no matter what happens in production."
+Larsen added: "Backup is often the last copy anyone thinks about in a sovereignty plan. It is also the copy you need on your worst day. As AI starts acting on business data, that independent copy becomes the record you check AI againstâ.â"
+The full eBook is available at keepit.com
+Methodology
+Omdia conducted an online survey of 450 IT professionals involved with or responsible for evaluating, purchasing, managing, and building data sovereignty solutions at private and public-sector organizations in North America (U.S. and Canada), the United Kingdom, Germany, France, Spain, and Italy. Fieldwork took place Augâustâ 18-31, 2026. Respondents work at organizations with 500 or more employees.
+About Keepitâ¯
+As organizations adopt AI and agentic workflows, trusted and recoverable data becomes a business-critical foundation. Keepit delivers that foundation through a comprehensive SaaS data protection and recovery platform purpose-built for the cloud. Keepit owns and operates its own independent, vendor-neutral cloud, keeping customers’ critical data immutable in a separate, dedicated infrastructure, with no third-party sub-processors, to boost cyber resilience. Headquartered in Copenhagen with offices, data centers, and partners worldwide, Keepit is trusted by more than 25,000 customers for its effortless backup and recovery of cloud data.
+For more information, visitâ¯www.keepit.comâ¯or follow Keepit onâ¯LinkedIn.

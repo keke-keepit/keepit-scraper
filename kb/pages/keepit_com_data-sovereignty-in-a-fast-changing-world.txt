@@ -1,0 +1,20 @@
+Source URL: https://www.keepit.com/data-sovereignty-in-a-fast-changing-world/
+Content type: Web page
+Last modified: 2026-12-02T14:09:20+01:00
+Retrieved: 2026-12-06
+
+============================================================
+
+Analyst report
+Data sovereignty in a fast-changing world
+		
+Sovereignty used to be a question of where your data sits. Now it is also about who can reach it, who controls it, and who can switch it off. 
+Omdia surveyed 450 IT professionals across North America, U.K., Germany, France, Spain, and Italy to learn how organizations define data sovereignty, who owns the decision, and where the gaps are. This eBook shares what they found about control, technology dependence, and the copies of data that are easy to overlook in a sovereignty plan. 
+		
+Inside you'll find: 
+- How IT leaders define sovereignty. 45% say it is primarily about control over data, including where it is stored, who can access it, and where it is processed. 
+- How worried they are about supplier dependence. 54% are extremely or very concerned that geopolitical or legal action could interrupt access to technology they already depend on.
+ 
+- Where artificial intelligence raises the stakes. AI training data, prompts, and model outputs are the most-cited type of data that is hard to bring into compliance, named by 35%. 
+- Why backup copies belong in your plan. 23% name backup and archive data among the hardest data to bring into line with sovereignty requirements. 
+- Who owns the decision. CIOs lead, with security, legal, privacy, and compliance leaders at the table. See what that means for how you build the case.

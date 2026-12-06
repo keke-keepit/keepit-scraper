@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — BLOG
-Generated: 2026-11-29
-Pages: 142
+Generated: 2026-12-06
+Pages: 143
 ============================================================
 
 Source URL: https://www.keepit.com/blog/
@@ -5355,6 +5355,30 @@ Some examples of what Keepit’s integrated solution will deliver over time:
 - Integrated auditing and management to help define, monitor, and enforce backup and compliance policies
 We have lots more planned that we’ll be sharing as planning and development advance.
 If you’re interested in joining the preview program, or learning more about Keepit’s data protection platform, visit https://www.keepit.com.
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/blog/what-is-cada/
+Content type: Web page
+Last modified: 2026-12-01T11:52:13+01:00
+Retrieved: 2026-12-06
+
+============================================================
+
+What is the EU Cloud and AI Development Act (CADA)?
+The Cloud and AI Development Act (CADA) is a proposed European Union regulation intended to expand Europe’s cloud and data center capacity and to reduce the EU’s dependence on a small number of non-EU cloud providers. The European Commission adopted the proposal on June 3, 2026, under the reference COM(2026) 502, as the centerpiece of its European Technological Sovereignty Package.
+One point is worth making before anything else, because it shapes how organizations should respond. CADA is not law. The Commission has tabled a proposal, and the text now moves through the ordinary legislative procedure, where the European Parliament and the Council will each take a position, propose amendments, and negotiate a final version. Everything described in this article can change, and the most contested provisions probably will. What follows is a reading of the proposal as published.
+Why the Commission proposed CADA
+The Commission sets out its reasoning plainly in the explanatory memorandum to the proposal. The market share of EU cloud providers fell from 29% in 2017 to 15% in 2022 and has been flat since. Three non-EU hyperscalers now hold more than 70% of the European cloud market.
+The Commission’s concern is what that concentration exposes European users to: the extraterritorial reach of third-country laws that can compel data access and transfer, reduced control and oversight over data and infrastructure, and the risk of operational discontinuity if a unilateral decision taken outside the EU disrupts a service. A second, separate problem sits alongside it. The EU does not have enough data center capacity to meet AI demand, and what it has is concentrated in a handful of established hubs.
+The three objectives of CADA
+The Commission organizes the proposal around three objectives, each with its own set of mechanisms.
+- Research, development, and innovation. Cloud and AI Leadership Initiatives to support frontier AI, industrial AI, and physical AI, a network of Experience and Acceleration Centres for AI, and national cloud and AI strategies that Member States must adopt within a year of entry into force (Article 7). This builds on the Commission’s AI Continent Action Plan.
+- Capacity. Tripling EU data center capacity within five to seven years and reaching the capacity the Commission considers necessary by 2035, supported by faster permitting and better access to energy, land, water, and financing.
+- Autonomy. A single EU-wide framework for assessing cloud sovereignty, a public sector adoption mechanism built on procurement, and an “open source first” principle for Union entities and public sector bodies (Articles 41 to 44), aligned with the EU Open Source Strategy.
+The Union cloud sovereignty framework
+The sovereignty framework is the part of CADA most likely to affect commercial decisions, and the part most likely to be fought over in trilogue.
+Article 16 establishes four Union assurance levels for cloud computing services, with the detailed requirements set out in Annex II. Providers apply to the national competent authority in their Member State of establishment for recognition at a given level (Article 17), and recognized services are listed in a central repository maintained by the Commission (Article 22). Level 1 rests on a conformity self-assessment. Levels 2 through 4 require a positive opinion from an independent auditing organization.
 
 ------------------------------------------------------------
 

@@ -1,5 +1,5 @@
 KEEPIT KNOWLEDGE BASE — HELP
-Generated: 2026-11-29
+Generated: 2026-12-06
 Pages: 381
 ============================================================
 
@@ -16220,12 +16220,75 @@ After you have created the new note and saved the copied content, you can delete
 
 Source URL: https://www.keepit.com/help/microsoft-365-category/recover-teams-chats/
 Content type: Web page
-Last modified: 2026-08-15T10:21:25+02:00
-Retrieved: 2026-08-16
+Last modified: 2026-12-04T10:30:18+01:00
+Retrieved: 2026-12-06
 
 ============================================================
 
-At this time, Teams chats can only be previewed, downloaded, or shared. For details on how to download Teams chats data, click here For details on how to create a public link with Teams chats data, click here
+Recover Teams chats
+Teams chats can't be restored to Microsoft 365. You can preview, download, or share them. To get a user's Teams chats, download the user. For more information, see Download Microsoft 365 data.
+Requirements for setting up a Microsoft 365 backup
+Create a Microsoft 365 connector
+Configure your Microsoft 365 backup
+Selecting users for Exchange and OneDrive backup
+Multi-Geo support for your Microsoft 365 connector
+Calculate the amount of data you have in Microsoft 365
+Service account requirements
+How admin user credentials are used in Keepit
+Removing the admin role from the Microsoft 365 backup account
+Permissions for Microsoft 365 Backup and Restore
+Can the service account used for the backup have MFA enabled?
+Preparing for Teams Chats backup
+Create an app registration in Entra ID
+Connect your Entra app registration to Keepit
+Microsoft 365 backup coverage
+Microsoft 365 Groups and Teams backup coverage
+Does Keepit back up data on Litigation Hold?
+Does Keepit back up inactive mailboxes?
+Does Keepit support Legacy Authentication?
+Generate or schedule a backup coverage report
+Understanding recurrently skipped items for unlicensed users
+Understanding recurrently skipped items for SharePoint content storage
+EWS to Microsoft Graph API migration: What it means for your Exchange backup
+About the Microsoft 365 backup
+How Keepit processes data in Microsoft 365
+What happens to backups after Microsoft 365 tenant-to-tenant migration
+Why snapshot size may be smaller from amount of data seen in Microsoft 365
+Seats in a Microsoft 365 connector
+How Microsoft products are counted as Keepit seats
+What counts as a seat in a Microsoft 365 Mailbox and OneDrive backup
+Tenant missing Microsoft 365 licenses
+Missing data areas in your Microsoft 365 connector configuration?
+Recover Exchange, OneDrive, and Teams Chats
+Restore Exchange data from the connector level
+Restore OneDrive data from the connector level
+Exchange data restore behavior
+OneDrive data restore behavior
+Restore OneDrive file versions
+Recover an existing Microsoft 365 user
+Recover a deleted Microsoft 365 user
+How restored Outlook emails are sorted
+Move or copy an item from a restored folder to a different one
+Recover data using the PST download
+Recover SharePoint data
+Best practices for restoring SharePoint data
+Restore SharePoint sites from the connector level
+Can I restore any part of my SharePoint data?
+Restoring SharePoint data with an advanced backup configuration
+Restore SharePoint item and file versions
+Restoring SharePoint term store
+Recover Groups & Teams data
+Restore Groups & Teams data from the connector level
+Restore team channels and posts
+Throttling and what can be done
+My Microsoft 365 connector's authentication is no longer valid
+I authenticated my Microsoft 365 connector with the wrong account
+Teams channel posts are not being backed up
+Teams channel failed to restore
+Teams planner is not restoring
+Not all of my dynamic group data is backed up
+Public folder failed to restore
+Remove the admin service account from Groups and Teams
 
 ------------------------------------------------------------
 
@@ -18955,15 +19018,22 @@ Help center - Salesforce
 
 Source URL: https://www.keepit.com/help/monday-category/create-a-monday-connector/
 Content type: Web page
-Last modified: 2026-06-22T13:15:42+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-03T09:23:16+01:00
+Retrieved: 2026-12-06
 
 ============================================================
 
 Create a Monday connector
-Requirements
-We recommend creating a dedicated user with admin permissions in your monday.com account.
-These permissions ensure the user has the access needed to back up and restore data.
+Prerequisites
+- You have: a dedicated user with admin permissions in your monday.com account. This user needs the access required to back up and restore data.
+- For private and shareable boards: the user is a member of each board you want to protect. For details, see the next section.
+Private and shareable boards
+An admin role in monday.com doesn't grant access to private or shareable boards. Each board's subscriber list controls access, independent of account-level permissions.
+To back up and restore these boards, the account that the Keepit connector uses must be a member of each board. Without board-level membership, backup and restore fail with authorization errors, even if the account is an admin.
+Recommended setup
+Create a dedicated team in monday.com, for example, Backup Admins. Then assign this team as team_owner on every private or shareable board you want to protect.
+Team membership persists independently of individual users, so access isn't lost when people leave or change roles. A team is also easier to maintain than per-user access.
+Note: To assign the team as an owner of a private board, leave the Allow guests on this team checkbox cleared when you create the team.
 Create a connector
 Follow these steps to create a monday.com connector and set up your backup configuration.
 1. On the Connectors page, selectâ¯Add connectorâ¯>â¯Add monday.com Ñonnector.â¯
