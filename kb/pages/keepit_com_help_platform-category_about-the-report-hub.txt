@@ -1,0 +1,30 @@
+Source URL: https://www.keepit.com/help/platform-category/about-the-report-hub/
+Content type: Web page
+Last modified: 2026-12-10T10:50:00+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+The Report hub is the one place to create, schedule, generate, and manage reports about your backups. This article explains what the hub does and how reports work.
+What you can do in the Report hub
+In the Report hub, you can:
+- Schedule reports for daily, weekly, or monthly email delivery.
+- Generate a report on demand.
+- Limit a report to a workload and specific connectors. For Backup coverage reports, also limit it to data areas.
+- Edit, duplicate, or delete existing reports.
+Report types
+Each report is based on one report type. The type defines the metrics in the report. You can't change the metrics when you create or edit a report.
+Keepit delivers Data protection reports as PDF or HTML and Backup coverage reports as CSV.
+Data protection report
+The Data protection report gives an overview of your backup and recovery activity for the past day, week, or month. You can create it for any supported workload. When you select several connectors, the report includes an overview for all of them and a breakdown for each connector.
+The Data recovery section breaks recovery jobs down by type: restore, item restore, ZIP download, and PST download.
+Backup insights
+The Backup insights section shows the number of recurrently skipped items:
+- No skipped items: Keepit reports that no recurrently skipped items were detected.
+- Skipped items found: Keepit reports the count and explains that these items were skipped across five or more consecutive backups, which can indicate gaps in your backup coverage.
+To find a report, use the filter at the top of the table. To act on a report, select More options (•••) in its row, then select Edit, Duplicate, Generate now, or Delete.
+Report statuses
+The Status column shows a tag only when a report needs your attention or isn't sending.
+Keepit sends each report by email to the recipients you add. Recipients don't need access to the Keepit platform. The email includes a download link that expires after 7 days.
+Who can use the Report hub
+The Report hub follows role-based access control. Reports include only data from connectors you have access to. Master Admins and Backup Admins can use the Report hub.

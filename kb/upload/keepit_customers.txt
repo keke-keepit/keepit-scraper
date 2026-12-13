@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — CUSTOMERS
-Generated: 2026-12-06
-Pages: 72
+Generated: 2026-12-13
+Pages: 74
 ============================================================
 
 Source URL: https://www.keepit.com/customers/
@@ -515,8 +515,8 @@ With Keepit protecting 82 TB of data across Microsoft 365, Google Workspace, and
 
 Source URL: https://www.keepit.com/customers/elin/
 Content type: Web page
-Last modified: 2025-11-26T12:56:17+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-03-19T21:14:44+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -525,7 +525,6 @@ ELIN Group, an electrical engineering and technical building services company in
 Easy-to-use, cost-effective backupâ¯
 ELIN Group’s previous backup and recovery solution was complicated to use, and the company, alongside partner LB-systems, went searching for a new, more user-friendly option. “Our old solution was very unhandy, and the user interface was terrible. We wanted an intuitive to use, cost-effective solution and were introduced to Keepit,” says Alfred Pusterhofer, Head of IT at ELIN Group.â¯
 With Keepit, ELIN Group can recover critical Microsoft 365 data in seconds. The intuitive interface requires minimal to no training, allowing customers to locate, preview, and restore data with just a few clicks. “The ability to send backup data to our users through a web link has been very helpful to us in our daily work,” adds Alfred.â¯
-Keepit’s solution is easy and simple to use, but most importantly, reliable.
 - Alfred Pusterhofer, 
 Head of IT at ELIN Group
 Focus on securing business continuityâ¯â¯
@@ -535,7 +534,6 @@ Vendor-independent backup and recoveryâ¯
 European-born Keepit provides completely independent backup for companies looking to secure their critical data. With data centers globally, customers can store their data in their own region to ensure data sovereignty. “When you follow the current geopolitical situation, European data centers are increasingly important to us,” says Alfred.â¯â¯
 The intelligent approach to compliance
 Keepit’s platform prioritizes cloud data integrity and compliance, providing an independent, immutable backup environment with flexible access control and retention options. From secure architecture to audit-ready logs, Keepit ensures data remains protected, transparent, and aligned with all regulatory requirements.
-European data centers and immutability were important to us when choosing a backup and recovery vendor.
 - Alfred Pusterhofer, 
 Head of IT at ELIN Group
 
@@ -792,8 +790,8 @@ With Keepit in place, the municipality has strengthened its resilience, improved
 
 Source URL: https://www.keepit.com/customers/griesser/
 Content type: Web page
-Last modified: 2025-11-27T17:56:18+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-03-13T00:06:05+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -801,17 +799,14 @@ Data availability and simplicity: Keepit backs up Griesserâs critical data
 Griesser is a leading provider of high quality and market-responsive solar shading solutions for windows and patios in Europe. With European regulations dictating data retention periods, and the company seeking an independent backup and recovery provider to cover its 1,750 users, Griesser deployed Keepit to secure its Microsoft 356 data, including Entra ID.â¯â¯
 Data availability and retention at the forefrontâ¯
 “Business continuity is a very important factor in production. If production were to come to a standstill, it would have far-reaching negative consequences,” explains Nico Guglielmo, Head of ICT Platform Services at Griesser. The company began its search for an independent backup solution to secure its data — and comply with data retention requirements — when the decision to replace its on-premises solution with a SaaS solution was made. The Keepit platform provides unlimited data storage and retention for its customers, allowing companies to not only fulfill regulatory requirements, but ensure data availability far into the future
-Thanks to Keepit, we were able to achieve a massive increase in data stability and availability.
 - Nico Guglielmo,
 Head of ICT Platform Services, Griesser
 Simple and easy to use platformâ¯
 Choosing Keepit’s platform boiled down to the simplicity of the platform. “Handling the backups in the platform is very simple and self-explanatory. We don't have to worry about updates, availability, maintenance or storage space,” continues Nico Guglielmo. With IT resources and budgets continuing to be a challenge for most companies, Keepit’s solution reduces manual hours spent by automating backups, simplifying maintenance and ensuring security — all in one simple to use platform.
-The manpower required for the old solution was around one day's work per week. This has been reduced to almost zero.
 - Nico Guglielmo,
 Head of ICT Platform Services, Griesser
 Independent data centers in Europeâ¯
 Keepit owns and runs its own, independent cloud and stores customer data in seven regions across the globe. For Griesser, it was paramount to store data in Europe. Cloud-native and European born, Keepit is completely independent from large hyperscalers. “We are convinced that we have chosen the right provider,” adds Nico Guglielmo.â¯â¯
-Our data is stored in an independent data center in Western Europe. This was important to us during the procurement process.
 - Nico Guglielmo,
 Head of ICT Platform Services, Griesser
 
@@ -871,6 +866,33 @@ Simplicity and ease of use
 We really appreciated how easy it was to set up Keepit, and (now) it’s very fast to find what information you need when using the platform.
 - Niko Pieper, 
 HDI Cloud Core Services
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/customers/henderson-group/
+Content type: Web page
+Last modified: 2026-12-11T11:13:31+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Closing the gap between backed up and recoverable
+Henderson Group runs one of Northern Ireland's largest operations: warehousing, wholesale, franchise retail, and food service, all on a single Microsoft 365 tenant. For Robert Hargan, Sr. Tech Analyst, protecting that environment was never in doubt. Getting data back when they needed it was another matter entirely.
+Stored data isn't the same as recoverable data
+Henderson Group came to Keepit after using a different SaaS backup platform for Microsoft 365. Data was being captured, but the path from backup to restore was slow, unintuitive, and harder than it needed to be. "We weren't overly happy with how user-friendly it was," says Hargan.
+The licensing model added another layer of friction. Tied to storage volume rather than user count, costs and complexity grew in lockstep with SharePoint usage. Henderson Group needed a better fit.
+– Robert Hargan, 
+Sr. Tech Analyst, Henderson Group
+A platform that fits the way IT teams work
+Redsquid Group (formerly S3) introduced Henderson Group to Keepit, and the evaluation was quick. Where the previous solution required specialist knowledge to navigate a restore, Keepit was approachable for anyone.
+Data residency also shaped the decision. Henderson Group needed backup data stored within Europe and in a defined geographic location. Keepit's independent cloud infrastructure runs on its own network, separate from the SaaS vendors it protects, so backup data stays exactly where it needs to be. For a team managing both on-premises infrastructure and a growing SaaS estate, having a platform built specifically for SaaS rather than one trying to cover everything was part of the appeal.
+The licensing model was also a factor. Keepit charges per user, with storage that scales with the organization rather than capping at a fixed volume. As SharePoint usage scaled, that model worked with them rather than against them. Henderson Group now protects Microsoft 365 (Exchange, OneDrive, SharePoint, Teams, and Entra ID) across their full tenant, all from a single platform.
+Recovery, simplified
+Since going live, the value has shown up in everyday moments. When a user account gets deleted, the team creates a new account and restores the mailbox directly from Keepit rather than navigating Microsoft's native recovery process. The restore-link feature has been another standout: when an employee leaves, a manager can share a secure link giving them access to their archived emails, no IT ticket required.
+Beyond mailbox restores, Keepit also protects Teams chat, an area where several other solutions fall short. Henderson Group has since expanded to Jira and Confluence as their developers built out those tools. "It's been very easy [adding connectors], straightforward, and doesn't take up too much time to implement at all," Hargan says.
+As Henderson Group's SaaS footprint grows, the platform is already in place to scale with it. Day-to-day administration is simpler, recovery is faster, and there's confidence that if something goes wrong, the data is there and recovery is straightforward. That's what good SaaS backup is supposed to deliver, and for Henderson Group, it finally does.
+– Robert Hargan, 
+Sr. Tech Analyst, Henderson Group
 
 ------------------------------------------------------------
 
@@ -1211,8 +1233,8 @@ The Keepit platform offers IT departments a costefficient way to securely backup
 
 Source URL: https://www.keepit.com/customers/ludwig-freytag/
 Content type: Web page
-Last modified: 2025-11-26T13:07:33+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T20:39:04+02:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -1222,18 +1244,15 @@ Compliance at the forefront
 Ludwig Freytag began its search for an auditproof, GDPR-compliant backup solution by researching European SaaS backup providers. After receiving a recommendation, the company landed on Keepit’s solution. With increasing regulations putting pressure on companies to always have access to critical data — and the ability to demonstrate this access — Keepit’s backup solution provides companies with needed capabilities such as GDPR-archiving to make compliance easier. “As a construction company with public clients, we are subject to strict data protection and retention requirements,” explains Stefan Gerdes, Team Leader IT Operations & Infrastructure at Ludwig Freytag.
 Independence from cloud providers
 For Ludwig Freytag, independence from Microsoft was another crucial factor when searching for a backup partner for its increasing Teams and SharePoint data. Keepit’s vendor independent, cloud-native solution allows companies to store data completely separate from their SaaS vendor. With Keepit, customers can secure data in the data center region of their choosing, ensuring data sovereignty. “Storing data in European data centers was a central criterion to meet GDPR requirements and build trust with our internal data protection officers,” says Stefan.
-We wanted a solution that operates independently of the Microsoft ecosystem, offers easy recovery options, and meets data protection and compliance requirements.
 - Stefan Gerdes
 Team Leader, IT Operations & Infrastructure at Ludwig Freytag
 Encrypted and immutable backup
 Keepit’s solution keeps backed up data immutable — data cannot be deleted or altered in any way. Data is AES-256 encrypted to ensure the highest level of security. With strict data retention requirements, Ludwig Freytag could rest easy as Keepit offers unlimited storage and retention, without hidden costs. With data loss incidents on the rise, securing critical data to ensure business continuity has become another important selection criterion for the company.
-Encryption and data immutability are essential for our compliance requirements and protect us from ransomware attacks.
 - Stefan Gerdes
 Team Leader, IT Operations & Infrastructure at Ludwig Freytag
 Time and cost savings
 “Before Keepit, recovering individual Microsoft 365 items was time-consuming and unreliable. Today, we can restore data within minutes with significantly less effort from IT support,” notes Stefan.
 The Keepit platform helps IT departments save time and money by automating backups and lessening administrative work. Priced per seat, the Keepit solution is cost-effective and predictable to budget. With a user-friendly interface, IT departments don’t need to spend costly hours onboarding the solution — setting up the system is quick and easy.
-The solution is intuitive, reliable, and meets the highest data protection requirements. Highly recommended for companies with Microsoft 365 and compliance requirements.
 - Stefan Gerdes
 Team Leader, IT Operations & Infrastructure at Ludwig Freytag
 
@@ -1797,6 +1816,39 @@ Keepit’s customer-focused services met all of Saxo Bank's needs and process re
 
 ------------------------------------------------------------
 
+Source URL: https://www.keepit.com/customers/scalepad/
+Content type: Web page
+Last modified: 2026-12-11T11:58:39+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Keepit gives ScalePad one recovery path across its SaaS stack
+ScalePad builds software for managed service providers (MSPs), and its own business runs on software as a service (SaaS). Engineering, customer support, and daily collaboration all depend on cloud applications. When the company's IT team set out to upgrade its data protection strategy, the goal was one platform that covered its whole stack. Here's how and why ScalePad chose Keepit, and what happened within weeks when a product development team lost its shared workspace.
+A slow tool and uneven coverage made the case for change
+ScalePad's users work across Google Workspace, Jira, Jira Service Management, Confluence, and Zendesk, with roughly 10 terabytes (TB) of data to protect. The previous provider was slow and had reliability gaps. Duston Turner, IT manager on the IT Operations team, wanted a consistent way to back up and restore critical data without separate tools or unprotected applications.
+One solution to protect their critical SaaS applications
+Beyond Google Workspace, backup for Atlassian and Zendesk were must-haves. ScalePad also needed the ability to granularly restore individual items, boards, and records, retention that supports its security and compliance programs, and simple administration for a lean team.
+Independence mattered, too. ScalePad wanted copies of their critical data that are immutable, encrypted, and stored apart from the SaaS vendors. Keepit's SOC 2 Type II attestation added confidence that the controls protecting that data are independently verified.
+Breadth was a major factor: Keepit covered the apps ScalePad needed in one solution, which most alternatives couldn't match without stitching products together. After working with very slow tools, speed counted, too. Additionally, data with Keepit stays hot, with no rehydration period.
+Duston Turner
+IT Manager ScalePad
+Keepit proved its value after restoring a lost team workspace
+Within the first few weeks, a product development team lost the shared workspace it relies on every day. Turner's team restored it in place from the previous day's snapshot, and it was the moment Keepit proved its value.
+The first attempts ran into a conflict with replacement items the team had created in the meantime. Keepit's support team diagnosed the cause the same day, and everything was back within about two days. The alternative was a manual rebuild that would have taken significant time and still wouldn't have recovered everything the team had in place.
+Duston Turner
+IT Manager ScalePad
+Restores the team can trust, with very little hands-on effort
+Since deploying Keepit across ScalePad's core applications, the IT team has needed very little hands-on effort. Restores happen in place, so the team doesn't have to re-import data manually. Help desk configuration, like ticket routing rules and saved responses, is protected along with the data. Backups run fast without disrupting production, and anomaly detection alerts the team to unusual changes.
+That gives ScalePad a recovery path that doesn't depend on the SaaS vendor. If an accidental deletion, a bad bulk change, or a compromised account affects one of those apps, the team has independent, immutable backup data to recover from.
+Duston Turner
+IT Manager ScalePad
+Map every app, then test a real restore
+Turner's advice: list every SaaS app that holds business-critical data before you evaluate, not just email and file storage. Jira, HR systems, and support applications often hold critical data that never gets backed up. Then test a real restore during the evaluation, because restore is what you're actually buying.
+ScalePad now has one solution, one dashboard, and a team that has already seen a restore work in practice. Now the IT team can keep its attention on the rest of its security and IT operations work.
+
+------------------------------------------------------------
+
 Source URL: https://www.keepit.com/customers/sgf/
 Content type: Web page
 Last modified: 2025-11-28T13:17:04+01:00
@@ -1982,8 +2034,8 @@ As SaaS adoption accelerates, companies are continuously onboarding new tools to
 
 Source URL: https://www.keepit.com/customers/swisscontact/
 Content type: Web page
-Last modified: 2025-11-27T17:59:50+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T21:03:06+02:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -1992,7 +2044,6 @@ Swisscontact, a leading international development organization that promotes eco
 Stringent data protection requirements
 Swisscontact operates in multiple regions with varying regulatory requirements. Microsoft 365 serves as the backbone for the company’s infrastructure, enabling it to operate efficiently and focus on their mission of fostering sustainable development. Keepit provides extensive coverage for all key workloads in Microsoft 365, including Exchange Online, OneDrive, SharePoint and Teams.
 The company’s projects often involve sensitive data, including personal information and financial records, which means stringent data protection measures are paramount. Swisscontact required a solution that ensured the confidentiality, integrity, and availability of their Microsoft 365 data. Compliance with regulations such as GDPR, as well as safeguarding against data incidents and cyber threats, were other important criteria considered during the procurement process.
-Swisscontact is committed to transparency and accountability. This means we must always ensure data integrity and security.
 - Richard Schweizer,
 Senior ICT Manager at Swisscontact
 “Our primary goal was to find a service that could ensure the safety and integrity of our data, especially given the increasing complexity of our IT environment and the critical nature of our operations,” explains Richard Schweizer, Senior ICT Manager at Swisscontact.
@@ -2001,7 +2052,6 @@ By storing data locally within Switzerland, Keepit ensures compliance with Swiss
 Ease of use and favorable cost
 As a nongovernmental organization with limited financial resources, Swisscontact benefited from Keepit’s per-seat pricing structure. The flat rate includes unlimited data storage, and there are no additional fees for ingress, egress or data transfer.
 “Keepit provided their backup solution at a very favorable rate, enabling us to implement robust data protection measures without straining our budget,” adds Richard Schweizer, Senior ICT Manager at Swisscontact. The company also appreciated the user-friendly interface and ease of recovery.
-Keepit’s intuitive interface has made it easier for our team to manage backups and recoveries efficiently.
 - Richard Schweizer,
 Senior ICT Manager at Swisscontact
 

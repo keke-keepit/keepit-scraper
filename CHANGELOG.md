@@ -1,5 +1,34 @@
 # Keepit KB Changelog
 
+## 2026-12-13
+
+Added (10):
+- https://www.keepit.com/customers/henderson-group/
+- https://www.keepit.com/customers/scalepad/
+- https://www.keepit.com/help/google-workspace-category/why-google-drive-storage-is-larger-than-your-keepit-backup/
+- https://www.keepit.com/help/platform-category/about-the-report-hub/
+- https://www.keepit.com/help/platform-category/generate-a-report-now/
+- https://www.keepit.com/help/platform-category/schedule-a-report/
+- https://www.keepit.com/help/platform-category/why-is-my-report-not-running/
+- https://www.keepit.com/press/cybersecured26/
+- https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Henderson-Group-Customer-Story-EN.pdf
+- https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Scalepad-Customer-Story-EN.pdf
+
+Modified (13):
+- https://www.keepit.com/customers/elin/
+- https://www.keepit.com/customers/griesser/
+- https://www.keepit.com/customers/ludwig-freytag/
+- https://www.keepit.com/customers/swisscontact/
+- https://www.keepit.com/help/github-category/github-backup-coverage/
+- https://www.keepit.com/help/microsoft-365-category/download-a-microsoft-365-user/
+- https://www.keepit.com/help/platform-category/keepit-user-roles-and-permissions/
+- https://www.keepit.com/help/platform-category/using-the-data-protection-dashboard/
+- https://www.keepit.com/help/power-platform-dynamics-365-category/power-platform-dynamics-365-backup-coverage/
+- https://www.keepit.com/help/product-updates/
+- https://www.keepit.com/press/
+- https://www.keepit.com/resources/events/keepit-partner-update-festive-edition/
+- https://www.keepit.com/new-customer-stories-overview/
+
 ## 2026-12-06
 
 Added (5):

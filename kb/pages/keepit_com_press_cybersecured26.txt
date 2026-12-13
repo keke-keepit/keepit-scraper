@@ -1,0 +1,24 @@
+Source URL: https://www.keepit.com/press/cybersecured26/
+Content type: Web page
+Last modified: 2026-12-11T07:59:49+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Keepit wins 2026 Security Today CyberSecured Award for Disaster Recovery and Business Continuity
+Award highlights Keepit's independent, immutable backup that lets IT administrators restore Microsoft 365 and Entra ID data and trust what they recover
+Copenhagen, Denmark and Dallas, Texas— December 10, 2026— Keepit, the SaaS data protection expert, today announced it has been recognized at the prestigious 2026 Security Today CyberSecured Awards. The Keepit platform received the award for Disaster Recovery/Business Continuity. For IT administrators running Microsoft 365, the recognition comes as service outages, increasing cyberthreats and rapid AI adoption make independent backup and recovery a crucial part of any business continuity plan.
+Keepit provides a reliable source of truth
+AI Truth Cloud, the next evolution of the Keepit platform, lets organizations verify the authenticity, provenance, and integrity of data before it is ingested into any AI system by using sovereign, immutable, and tamper-proof copies of an organization’s data, so admins can always return to the last known-good state.
+The platform secures Microsoft 365 and Entra ID, along with other SaaS applications such as Okta and Google Workspace. Altogether Keepit can provide backup and recovery services for eighteen critical SaaS applications, all managed in one easy-to-use platform, so admins don’t need a separate tool for each application.
+Built for IT teams
+Microsoft 365 and Entra ID sit at the center of most organizations, and the IT teams that manage them are the ones responsible when data is deleted, encrypted or unavailable. Keepit gives those teams a separate, independent copy to recover from:
+- Independent: Backups live in Keepit’s own vendor-neutral cloud, with no third-party sub-processors, separate from the tenant they protect.
+- Immutable: Copies cannot be altered, so they remain a clean source to restore from after ransomware or human error.
+- Recoverable: Teams can return to the last known-good state and manage backups from Microsoft 365, Entra ID and other protected SaaS applications from one platform.
+The third year Keepit is recognized by Security Today's CyberSecured Awards
+The Keepit platform has consistently been awarded by Security Today, this year marking the third time the company has secured the prize. The Keepit platform has recently received accolades from Cyber Defense Magazine, the Cybersecurity Breakthrough Awards and Stratus Awards.
+"Keepit's offering has never been more timely. We are seeing companies battle with data loss incidents – and on top of that hearing leaders question whether or not they can even trust the data they have due to increasing AI adoption. With true, sovereign backup and recovery capabilities, companies gain confidence and control over their data," says Michele Hayes, CMO at Keepit.
+About Keepit
+As organizations adopt AI and agentic workflows, trusted and recoverable data becomes a business-critical foundation. Keepit delivers that foundation through a comprehensive SaaS data protection and recovery platform purpose-built for the cloud. Keepit owns and operates its own independent, vendor-neutral cloud, keeping customers’ critical data immutable in a separate, dedicated infrastructure, with no third-party sub-processors, to boost cyber resilience. Headquartered in Copenhagen with offices, data centers, and partners worldwide, Keepit is trusted by more than 25,000 customers for its effortless backup and recovery of cloud data.
+For more information, visit www.keepit.com or follow Keepit on LinkedIn.

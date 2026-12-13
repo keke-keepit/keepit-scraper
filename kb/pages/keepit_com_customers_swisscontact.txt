@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/customers/swisscontact/
 Content type: Web page
-Last modified: 2025-11-27T17:59:50+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T21:03:06+02:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -10,7 +10,6 @@ Swisscontact, a leading international development organization that promotes eco
 Stringent data protection requirements
 Swisscontact operates in multiple regions with varying regulatory requirements. Microsoft 365 serves as the backbone for the company’s infrastructure, enabling it to operate efficiently and focus on their mission of fostering sustainable development. Keepit provides extensive coverage for all key workloads in Microsoft 365, including Exchange Online, OneDrive, SharePoint and Teams.
 The company’s projects often involve sensitive data, including personal information and financial records, which means stringent data protection measures are paramount. Swisscontact required a solution that ensured the confidentiality, integrity, and availability of their Microsoft 365 data. Compliance with regulations such as GDPR, as well as safeguarding against data incidents and cyber threats, were other important criteria considered during the procurement process.
-Swisscontact is committed to transparency and accountability. This means we must always ensure data integrity and security.
 - Richard Schweizer,
 Senior ICT Manager at Swisscontact
 “Our primary goal was to find a service that could ensure the safety and integrity of our data, especially given the increasing complexity of our IT environment and the critical nature of our operations,” explains Richard Schweizer, Senior ICT Manager at Swisscontact.
@@ -19,6 +18,5 @@ By storing data locally within Switzerland, Keepit ensures compliance with Swiss
 Ease of use and favorable cost
 As a nongovernmental organization with limited financial resources, Swisscontact benefited from Keepit’s per-seat pricing structure. The flat rate includes unlimited data storage, and there are no additional fees for ingress, egress or data transfer.
 “Keepit provided their backup solution at a very favorable rate, enabling us to implement robust data protection measures without straining our budget,” adds Richard Schweizer, Senior ICT Manager at Swisscontact. The company also appreciated the user-friendly interface and ease of recovery.
-Keepit’s intuitive interface has made it easier for our team to manage backups and recoveries efficiently.
 - Richard Schweizer,
 Senior ICT Manager at Swisscontact

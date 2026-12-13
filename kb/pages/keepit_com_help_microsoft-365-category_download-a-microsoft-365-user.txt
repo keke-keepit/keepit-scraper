@@ -1,13 +1,15 @@
 Source URL: https://www.keepit.com/help/microsoft-365-category/download-a-microsoft-365-user/
 Content type: Web page
-Last modified: 2026-06-30T01:11:23+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-10T15:26:35+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
 Download a Microsoft 365 user
-Download an entire user
-Downloading a user will download all user data including the user's mailbox, contacts, tasks, calendar, and in-place archives.
-1. Select the connector from which you want to download.
-2. Find the user you want to restore. Navigate Users > user name, or use the search to locate the user.
-3. To the right of the user, select the Download icon. A folder with the user's data will be download to your browser’s default download location.
+Before you begin
+A user download includes all of that user's data: the mailbox, contacts, tasks, calendar, in-place archives, and Teams chats. You can't download Teams chats on their own. To get them, download the entire user.
+Download a user
+1. Select the connector that contains the user you want to download.
+2. Go to Users, and then find the user. You can also use the search to locate the user.
+3. In the row for the user, open the more options menu (three dots), and then select Download.
+Keepit saves a folder with the user's data to your browser's default download location.

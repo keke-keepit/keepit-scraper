@@ -1,0 +1,26 @@
+Source URL: https://www.keepit.com/help/platform-category/why-is-my-report-not-running/
+Content type: Web page
+Last modified: 2026-12-10T10:45:07+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Why is my report not running?
+A report stops running when Keepit can't generate it, or when you disable it. This article explains the causes and how to fix them.
+Symptoms
+The Status column in the Report hub shows Error.
+Two errors can stop a report from running:
+- The selected connectors were deleted.
+- The report has a configuration error.
+Cause: the selected connectors were deleted
+The most common cause is that you deleted all the connectors selected for the report. Keepit can't generate a report without a connector, so it stops sending the report.
+Fix: select available connectors
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Edit.
+3. In the Connectors dropdown, select one or more available connectors.
+4. Select Save.
+The Error status clears and Keepit resumes sending the report on its schedule.
+Cause: a configuration issue
+The report has a configuration error. If the problem continues, contact Support.
+The report is disabled
+If the status is Disabled, you turned off sending for the report. To resume delivery, enable the Send scheduled reports toggle.

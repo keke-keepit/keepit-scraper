@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/help/power-platform-dynamics-365-category/power-platform-dynamics-365-backup-coverage/
 Content type: Web page
-Last modified: 2026-11-27T15:40:12+01:00
-Retrieved: 2026-11-29
+Last modified: 2026-12-07T10:55:27+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -14,6 +14,7 @@ Related restore exceptions
 connection, queueitem, opportunityclose, syncopations, appaction, appconfig, appelement, appnotification, appsetting, appusersetting, comment, userrating, workflowdependency, post
 We back up the published (Live) version of Power Apps Canvas Apps. Draft or non-published changes are not supported due to Power Platform API limitations. Unpublished changes remain in the app’s most recent editor state and are not exposed through supported APIs. Once an app is published, it becomes part of what we can reliably capture and restore.
 This behavior is consistent with how Microsoft Power Apps handles app exports, which only include the published version.
+We back up Power Automate cloud flows that are still in development, including flows that have never been published. The flow must be part of a Microsoft solution and enabled. Keepit captures the latest draft; earlier draft versions are not retained in Keepit. Makers can review and restore earlier versions using Microsoft's built-in version history in the flow designer. See Drafts and versioning for solution-aware cloud flows.
 Entities used by the CRM applications of Microsoft Dynamics 365.
 Covered Dynamics 365 applications
 Dynamics 365 for Sales

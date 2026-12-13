@@ -1,12 +1,45 @@
 Source URL: https://www.keepit.com/help/product-updates/
 Content type: Web page
-Last modified: 2026-10-21T15:55:22+02:00
-Retrieved: 2026-10-25
+Last modified: 2026-12-11T14:37:15+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
 Keepit product updates
 ââWhat's new in the Keepit Platform
+10.28.0 - What's New in the Keepit Platform
+Platform: API documentation center (NEW)
+You now have one place to find current, accurate Keepit API documentation, so you can plan and complete integrations independently expanding the value from our API-first architecture.
+What's new
+Keepit API documentation now lives in a single, always-current location. You get:
+- Open access. You don't need to send a request, open a ticket, or wait for a reply.
+- Reference for 4 main APIs: Accounts, Products, Data Protection, and Reporting.
+- Guides to get you started: authentication, API versions, permissions, and guides for use-cases such as restoring items and bulk-restoring deleted items.
+- Tools: the Keepit Tools PowerShell module, and the Keepit Model Context Protocol (MCP) server, which lets you ask an AI assistant about your Keepit account in plain language.
+Why it matters
+Clear, current documentation helps you derive more value from the Keepit platform by building integrations with confidence and moving from planning to production sooner. You spend less time searching and asking questions, and more time delivering on business needs.
+Explore the API documentation center.
+Platform: Report hub (NEW)
+You now have one place in Keepit to find, generate, and manage your reports, so you can get the insights you need without managing them across dashboards.
+What's new
+The new Reports hub brings your reports together in a single place:
+- Data Protection Report, a backup health digest
+- Backup Coverage Report, now available as a standalone view
+You can browse the report catalog, generate reports on your own, and manage them from one place in Keepit.
+Why it matters
+Reports are easier to find and use. You can get clear, structured reports for technical teams and executives alike, ready for compliance submissions, quarterly business reviews, and internal reviews, without waiting on a request to Keepit.
+Watch the demo and read the help center article
+Platform: Faster, more consistent browsing and filtering
+Find the data you need quickly with one consistent way to browse, sort, and filter across all pages in Keepit, so you can get to the right information in less time.
+What's new
+Every list-based view in Keepit now shares the same modern design, with:
+- New filter bar with consistent sorting and filtering across views
+- New filtering experience to make it easier to activate multiple filters before applying changes.
+- A new Action Bar for actions like download, restore and labeling after selection.
+- Customizable pagination, so you choose how many items to see per page.
+- Updated Deleted Items button to make the state more visible.
+Why it matters
+Once you know how one list works, you know how they all work. Locating specific data takes less time, which helps during restores, audits, and compliance reviews, especially when you manage large volumes of backup data.
 10.27.0 - What's New in the Keepit Platform
 Salesforce: pre-restore storage impact insights
 You can now preview the storage impact of a Salesforce restore before it runs and choose whether to include or exclude files and attachments — so you stay in control of your storage limits.

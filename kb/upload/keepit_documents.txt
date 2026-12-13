@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — DOCUMENTS (PDFs)
-Generated: 2026-12-06
-Documents: 186
+Generated: 2026-12-13
+Documents: 188
 ============================================================
 
 Source URL: https://cppa.ca.gov/regulations/pdf/ccpa_statute.pdf
@@ -41612,6 +41612,137 @@ Head of IT Department at Handwerkskammer Aachen
 
 ------------------------------------------------------------
 
+Source URL: https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Henderson-Group-Customer-Story-EN.pdf
+Content type: PDF document
+Title: unknown
+Pages: 4
+Retrieved: 2026-12-13
+
+============================================================
+
+Closing the gap 
+between backed up 
+and recoverable
+Customer success story
+
+Closing the gap 
+between backed up 
+and recoverable 
+Henderson Group runs one of Northern Ireland's largest operations: warehousing, 
+wholesale, franchise retail, and food service, all on a single Microsoft 365 tenant. For Robert 
+Hargan, Sr. Tech Analyst, protecting that environment was never in doubt. Getting data back 
+when they needed it was another matter entirely.
+Ireland
+LOCATION
+Food distribution
+INDUSTRY
+4,000+
+EMPLOYEES
+Stored data isn't the same as recoverable data
+Henderson Group came to Keepit after using a 
+different SaaS backup platform for Microsoft 365. 
+Data was being captured, but the path from backup to 
+restore was slow, unintuitive, and harder than it 
+needed to be. "We weren't overly happy with how 
+user-friendly it was," says Hargan. 
+
+The licensing model added another layer of friction. 
+Tied to storage volume rather than user count, costs 
+and complexity grew in lockstep with SharePoint 
+usage. Henderson Group needed a better fit. 
+
+A platform that fits the way IT teams work 
+Redsquid Group (formerly S3) introduced Henderson 
+Group to Keepit, and the evaluation was quick. Where 
+the previous solution required specialist knowledge 
+to navigate a restore, Keepit was approachable for 
+anyone. 
+Customer success story
+“It's one thing to have data 
+backed up. Getting it back to 
+where it needs to be is 
+another. With Keepit, that 
+part is finally easy.”
+Robert Hargan 
+Sr. Tech Analyst 
+Henderson Group
+2
+
+“If someone needs to access their old emails, we just send them a 
+secure restore link.”
+Robert Hargan 
+Sr. Tech Analyst 
+Henderson Group
+Data residency also shaped the decision. 
+Henderson Group needed backup data stored 
+within Europe and in a defined geographic 
+location. Keepit's independent cloud 
+infrastructure runs on its own network, separate 
+from the SaaS vendors it protects, so backup data 
+stays exactly where it needs to be. For a team 
+managing both on-premises infrastructure and a 
+growing SaaS estate, having a platform built 
+specifically for SaaS rather than one trying to cover 
+everything was part of the appeal.
+
+The licensing model was also a factor. Keepit 
+charges per user, with storage that scales with the 
+organization rather than capping at a fixed volume. 
+As SharePoint usage scaled, that model worked 
+with them rather than against them. Henderson 
+Group now protects Microsoft 365 (Exchange, 
+OneDrive, SharePoint, Teams, and Entra ID) across 
+their full tenant, all from a single platform. 
+Recovery, simplified 
+Since going live, the value has shown up in 
+everyday moments. When a user account gets 
+deleted, the team creates a new account and 
+restores the mailbox directly from Keepit rather 
+than navigating Microsoft's native recovery 
+process. The restore-link feature has been another 
+standout: when an employee leaves, a manager 
+can share a secure link giving them access to their 
+archived emails, no IT ticket required. 
+
+Beyond mailbox restores, Keepit also protects 
+Teams chat, an area where several other solutions 
+fall short. Henderson Group has since expanded to 
+Jira and Confluence as their developers built out 
+those tools. "It's been very easy [adding 
+connectors], straightforward, and doesn't take up 
+too much time to implement at all," Hargan says. 
+Customer success story
+3
+
+As Henderson Group's SaaS footprint grows, the 
+platform is already in place to scale with it. Day-to-
+day administration is simpler, recovery is faster, 
+and there's confidence that if something goes 
+wrong, the data is there and recovery is 
+straightforward. That's what good SaaS backup is 
+supposed to deliver, and for Henderson Group, it 
+finally does. 
+About Henderson Group 
+Henderson Group are the owners of the SPAR, EUROSPAR, ViVO, ViVOXTRA and ViVO Essentials franchises 
+in Northern Ireland and have been distributing food and grocery-related products to the convenience retail 
+sector for over 120 years. The Group consists of four indigenous companies, each of which operates under 
+the Henderson Group banner. The Group is one of the largest employers in Northern Ireland with over 4,000 
+employees. 
+About Redsquid Group (formerly S3) 
+Redsquid is all about making a difference to their customers with the use of technology. As an innovative 
+provider of solutions within IoT, voice & data, cyber security, IT, cloud & technology services, Redsquid 
+improves customers businesses and operations. They make their customers more efficient, increase 
+productivity and reduce costs. 
+Your data. Here today. Here tomorrow.
+Keepit provides a true SaaS data protection platform purpose-built for the cloud by securing data in a vendor-
+independent cloud to safeguard essential business applications, boost cyber resilience, and future-proof data protection.
+For more information visit keepit.com or follow Keepit on LinkedIn.
+© 2026 Keepit. All rights reserved. Microsoft and Microsoft Entra ID are trademarks of the Microsoft group of companies.
+Customer success story
+4
+
+------------------------------------------------------------
+
 Source URL: https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-ITS-Zug-customercase-EN.pdf
 Content type: PDF document
 Title: unknown
@@ -45142,6 +45273,153 @@ granularity of their restore function.” 
 -  Thomas Ulrich 
 Head of Digital Workplace & Support Services 
 Saxo Bank
+
+------------------------------------------------------------
+
+Source URL: https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Scalepad-Customer-Story-EN.pdf
+Content type: PDF document
+Title: unknown
+Pages: 4
+Retrieved: 2026-12-13
+
+============================================================
+
+Keepit gives ScalePad 
+one recovery path 
+across its SaaS stack 
+Customer success story
+
+Keepit gives ScalePad 
+one recovery path across 
+its SaaS stack 
+ScalePad builds software for managed service providers (MSPs), and its own business runs 
+on software as a service (SaaS). Engineering, customer support, and daily collaboration all 
+depend on cloud applications. When the company's IT team set out to upgrade its data 
+protection strategy, the goal was one platform that covered its whole stack. Here's how and 
+why ScalePad chose Keepit, and what happened within weeks when a product development 
+team lost its shared workspace. 
+Canada
+LOCATION
+Software
+INDUSTRY
+235+
+EMPLOYEES
+A slow tool and uneven coverage made the 
+case for change
+ScalePad's users work across Google Workspace, Jira, 
+Jira Service Management, Confluence, and Zendesk, 
+with roughly 10 terabytes (TB) of data to protect. The 
+previous provider was slow and had reliability gaps. 
+Duston Turner, IT manager on the IT Operations team, 
+wanted a consistent way to back up and restore critical 
+data without separate tools or unprotected applications.
+
+One solution to protect their critical SaaS 
+applications
+Beyond Google Workspace, backup for Atlassian and 
+Zendesk were must-haves. ScalePad also needed the 
+ability to granularly restore individual items, boards, and 
+records, retention that supports its security and 
+compliance programs, and simple administration for a 
+lean team. 
+Customer success story
+“From Google Workspace to 
+our Atlassian apps to Zendesk, 
+Keepit has us covered in a 
+single platform.”
+Duston Turner 
+IT Manager 
+ScalePad 
+2
+
+“Keepit proved its value when we restored a lost team workspace 
+in place instead of rebuilding it by hand.”
+Duston Turner 
+IT Manager 
+ScalePad 
+Independence mattered, too. ScalePad wanted 
+copies of their critical data that are immutable, 
+encrypted, and stored apart from the SaaS 
+vendors. Keepit's SOC 2 Type II attestation added 
+confidence that the controls protecting that data 
+are independently verified. 
+
+Breadth was a major factor: Keepit covered the 
+apps ScalePad needed in one solution, which most 
+alternatives couldn't match without stitching 
+products together. After working with very slow 
+tools, speed counted, too. Additionally, data with 
+Keepit stays hot, with no rehydration period. 
+
+Keepit proved its value after restoring a 
+lost team workspace 
+Within the first few weeks, a product development 
+team lost the shared workspace it relies on every 
+day. Turner's team restored it in place from the 
+previous day's snapshot, and it was the moment 
+Keepit proved its value. 
+
+The first attempts ran into a conflict with 
+replacement items the team had created in the
+meantime. Keepit's support team diagnosed the 
+cause the same day, and everything was back 
+within about two days. The alternative was a 
+manual rebuild that would have taken significant 
+time and still wouldn't have recovered everything 
+the team had in place.
+
+Restores the team can trust, with very little 
+hands-on effort 
+Since deploying Keepit across ScalePad's core 
+applications, the IT team has needed very little 
+hands-on effort. Restores happen in place, so the 
+team doesn't have to re-import data manually. 
+Help desk configuration, like ticket routing rules 
+and saved responses, is protected along with the 
+data. Backups run fast without disrupting 
+production, and anomaly detection alerts the 
+team to unusual changes. 
+
+That gives ScalePad a recovery path independent 
+of the SaaS vendor. If an accidental deletion, a bad 
+bulk change, or a compromised account affects 
+one of those apps, the team has independent, 
+immutable backup data to recover from.
+Customer success story
+3
+
+“We get restores we can trust, in place 
+and without re-importing data, and 
+protection for our help desk 
+configuration, not just the data.”
+Duston Turner 
+IT Manager 
+ScalePad 
+Map every app, then test a real restore 
+Turner's advice: list every SaaS app that holds 
+business-critical data before you evaluate, not just 
+email and file storage. Jira, HR systems, and 
+support applications often hold critical data that 
+never gets backed up. Then test a real restore 
+during the evaluation, because restore is what 
+you're actually buying. 
+
+ScalePad now has one solution, one dashboard, 
+and a team that has already seen a restore work in 
+practice. Now the IT team can keep its attention on 
+the rest of its security and IT operations work. 
+About ScalePad
+ScalePad enables MSPs to shift from reactive service to strategic impact, using Customer Success as the 
+engine that drives trust, retention, and revenue. ScalePad’s platform unifies risk insights, client planning, and 
+success delivery, helping MSPs lead smarter conversations, close bigger deals, and show their value with 
+every client. Learn more at scalepad.com.
+Your data. Here today. Here tomorrow.
+Keepit provides a true SaaS data protection platform purpose-built for the cloud by securing data in a vendor-
+independent cloud to safeguard essential business applications, boost cyber resilience, and future-proof data protection.
+For more information visit keepit.com or follow Keepit on LinkedIn.
+© 2026 Keepit. All rights reserved. Microsoft and Microsoft Entra ID are trademarks of the Microsoft group of companies.
+Customer success story
+4
 
 ------------------------------------------------------------
 

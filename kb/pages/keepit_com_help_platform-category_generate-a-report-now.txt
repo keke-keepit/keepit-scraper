@@ -1,0 +1,28 @@
+Source URL: https://www.keepit.com/help/platform-category/generate-a-report-now/
+Content type: Web page
+Last modified: 2026-12-10T10:45:59+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Generate a report now
+Generate a report on demand for a date range you choose. Use this article to generate an existing report from the Report hub.
+Prerequisites
+Before you begin, make sure you have:
+- A role that can generate reports: Master Admin or Backup Admin
+- An existing report: To create one, see Schedule a report.
+Generate a report
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••).
+3. Select Generate now.
+4. In the Generate now panel, under Period, select a date range.
+5. Review the report settings in the panel. To change them, edit the report first.
+6. Select Generate.
+Keepit emails you a download link. The link expires after 7 days.
+Note: Generate now is unavailable when all connectors selected for the report were deleted. Edit the report and select from the available connectors.
+What's in the email
+The email includes:
+- The report name and the connector name, or the number of connectors if you selected more than one.
+- The snapshot the report is based on, if the report covers a single connector.
+- A download link to the report.
+The download link also appears on the Messages page.

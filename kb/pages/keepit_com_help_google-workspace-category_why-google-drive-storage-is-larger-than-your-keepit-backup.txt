@@ -1,0 +1,89 @@
+Source URL: https://www.keepit.com/help/google-workspace-category/why-google-drive-storage-is-larger-than-your-keepit-backup/
+Content type: Web page
+Last modified: 2026-12-07T12:44:20+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+The storage numbers in Google and the size of your Keepit backup measure different things, so they often don't match. A gap on its own doesn't mean data is missing from your backup. Three things can explain it:
+1. Google charges storage to the file's owner, not to whoever's folder the file sits in. Keepit backs up what's in each user's My Drive folder tree, so a file a user owns in someone else's folder is part of the folder owner's backup, not theirs.
+2. Google counts older file versions. Keepit backs up the current file.
+3. Google's storage quota also covers items outside Drive, such as Gmail and Google Photos.
+Google charges storage to the file owner
+In Google Drive, who owns a file and where it sits are separate things. Google states that files in shared folders use only the storage quota of the original file owner, never the recipient's.
+For example, Anna owns a folder and gives Paola edit access. Paola uploads a 2 GB video into it.
+- Paola owns the file, so the 2 GB counts toward Paola's quota. That's the number you see for her in the Google Admin console.
+- Anna's quota doesn't change, even though the file sits inside her folder.
+- The file appears in Anna's folder tree, not in Paola's My Drive.
+Keepit backs up each user's My Drive folder tree and trash. Paola's 2 GB file sits in Anna's folder, so it's part of Anna's backup, not Paola's. Keepit also doesn't back up files that a user owns that have no parent folder.
+The same rule applies in other situations:
+- A user shares a file and leaves it where it is. It's still theirs, even if colleagues add it to their own folders as shortcuts.
+- A user leaves a team or project. The files they created in shared folders stay theirs unless ownership is transferred, so they keep using that person's quota.
+- A user uploads files into a folder owned by an external organization. The creator is still the owner.
+Google counts older versions, Keepit backs up the current file
+In Google Drive, a file's size is the current version. Storage used is the current version plus any older versions Google keeps. Keepit backs up the current file at each snapshot, so its size matches size, not storage used.
+We tested this. We uploaded a 53 MB file, backed it up in Keepit, then replaced it with a 106 MB file using "Replace existing file" in the Google Drive web interface and backed it up again.
+Google kept the original 53 MB as an older version and counted it in Storage used. Nothing was missing from the backup.
+Two more things to know:
+- "Keep forever" adds storage. Marking an older version as "Keep forever" makes it count toward the user's storage. In our test with Google Drive for desktop, a file's Storage used rose from 510.6 MB to 891.1 MB after we marked its first version as "Keep forever." Editing a file in Drive for desktop didn't add storage on its own.
+- Keepit versions are snapshots. A Keepit version is the state of a file when a backup ran, about every 12 hours by default. It isn't every version created in Google Drive. If a file is saved several times between two backups, Keepit captures its state when the backup ran.
+Google may delete temporary versions automatically after 30 days or after 100 versions are stored. Versions marked "Keep forever" are kept and count toward the storage limit.
+How Keepit stores files
+For files you upload to Google Drive, Keepit shows the original file size. We compress and encrypt files when we store them, but that isn't reflected in the size Keepit shows, so compression doesn't cause a gap.
+Google Docs, Sheets, and Slides are native Google files, so Keepit exports them when it backs them up: Docs as .docx, Sheets as .xlsx, and Slides as .pptx. The size of the exported file can differ from the size Google counts for the original.
+Google's quota covers more than Drive
+A user's Google storage quota is shared across Google services. According to Google's storage documentation, it includes:
+- Google Drive files, including items in Drive trash.
+- Gmail messages and attachments, including the spam and trash folders.
+- Google Photos, for original-quality photos and videos.
+- Google Docs, Sheets, and Slides files created or edited after June 1, 2021.
+- Gmail: If you compare a user's total Google storage with their Keepit Drive backup, Gmail makes the gap wider. Compare Drive with Drive.
+- Google Photos: Keepit doesn't back up Google Photos today, so Photos storage never appears in the backup. Google counts original-quality photos and videos, plus Storage saver photos and videos backed up after June 1, 2021. The Admin console reports Photos storage as its own number, so you can subtract it from the total.
+- Drive trash: Keepit backs up Drive trash content, so trash isn't a reason for a gap.
+- Computers (Drive for desktop): Folders that Drive for desktop backs up from a computer appear under Computers in Drive, separate from My Drive, and may count toward the user's Drive storage. Keepit doesn't back up Computers today, so any storage they use wouldn't appear in the backup.
+- Suspended users: For suspended users, Keepit backs up Gmail and only the Drive files in non-native Google formats. Docs, Sheets, and Slides aren't backed up.
+What Keepit doesn't back up
+Keepit backs up the items listed on the Google Workspace backup coverage page. Anything not listed there isn't supported (as of June 2026, release 10.21.0). These are the items most likely to widen a gap between Google's numbers and Keepit's:
+Counts toward the user's Google storage, never appears in Keepit.
+Computers (Drive for desktop backups)
+No
+May count as Drive storage in Google. Never appears in Keepit.
+Docs, Sheets, and Slides of suspended users
+No
+Only Gmail and non-native Drive files are backed up for suspended users. Native files that Google refuses to export should show up as failed items in the logs.
+Other services not on the coverage page, such as Contacts, Chat, and Keep
+No
+Not listed on the coverage page, so not supported.
+Modern and classic Google Sites
+No
+Modern Sites has no public API. Classic Sites is deprecated.
+Shared drives with no usable member
+No
+Keepit needs a direct or indirect member to access a shared drive, so a shared drive whose only members are suspended or archived isn't backed up. Keepit marks it as inaccessible and logs it.
+Orphaned files (files with no parent folder)
+No
+A full backup walks Drive folder by folder from the root, so files with no parent are never listed and nothing is logged. They still count toward the owner's storage in Google.
+Google file types that can't be exported, such as My Maps
+No
+Keepit skips them, marks them as inaccessible, and logs a message.
+1. Compare Drive with Drive. In the Google Admin console, note the user's Drive storage on its own, separate from Gmail and Photos. Then compare it with the user's Drive total in Keepit.
+2. List the largest files the user owns. Ask the user to open the Storage page in Google Drive. It lists the files they own, largest first, wherever those files sit.
+3. Check where each large file lives. Open the file's details. If the file sits in someone else's folder or in a shared folder, that explains why it counts toward this user but doesn't show in their My Drive. Keepit backs up files where they sit, so a file in someone else's folder is missing from this user's Keepit total.
+4. Check for older versions. Open Manage versions on a large file. If it has older versions, or versions marked "Keep forever", Google counts them but Keepit doesn't.
+5. Check Google Photos. In the Google Admin console, go to Reporting, then Reports, then User Reports, then Accounts. Read Photos storage used (MB) for the user and subtract it from Total storage used. Google Photos is never part of the Keepit backup.
+6. Check for Computers. Ask the user to open Google Drive and look for Computers in the left navigation. If it lists computers with large folders, that data may count toward Drive storage, and it isn't in the Keepit backup.
+Advanced: list every file the user owns. Admins who use GAM (Google Apps Manager, a free command-line tool) can export every file a user owns, with its storage use and location:
+gam user user@example.com print filelist fields id,name,size,quotabytesused,trashed,owners,parents,driveid fullpath > files.csv
+Add up quotabytesused, which counts the current version plus older versions marked "Keep forever." Group the totals by trashed and by path to see where the storage sits. The overall total should be close to the user's Drive storage in the Admin console. The export holds file names and sizes only, but names can be sensitive, so store it safely and delete it when you're done. Try it on one user first, because a user with many files can take a long time.
+The GAM total won't match Keepit exactly. It will be closer to Google's figure than to Keepit's, for these reasons:
+- Keepit counts each file's size, not quotabytesused. quotabytesused also counts versions marked "Keep forever," and Keepit backs up only the current version.
+- GAM goes by owner. Keepit goes by each user's My Drive folder tree plus trash. That means Keepit includes files other people put in the user's folders, and misses files the user owns in someone else's folders or with no parent folder.
+- Keepit stores Docs, Sheets, and Slides as Office exports, so their sizes aren't comparable with Google's.
+- Shared drives don't count toward a user's quota. Leave files that have a driveid out of the GAM total.
+- The user's total in the Admin console also includes Gmail and Photos.
+If you want the storage back, the owner can delete files or versions they no longer need, or transfer ownership of files to someone else.
+What Keepit backs up and when to contact us
+For Google Drive, Keepit backs up files, folders, trash content, and item permissions, as well as shared drives and their contents. For the full list of supported items, see Google Workspace backup coverage.
+Contact Keepit Support if you've worked through the steps above and still see a difference you can't explain. Include these details so we can help faster:
+- The user's Drive storage in the Google Admin console and their Drive total in Keepit.
+- The GAM export for the one to three users with the biggest gap, comparing size with quotabytesused.

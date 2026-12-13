@@ -1,0 +1,30 @@
+Source URL: https://www.keepit.com/customers/scalepad/
+Content type: Web page
+Last modified: 2026-12-11T11:58:39+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Keepit gives ScalePad one recovery path across its SaaS stack
+ScalePad builds software for managed service providers (MSPs), and its own business runs on software as a service (SaaS). Engineering, customer support, and daily collaboration all depend on cloud applications. When the company's IT team set out to upgrade its data protection strategy, the goal was one platform that covered its whole stack. Here's how and why ScalePad chose Keepit, and what happened within weeks when a product development team lost its shared workspace.
+A slow tool and uneven coverage made the case for change
+ScalePad's users work across Google Workspace, Jira, Jira Service Management, Confluence, and Zendesk, with roughly 10 terabytes (TB) of data to protect. The previous provider was slow and had reliability gaps. Duston Turner, IT manager on the IT Operations team, wanted a consistent way to back up and restore critical data without separate tools or unprotected applications.
+One solution to protect their critical SaaS applications
+Beyond Google Workspace, backup for Atlassian and Zendesk were must-haves. ScalePad also needed the ability to granularly restore individual items, boards, and records, retention that supports its security and compliance programs, and simple administration for a lean team.
+Independence mattered, too. ScalePad wanted copies of their critical data that are immutable, encrypted, and stored apart from the SaaS vendors. Keepit's SOC 2 Type II attestation added confidence that the controls protecting that data are independently verified.
+Breadth was a major factor: Keepit covered the apps ScalePad needed in one solution, which most alternatives couldn't match without stitching products together. After working with very slow tools, speed counted, too. Additionally, data with Keepit stays hot, with no rehydration period.
+Duston Turner
+IT Manager ScalePad
+Keepit proved its value after restoring a lost team workspace
+Within the first few weeks, a product development team lost the shared workspace it relies on every day. Turner's team restored it in place from the previous day's snapshot, and it was the moment Keepit proved its value.
+The first attempts ran into a conflict with replacement items the team had created in the meantime. Keepit's support team diagnosed the cause the same day, and everything was back within about two days. The alternative was a manual rebuild that would have taken significant time and still wouldn't have recovered everything the team had in place.
+Duston Turner
+IT Manager ScalePad
+Restores the team can trust, with very little hands-on effort
+Since deploying Keepit across ScalePad's core applications, the IT team has needed very little hands-on effort. Restores happen in place, so the team doesn't have to re-import data manually. Help desk configuration, like ticket routing rules and saved responses, is protected along with the data. Backups run fast without disrupting production, and anomaly detection alerts the team to unusual changes.
+That gives ScalePad a recovery path that doesn't depend on the SaaS vendor. If an accidental deletion, a bad bulk change, or a compromised account affects one of those apps, the team has independent, immutable backup data to recover from.
+Duston Turner
+IT Manager ScalePad
+Map every app, then test a real restore
+Turner's advice: list every SaaS app that holds business-critical data before you evaluate, not just email and file storage. Jira, HR systems, and support applications often hold critical data that never gets backed up. Then test a real restore during the evaluation, because restore is what you're actually buying.
+ScalePad now has one solution, one dashboard, and a team that has already seen a restore work in practice. Now the IT team can keep its attention on the rest of its security and IT operations work.

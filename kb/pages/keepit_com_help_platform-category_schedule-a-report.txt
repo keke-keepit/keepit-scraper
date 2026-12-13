@@ -1,0 +1,56 @@
+Source URL: https://www.keepit.com/help/platform-category/schedule-a-report/
+Content type: Web page
+Last modified: 2026-12-10T10:47:09+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Schedule a report to have Keepit generate it automatically and email it to your recipients. Use this article to create a scheduled report, and to edit, disable, duplicate, or delete a report.
+Prerequisites
+Before you begin, make sure you have:
+- A role that can schedule reports: Master Admin or Backup Admin
+- At least one connector: Keepit generates the report from the connectors you select.
+Schedule a report
+1. Go to Insights > Report hub.
+2. Select Schedule report.
+3. On the Setup step, enter a name for the report in the Name field. For example, Weekly data protection summary.
+4. In Type, select Data protection or Backup coverage. Keepit shows the metrics included in the type. You can't change them.
+5. Select Next.
+6. On the Scope step, in the Workload dropdown, select a workload.
+7. In the Connectors dropdown, select one or more connectors, or select All connectors.
+8. In Data areas, select the data areas to include.This field appears only for Backup coverage reports. The available options depend on the workload and connectors you selected.
+9. Select Next.
+10. On the Delivery step, in the Recurrence dropdown, select Daily, Weekly, or Monthly.
+11. Set the day and time of delivery.
+12. In Recipients, enter the email addresses that receive the report.
+13. In Format, select the file format, and select Next.
+14. On the Summary step, review your selections, and select Schedule.
+Keepit adds the report to the Report hub and shows a notification that the report is scheduled.
+Note: If you select a connector that's still onboarding and has no snapshots yet, Keepit sends the report after the connector completes its first snapshot.
+Keepit shows and sets the time in your local time zone, based on your browser settings. There's no time zone selector.
+Keepit generates the first report at the next scheduled occurrence, not when you save the schedule. For example, if you schedule a weekly report for Monday at 09:00 on a Wednesday, the first report arrives the following Monday. To get a report right away, use Generate now. See Generate a report now.
+Edit a report
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Edit.
+3. Change the report settings.
+4. Select Save.
+In edit mode, you can change the name, workload, connectors, recurrence, and recipients. For Data protection reports, you can also change the format. For Backup coverage reports, you can also change the data areas. You can't change the report type.
+Disable or enable a report
+Disable a report to stop Keepit from sending it without deleting it. The report stays in the Report hub with the Disabled status.
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Edit.
+3. Disable the Send scheduled reports toggle. To resume delivery, enable it.
+4. Select Save.
+Duplicate a report
+Duplicate a report to create a new one with the same settings.
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Duplicate.
+Keepit shows a Report duplicated notification. The duplicate is listed in the Report hub.
+Note: Duplicate is unavailable when all connectors selected for the report were deleted.
+Delete a report
+When you delete a report, Keepit stops sending it, and recipients no longer receive it.
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Delete. Alternatively, open the report with Edit and select Delete.
+4. In the dialog, select Delete.
+Keepit shows a Report deleted notification.
+Important: Deleting a report is permanent. You can't undo it.

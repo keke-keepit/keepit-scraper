@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — HELP
-Generated: 2026-12-06
-Pages: 381
+Generated: 2026-12-13
+Pages: 386
 ============================================================
 
 Source URL: https://www.keepit.com/help/
@@ -11044,13 +11044,12 @@ The Reauthenticate button is disabled for GitHub. If the Keepit GitHub App requi
 
 Source URL: https://www.keepit.com/help/github-category/github-backup-coverage/
 Content type: Web page
-Last modified: 2026-05-29T14:55:05+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-10T18:04:28+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
 GitHub backup coverage
-GitHubBy 
 To enable GitHub backup and restore functionality, we use the Git Native Protocol (GNP), which facilitates direct and efficient transfer of repository data, including commits, branches, and objects, between client and server, bypassing the overhead of HTTP.
 The table below shows the detailed backup and restore coverage of the latest version of Keepit for GitHub.
 
@@ -12198,6 +12197,98 @@ Retrieved: 2026-07-21
 Why are Google Workspace items skipped during the backup?
 The most common reasons items are skipped during a backup are because we could not reach them due to such reasons as throttling, API failures, or inaccessibility from Google's side. The system will tag these items as skipped and try again to reach them during the next backup.
 Keepit also skips items that Google marks as malware or spam and does not allow us to process.
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/help/google-workspace-category/why-google-drive-storage-is-larger-than-your-keepit-backup/
+Content type: Web page
+Last modified: 2026-12-07T12:44:20+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+The storage numbers in Google and the size of your Keepit backup measure different things, so they often don't match. A gap on its own doesn't mean data is missing from your backup. Three things can explain it:
+1. Google charges storage to the file's owner, not to whoever's folder the file sits in. Keepit backs up what's in each user's My Drive folder tree, so a file a user owns in someone else's folder is part of the folder owner's backup, not theirs.
+2. Google counts older file versions. Keepit backs up the current file.
+3. Google's storage quota also covers items outside Drive, such as Gmail and Google Photos.
+Google charges storage to the file owner
+In Google Drive, who owns a file and where it sits are separate things. Google states that files in shared folders use only the storage quota of the original file owner, never the recipient's.
+For example, Anna owns a folder and gives Paola edit access. Paola uploads a 2 GB video into it.
+- Paola owns the file, so the 2 GB counts toward Paola's quota. That's the number you see for her in the Google Admin console.
+- Anna's quota doesn't change, even though the file sits inside her folder.
+- The file appears in Anna's folder tree, not in Paola's My Drive.
+Keepit backs up each user's My Drive folder tree and trash. Paola's 2 GB file sits in Anna's folder, so it's part of Anna's backup, not Paola's. Keepit also doesn't back up files that a user owns that have no parent folder.
+The same rule applies in other situations:
+- A user shares a file and leaves it where it is. It's still theirs, even if colleagues add it to their own folders as shortcuts.
+- A user leaves a team or project. The files they created in shared folders stay theirs unless ownership is transferred, so they keep using that person's quota.
+- A user uploads files into a folder owned by an external organization. The creator is still the owner.
+Google counts older versions, Keepit backs up the current file
+In Google Drive, a file's size is the current version. Storage used is the current version plus any older versions Google keeps. Keepit backs up the current file at each snapshot, so its size matches size, not storage used.
+We tested this. We uploaded a 53 MB file, backed it up in Keepit, then replaced it with a 106 MB file using "Replace existing file" in the Google Drive web interface and backed it up again.
+Google kept the original 53 MB as an older version and counted it in Storage used. Nothing was missing from the backup.
+Two more things to know:
+- "Keep forever" adds storage. Marking an older version as "Keep forever" makes it count toward the user's storage. In our test with Google Drive for desktop, a file's Storage used rose from 510.6 MB to 891.1 MB after we marked its first version as "Keep forever." Editing a file in Drive for desktop didn't add storage on its own.
+- Keepit versions are snapshots. A Keepit version is the state of a file when a backup ran, about every 12 hours by default. It isn't every version created in Google Drive. If a file is saved several times between two backups, Keepit captures its state when the backup ran.
+Google may delete temporary versions automatically after 30 days or after 100 versions are stored. Versions marked "Keep forever" are kept and count toward the storage limit.
+How Keepit stores files
+For files you upload to Google Drive, Keepit shows the original file size. We compress and encrypt files when we store them, but that isn't reflected in the size Keepit shows, so compression doesn't cause a gap.
+Google Docs, Sheets, and Slides are native Google files, so Keepit exports them when it backs them up: Docs as .docx, Sheets as .xlsx, and Slides as .pptx. The size of the exported file can differ from the size Google counts for the original.
+Google's quota covers more than Drive
+A user's Google storage quota is shared across Google services. According to Google's storage documentation, it includes:
+- Google Drive files, including items in Drive trash.
+- Gmail messages and attachments, including the spam and trash folders.
+- Google Photos, for original-quality photos and videos.
+- Google Docs, Sheets, and Slides files created or edited after June 1, 2021.
+- Gmail: If you compare a user's total Google storage with their Keepit Drive backup, Gmail makes the gap wider. Compare Drive with Drive.
+- Google Photos: Keepit doesn't back up Google Photos today, so Photos storage never appears in the backup. Google counts original-quality photos and videos, plus Storage saver photos and videos backed up after June 1, 2021. The Admin console reports Photos storage as its own number, so you can subtract it from the total.
+- Drive trash: Keepit backs up Drive trash content, so trash isn't a reason for a gap.
+- Computers (Drive for desktop): Folders that Drive for desktop backs up from a computer appear under Computers in Drive, separate from My Drive, and may count toward the user's Drive storage. Keepit doesn't back up Computers today, so any storage they use wouldn't appear in the backup.
+- Suspended users: For suspended users, Keepit backs up Gmail and only the Drive files in non-native Google formats. Docs, Sheets, and Slides aren't backed up.
+What Keepit doesn't back up
+Keepit backs up the items listed on the Google Workspace backup coverage page. Anything not listed there isn't supported (as of June 2026, release 10.21.0). These are the items most likely to widen a gap between Google's numbers and Keepit's:
+Counts toward the user's Google storage, never appears in Keepit.
+Computers (Drive for desktop backups)
+No
+May count as Drive storage in Google. Never appears in Keepit.
+Docs, Sheets, and Slides of suspended users
+No
+Only Gmail and non-native Drive files are backed up for suspended users. Native files that Google refuses to export should show up as failed items in the logs.
+Other services not on the coverage page, such as Contacts, Chat, and Keep
+No
+Not listed on the coverage page, so not supported.
+Modern and classic Google Sites
+No
+Modern Sites has no public API. Classic Sites is deprecated.
+Shared drives with no usable member
+No
+Keepit needs a direct or indirect member to access a shared drive, so a shared drive whose only members are suspended or archived isn't backed up. Keepit marks it as inaccessible and logs it.
+Orphaned files (files with no parent folder)
+No
+A full backup walks Drive folder by folder from the root, so files with no parent are never listed and nothing is logged. They still count toward the owner's storage in Google.
+Google file types that can't be exported, such as My Maps
+No
+Keepit skips them, marks them as inaccessible, and logs a message.
+1. Compare Drive with Drive. In the Google Admin console, note the user's Drive storage on its own, separate from Gmail and Photos. Then compare it with the user's Drive total in Keepit.
+2. List the largest files the user owns. Ask the user to open the Storage page in Google Drive. It lists the files they own, largest first, wherever those files sit.
+3. Check where each large file lives. Open the file's details. If the file sits in someone else's folder or in a shared folder, that explains why it counts toward this user but doesn't show in their My Drive. Keepit backs up files where they sit, so a file in someone else's folder is missing from this user's Keepit total.
+4. Check for older versions. Open Manage versions on a large file. If it has older versions, or versions marked "Keep forever", Google counts them but Keepit doesn't.
+5. Check Google Photos. In the Google Admin console, go to Reporting, then Reports, then User Reports, then Accounts. Read Photos storage used (MB) for the user and subtract it from Total storage used. Google Photos is never part of the Keepit backup.
+6. Check for Computers. Ask the user to open Google Drive and look for Computers in the left navigation. If it lists computers with large folders, that data may count toward Drive storage, and it isn't in the Keepit backup.
+Advanced: list every file the user owns. Admins who use GAM (Google Apps Manager, a free command-line tool) can export every file a user owns, with its storage use and location:
+gam user user@example.com print filelist fields id,name,size,quotabytesused,trashed,owners,parents,driveid fullpath > files.csv
+Add up quotabytesused, which counts the current version plus older versions marked "Keep forever." Group the totals by trashed and by path to see where the storage sits. The overall total should be close to the user's Drive storage in the Admin console. The export holds file names and sizes only, but names can be sensitive, so store it safely and delete it when you're done. Try it on one user first, because a user with many files can take a long time.
+The GAM total won't match Keepit exactly. It will be closer to Google's figure than to Keepit's, for these reasons:
+- Keepit counts each file's size, not quotabytesused. quotabytesused also counts versions marked "Keep forever," and Keepit backs up only the current version.
+- GAM goes by owner. Keepit goes by each user's My Drive folder tree plus trash. That means Keepit includes files other people put in the user's folders, and misses files the user owns in someone else's folders or with no parent folder.
+- Keepit stores Docs, Sheets, and Slides as Office exports, so their sizes aren't comparable with Google's.
+- Shared drives don't count toward a user's quota. Leave files that have a driveid out of the GAM total.
+- The user's total in the Admin console also includes Gmail and Photos.
+If you want the storage back, the owner can delete files or versions they no longer need, or transfer ownership of files to someone else.
+What Keepit backs up and when to contact us
+For Google Drive, Keepit backs up files, folders, trash content, and item permissions, as well as shared drives and their contents. For the full list of supported items, see Google Workspace backup coverage.
+Contact Keepit Support if you've worked through the steps above and still see a difference you can't explain. Include these details so we can help faster:
+- The user's Drive storage in the Google Admin console and their Drive total in Keepit.
+- The GAM export for the one to three users with the biggest gap, comparing size with quotabytesused.
 
 ------------------------------------------------------------
 
@@ -15161,17 +15252,19 @@ Please also note that in October 2020, Microsoft stopped supporting Basic Authen
 
 Source URL: https://www.keepit.com/help/microsoft-365-category/download-a-microsoft-365-user/
 Content type: Web page
-Last modified: 2026-06-30T01:11:23+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-10T15:26:35+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
 Download a Microsoft 365 user
-Download an entire user
-Downloading a user will download all user data including the user's mailbox, contacts, tasks, calendar, and in-place archives.
-1. Select the connector from which you want to download.
-2. Find the user you want to restore. Navigate Users > user name, or use the search to locate the user.
-3. To the right of the user, select the Download icon. A folder with the user's data will be download to your browser’s default download location.
+Before you begin
+A user download includes all of that user's data: the mailbox, contacts, tasks, calendar, in-place archives, and Teams chats. You can't download Teams chats on their own. To get them, download the entire user.
+Download a user
+1. Select the connector that contains the user you want to download.
+2. Go to Users, and then find the user. You can also use the search to locate the user.
+3. In the row for the user, open the more options menu (three dots), and then select Download.
+Keepit saves a folder with the user's data to your browser's default download location.
 
 ------------------------------------------------------------
 
@@ -20586,6 +20679,39 @@ Help center - Salesforce
 
 ------------------------------------------------------------
 
+Source URL: https://www.keepit.com/help/platform-category/about-the-report-hub/
+Content type: Web page
+Last modified: 2026-12-10T10:50:00+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+The Report hub is the one place to create, schedule, generate, and manage reports about your backups. This article explains what the hub does and how reports work.
+What you can do in the Report hub
+In the Report hub, you can:
+- Schedule reports for daily, weekly, or monthly email delivery.
+- Generate a report on demand.
+- Limit a report to a workload and specific connectors. For Backup coverage reports, also limit it to data areas.
+- Edit, duplicate, or delete existing reports.
+Report types
+Each report is based on one report type. The type defines the metrics in the report. You can't change the metrics when you create or edit a report.
+Keepit delivers Data protection reports as PDF or HTML and Backup coverage reports as CSV.
+Data protection report
+The Data protection report gives an overview of your backup and recovery activity for the past day, week, or month. You can create it for any supported workload. When you select several connectors, the report includes an overview for all of them and a breakdown for each connector.
+The Data recovery section breaks recovery jobs down by type: restore, item restore, ZIP download, and PST download.
+Backup insights
+The Backup insights section shows the number of recurrently skipped items:
+- No skipped items: Keepit reports that no recurrently skipped items were detected.
+- Skipped items found: Keepit reports the count and explains that these items were skipped across five or more consecutive backups, which can indicate gaps in your backup coverage.
+To find a report, use the filter at the top of the table. To act on a report, select More options (•••) in its row, then select Edit, Duplicate, Generate now, or Delete.
+Report statuses
+The Status column shows a tag only when a report needs your attention or isn't sending.
+Keepit sends each report by email to the recipients you add. Recipients don't need access to the Keepit platform. The email includes a download link that expires after 7 days.
+Who can use the Report hub
+The Report hub follows role-based access control. Reports include only data from connectors you have access to. Master Admins and Backup Admins can use the Report hub.
+
+------------------------------------------------------------
+
 Source URL: https://www.keepit.com/help/platform-category/add-and-manage-connection-applications/
 Content type: Web page
 Last modified: 2026-06-23T20:49:11+02:00
@@ -21555,6 +21681,37 @@ If additional assistance is required, you can contact Support and share the list
 
 ------------------------------------------------------------
 
+Source URL: https://www.keepit.com/help/platform-category/generate-a-report-now/
+Content type: Web page
+Last modified: 2026-12-10T10:45:59+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Generate a report now
+Generate a report on demand for a date range you choose. Use this article to generate an existing report from the Report hub.
+Prerequisites
+Before you begin, make sure you have:
+- A role that can generate reports: Master Admin or Backup Admin
+- An existing report: To create one, see Schedule a report.
+Generate a report
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••).
+3. Select Generate now.
+4. In the Generate now panel, under Period, select a date range.
+5. Review the report settings in the panel. To change them, edit the report first.
+6. Select Generate.
+Keepit emails you a download link. The link expires after 7 days.
+Note: Generate now is unavailable when all connectors selected for the report were deleted. Edit the report and select from the available connectors.
+What's in the email
+The email includes:
+- The report name and the connector name, or the number of connectors if you selected more than one.
+- The snapshot the report is based on, if the report covers a single connector.
+- A download link to the report.
+The download link also appears on the Messages page.
+
+------------------------------------------------------------
+
 Source URL: https://www.keepit.com/help/platform-category/generate-or-schedule-a-backup-coverage-report/
 Content type: Web page
 Last modified: 2026-06-23T22:26:23+02:00
@@ -21777,77 +21934,77 @@ As Keepit is designed from the ground up to provide this level of security, we b
 
 Source URL: https://www.keepit.com/help/platform-category/keepit-user-roles-and-permissions/
 Content type: Web page
-Last modified: 2026-10-12T14:12:19+02:00
-Retrieved: 2026-10-18
+Last modified: 2026-12-10T11:05:06+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
 Keepit offers eight predefined roles that can be assigned to users who need access to a Keepit account. A role is a set of permissions that defines what a user can do in the platform.
 Users can perform the actions of their roles only on connectors they have access to.
 Here's a table of available user roles and what permissions are available for each one:
-Configure connectors
+- Configure connectors
 User can configure connectors
-Delete connectors
+- Delete connectors
 User can delete connectors
-Reauthenticate connectors
+- Reauthenticate connectors
 User can reauthenticate connectors
 Monitoring
-View Data Protection Dashboard User can access theData Protection Dashboard
-View Data Monitoring Dashboard User can access the Data Monitoring Dashboard
-View Anomaly Monitoring Dashboard User can access the Anomaly Monitoring Dashboard
-View Usage Dashboard User can view seat usage
-View Job Monitor User can access the Job Monitor page
+- View Data Protection Dashboard User can access the Data Protection Dashboard
+- View Data Monitoring Dashboard User can access the Data Monitoring Dashboard
+- View Anomaly Monitoring Dashboard User can access the Anomaly Monitoring Dashboard
+- View Usage Dashboard User can view seat usage
+- View Job Monitor User can access the Job Monitor page
 Data Management & Sharing
-Browse connectors User can access Connectors page and browse through folders
-Preview and download files
+- Browse connectors User can access Connectors page and browse through folders
+- Preview and download files
 User can preview and download files, including as ZIP and PST files
-View secure shares
+- View secure shares
 User an access the secure shares page
-Create secure shares
+- Create secure shares
 User can share files or folders as secure shares
 Data Recovery
-Restore in place: skip
+- Restore in place: skip
 User can use the Restore Wizard to restore or import items in place using the "Skip duplicate items" method
-Restore in place: overwrite
+- Restore in place: overwrite
 User can use the Restore Wizard to restore or import items in place using the "Overwrite existing items" method
-Restore in place: rename
+- Restore in place: rename
 User can use the Restore Wizard to restore or import items in place using the "Rename duplicate items" method
-Restore to folder User can use the Restore Wizard to restore items to a new folder
-Restore to different location
+- Restore to folder User can use the Restore Wizard to restore items to a new folder
+- Restore to different location
 User can use the Restore Wizard to import items to a different user
 User can import a deleted user
 User can restore a SharePoint site to a different tenant
 User can restore a Salesforce organization to a different location
 User can restore Salesforce files using advanced restore
-Initiate item restore User can restore individual files and folders
+- Initiate item restore User can restore individual files and folders
 Compliance
-View RTBF page User can access RTBF page
-Assign RTBF labels
+- View RTBF page User can access RTBF page
+- Assign RTBF labels
 User can assign and remove RTBF labels
-Generate backup coverage reports
+- Generate backup coverage reports
 User can generate and download backup coverage reports
 Auditing
-View Audit Log
+- View Audit Log
 User can view the audit logs
 User & Token Management
-Create, edit, delete users User can create, edit, and delete users
-Manage access to connectors User can grant and restrict access to connectors to other users
+- Create, edit, delete users User can create, edit, and delete users
+- Manage access to connectors User can grant and restrict access to connectors to other users
 Support
-Manage all account tickets User can view and manage all tickets created by the account's users
+- Manage all account tickets User can view and manage all tickets created by the account's users
 Account Security
-View SSO configurations User can access the SSO page and view SSO configurations
-Manage SSO configurations
+- View SSO configurations User can access the SSO page and view SSO configurations
+- Manage SSO configurations
 User can create, edit, and delete SSO configurations
-Enable and configure MFA
+- Enable and configure MFA
 User can enable MFA for all users on an account
-Create SIEM integrations
+- Create SIEM integrations
 User can create SIEM integrations
 Advanced Management
-Advanced management
+- Advanced management
 User can create and update secure share policies
 User can skip captcha verification during user creation
-User can create Master Admin token if ACL is not provided
-User can view all token information, even of more privileged ones
+- User can create Master Admin token if ACL is not provided
+- User can view all token information, even of more privileged ones
 User can send activation email to a user
 User can manage access requests (list pending, accept, decline requests)
 User can access all connectors regardless of RBAC settings
@@ -22441,6 +22598,65 @@ Your connector is now revived and you will have access to your data.
 
 ------------------------------------------------------------
 
+Source URL: https://www.keepit.com/help/platform-category/schedule-a-report/
+Content type: Web page
+Last modified: 2026-12-10T10:47:09+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Schedule a report to have Keepit generate it automatically and email it to your recipients. Use this article to create a scheduled report, and to edit, disable, duplicate, or delete a report.
+Prerequisites
+Before you begin, make sure you have:
+- A role that can schedule reports: Master Admin or Backup Admin
+- At least one connector: Keepit generates the report from the connectors you select.
+Schedule a report
+1. Go to Insights > Report hub.
+2. Select Schedule report.
+3. On the Setup step, enter a name for the report in the Name field. For example, Weekly data protection summary.
+4. In Type, select Data protection or Backup coverage. Keepit shows the metrics included in the type. You can't change them.
+5. Select Next.
+6. On the Scope step, in the Workload dropdown, select a workload.
+7. In the Connectors dropdown, select one or more connectors, or select All connectors.
+8. In Data areas, select the data areas to include.This field appears only for Backup coverage reports. The available options depend on the workload and connectors you selected.
+9. Select Next.
+10. On the Delivery step, in the Recurrence dropdown, select Daily, Weekly, or Monthly.
+11. Set the day and time of delivery.
+12. In Recipients, enter the email addresses that receive the report.
+13. In Format, select the file format, and select Next.
+14. On the Summary step, review your selections, and select Schedule.
+Keepit adds the report to the Report hub and shows a notification that the report is scheduled.
+Note: If you select a connector that's still onboarding and has no snapshots yet, Keepit sends the report after the connector completes its first snapshot.
+Keepit shows and sets the time in your local time zone, based on your browser settings. There's no time zone selector.
+Keepit generates the first report at the next scheduled occurrence, not when you save the schedule. For example, if you schedule a weekly report for Monday at 09:00 on a Wednesday, the first report arrives the following Monday. To get a report right away, use Generate now. See Generate a report now.
+Edit a report
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Edit.
+3. Change the report settings.
+4. Select Save.
+In edit mode, you can change the name, workload, connectors, recurrence, and recipients. For Data protection reports, you can also change the format. For Backup coverage reports, you can also change the data areas. You can't change the report type.
+Disable or enable a report
+Disable a report to stop Keepit from sending it without deleting it. The report stays in the Report hub with the Disabled status.
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Edit.
+3. Disable the Send scheduled reports toggle. To resume delivery, enable it.
+4. Select Save.
+Duplicate a report
+Duplicate a report to create a new one with the same settings.
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Duplicate.
+Keepit shows a Report duplicated notification. The duplicate is listed in the Report hub.
+Note: Duplicate is unavailable when all connectors selected for the report were deleted.
+Delete a report
+When you delete a report, Keepit stops sending it, and recipients no longer receive it.
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Delete. Alternatively, open the report with Edit and select Delete.
+4. In the dialog, select Delete.
+Keepit shows a Report deleted notification.
+Important: Deleting a report is permanent. You can't undo it.
+
+------------------------------------------------------------
+
 Source URL: https://www.keepit.com/help/platform-category/set-up-a-siem-integration/
 Content type: Web page
 Last modified: 2026-06-23T23:40:38+02:00
@@ -22999,8 +23215,8 @@ Notes:
 
 Source URL: https://www.keepit.com/help/platform-category/using-the-data-protection-dashboard/
 Content type: Web page
-Last modified: 2026-06-23T22:07:31+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-10T10:08:59+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -23012,7 +23228,6 @@ Overview
 The dashboard includes the following sections:
 - Connector Health Statuses
 - Backup Status
-- Backup Coverage Report
 - Backup Coverage
 - Backup Integrity (coming soon)
 - Recovery Insights
@@ -23032,29 +23247,26 @@ To see the breakdown of automatic versus manual backups, hover over the card.
 Total backup size
 When viewing all connectors, this reflects the total size of data backed up across all connectors for the selected workload.
 For individual connectors, the displayed size represents the current backup size. Hovering over the card reveals how the data size has changed between the previous and current snapshots.
-Backup coverage report (Microsoft 365 connectors)
-This card enables you to easily generate and download backup coverage reports. These reports provide a detailed overview of backed-up users, SharePoint sites, and Groups & Teams within your Microsoft 365 connector.
-Please note that only master admins and backup admins can generate and download backup coverage reports.
 Backup coverage 
 This card offers an overview of what was backed up during a selected month. It displays the total number of units selected for backup and the number of units successfully covered.
 Note: In Microsoft 365 connectors, discrepancies in the numbers may occur if users selected for backup do not have assigned licenses, as their data cannot be accessed.
 Examples of units for various workloads:
 - Microsoft 365
- Top-level folders, such as Exchange mailboxes and SharePoint sites
+Top-level folders, such as Exchange mailboxes and SharePoint sites
 - Entra ID
- Top-level folders, such as users and groups
+Top-level folders, such as users and groups
 - Salesforce
- Items in object, metadata, attachments, and files folders
+Items in object, metadata, attachments, and files folders
 - Google Workspace
- Top-level folders, such as users and shared drives
+Top-level folders, such as users and shared drives
 - Dynamics 365
- Top-level folders, such as environments, accounts, contacts
+Top-level folders, such as environments, accounts, contacts
 - Power BI
- Top-level folders, such as workspaces and dataflows
+Top-level folders, such as workspaces and dataflows
 - Azure DevOps
- Top-level folders, such as organizations and projects
+Top-level folders, such as organizations and projects
 - Zendesk
- Top-level folders, such as team members and tickets
+Top-level folders, such as team members and tickets
 Backup integrity
 This feature tracks items – any content type in the backup, such as folders, files, or objects – that are consistently skipped during backups.
 By analyzing multiple recent snapshots (approximately the last 5 backups), we can identify potentially vulnerable items that may require attention.
@@ -23469,6 +23681,35 @@ The way SSO works is that as soon as you enter an email address, the service pro
 If you are not already logged in to Microsoft, then you can log in with the same user (i.e., the email address entered above and the user's password), and Microsoft will redirect you to Keepit.
 If you are already logged in to Microsoft and the user is a part of the SSO configuration, then Microsoft will automatically use those credentials to log you in to Keepit.
 And so to avoid this situation where Keepit automatically uses the credentials of the user logged in to Microsoft, we recommend using an incognito window.
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/help/platform-category/why-is-my-report-not-running/
+Content type: Web page
+Last modified: 2026-12-10T10:45:07+01:00
+Retrieved: 2026-12-13
+
+============================================================
+
+Why is my report not running?
+A report stops running when Keepit can't generate it, or when you disable it. This article explains the causes and how to fix them.
+Symptoms
+The Status column in the Report hub shows Error.
+Two errors can stop a report from running:
+- The selected connectors were deleted.
+- The report has a configuration error.
+Cause: the selected connectors were deleted
+The most common cause is that you deleted all the connectors selected for the report. Keepit can't generate a report without a connector, so it stops sending the report.
+Fix: select available connectors
+1. Go to Insights > Report hub.
+2. In the row of the report, select More options (•••), then select Edit.
+3. In the Connectors dropdown, select one or more available connectors.
+4. Select Save.
+The Error status clears and Keepit resumes sending the report on its schedule.
+Cause: a configuration issue
+The report has a configuration error. If the problem continues, contact Support.
+The report is disabled
+If the status is Disabled, you turned off sending for the report. To resume delivery, enable the Send scheduled reports toggle.
 
 ------------------------------------------------------------
 
@@ -26628,8 +26869,8 @@ The Power Apps service User permission lets the connector export canvas app pack
 
 Source URL: https://www.keepit.com/help/power-platform-dynamics-365-category/power-platform-dynamics-365-backup-coverage/
 Content type: Web page
-Last modified: 2026-11-27T15:40:12+01:00
-Retrieved: 2026-11-29
+Last modified: 2026-12-07T10:55:27+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
@@ -26642,6 +26883,7 @@ Related restore exceptions
 connection, queueitem, opportunityclose, syncopations, appaction, appconfig, appelement, appnotification, appsetting, appusersetting, comment, userrating, workflowdependency, post
 We back up the published (Live) version of Power Apps Canvas Apps. Draft or non-published changes are not supported due to Power Platform API limitations. Unpublished changes remain in the app’s most recent editor state and are not exposed through supported APIs. Once an app is published, it becomes part of what we can reliably capture and restore.
 This behavior is consistent with how Microsoft Power Apps handles app exports, which only include the published version.
+We back up Power Automate cloud flows that are still in development, including flows that have never been published. The flow must be part of a Microsoft solution and enabled. Keepit captures the latest draft; earlier draft versions are not retained in Keepit. Makers can review and restore earlier versions using Microsoft's built-in version history in the flow designer. See Drafts and versioning for solution-aware cloud flows.
 Entities used by the CRM applications of Microsoft Dynamics 365.
 Covered Dynamics 365 applications
 Dynamics 365 for Sales
@@ -26970,13 +27212,46 @@ Note: The "Your connector needs to be reauthenticated" status will disappear onl
 
 Source URL: https://www.keepit.com/help/product-updates/
 Content type: Web page
-Last modified: 2026-10-21T15:55:22+02:00
-Retrieved: 2026-10-25
+Last modified: 2026-12-11T14:37:15+01:00
+Retrieved: 2026-12-13
 
 ============================================================
 
 Keepit product updates
 ââWhat's new in the Keepit Platform
+10.28.0 - What's New in the Keepit Platform
+Platform: API documentation center (NEW)
+You now have one place to find current, accurate Keepit API documentation, so you can plan and complete integrations independently expanding the value from our API-first architecture.
+What's new
+Keepit API documentation now lives in a single, always-current location. You get:
+- Open access. You don't need to send a request, open a ticket, or wait for a reply.
+- Reference for 4 main APIs: Accounts, Products, Data Protection, and Reporting.
+- Guides to get you started: authentication, API versions, permissions, and guides for use-cases such as restoring items and bulk-restoring deleted items.
+- Tools: the Keepit Tools PowerShell module, and the Keepit Model Context Protocol (MCP) server, which lets you ask an AI assistant about your Keepit account in plain language.
+Why it matters
+Clear, current documentation helps you derive more value from the Keepit platform by building integrations with confidence and moving from planning to production sooner. You spend less time searching and asking questions, and more time delivering on business needs.
+Explore the API documentation center.
+Platform: Report hub (NEW)
+You now have one place in Keepit to find, generate, and manage your reports, so you can get the insights you need without managing them across dashboards.
+What's new
+The new Reports hub brings your reports together in a single place:
+- Data Protection Report, a backup health digest
+- Backup Coverage Report, now available as a standalone view
+You can browse the report catalog, generate reports on your own, and manage them from one place in Keepit.
+Why it matters
+Reports are easier to find and use. You can get clear, structured reports for technical teams and executives alike, ready for compliance submissions, quarterly business reviews, and internal reviews, without waiting on a request to Keepit.
+Watch the demo and read the help center article
+Platform: Faster, more consistent browsing and filtering
+Find the data you need quickly with one consistent way to browse, sort, and filter across all pages in Keepit, so you can get to the right information in less time.
+What's new
+Every list-based view in Keepit now shares the same modern design, with:
+- New filter bar with consistent sorting and filtering across views
+- New filtering experience to make it easier to activate multiple filters before applying changes.
+- A new Action Bar for actions like download, restore and labeling after selection.
+- Customizable pagination, so you choose how many items to see per page.
+- Updated Deleted Items button to make the state more visible.
+Why it matters
+Once you know how one list works, you know how they all work. Locating specific data takes less time, which helps during restores, audits, and compliance reviews, especially when you manage large volumes of backup data.
 10.27.0 - What's New in the Keepit Platform
 Salesforce: pre-restore storage impact insights
 You can now preview the storage impact of a Salesforce restore before it runs and choose whether to include or exclude files and attachments — so you stay in control of your storage limits.
