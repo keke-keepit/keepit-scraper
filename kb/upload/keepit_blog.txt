@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — BLOG
-Generated: 2026-12-13
-Pages: 143
+Generated: 2026-12-20
+Pages: 145
 ============================================================
 
 Source URL: https://www.keepit.com/blog/
@@ -211,6 +211,53 @@ Welcome the genius, keep the keys.
 Agentic AI doesn’t have to be chaotic, but it does have to be contained. When you have a trustworthy, immutable source of truth and rollback, you can take bigger swings and learn faster without losing control. And if it goes wrong, it’s not a catastrophe; it’s a reversal.
 Rollback turns risky autonomy into an advantage.
 Rollback isn’t just protection, it’s what makes experimentation responsible. Agentic AI will be a force multiplier if every action can be explained, bounded, and rolled back. That’s how you get speed and safety at once.
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/blog/ai-resilience-starts-with-the-foundation/
+Content type: Web page
+Last modified: 2026-12-18T08:51:17+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+AI resilience starts with the foundation: What we have today and what we're building
+Most conversations about AI risk stay abstract. At a recent event in London, my job was to bring the discussion down to earth: What does all of this mean for the product, what do we have today, and what are we building next?
+Here's what I told the room.
+The agent has your permissions
+Start with how agents actually work inside an organization. An agent acts on behalf of the person who runs it, with that person's permissions. So, when a systems administrator uses an agent for something entirely innocent and the agent does something unintended, it does it with administrator privileges.
+That makes this an internal risk. Nobody broke in from the outside. The organization compromises itself, and a lot of companies haven't yet realized how much danger that creates.
+Our customers see that risk. They're starting to ask what rolling out AI would mean for them, and how we can help protect their data when they do. They're also watching the incidents pile up: AI that goes rogue or runs unmanaged without anybody tracking what it's doing.
+What's already in place
+We designed Keepit long before AI agents existed. As it turns out, the architecture we built puts us in a great position to support what our customers are doing with AI right now.
+Independence. We run our own infrastructure in independent data centers, with no dependence on hyperscalers. If a SaaS application or a hyperscaler goes down, your backup data stays reachable. You can't keep working inside the application, but you can access your data, download it, move it, and show it to the people who need it.
+Immutability. Backed-up data can only be added to. Neither a person nor an AI agent can change data that's already been backed up, which matters even more in the AI era.
+Point-in-time recovery. Because of how our snapshots work, you can always get back to a point before something went wrong. If an agent went rogue last week, or you need to see a record as it stood a year or two ago, you can pull up a version you know is untouched.
+Roadmap: What we're building next
+That's the foundation, and what we're building on top of it, as part of AI Truth Cloud, falls into three areas. Not everything on our roadmap is about AI, and we're still adding the business applications customers ask for, but AI is a core focus.
+1. Coverage that follows AI
+We protect 19 SaaS applications today, with three more due in the next couple of months and a roadmap for another 10. A growing share of that roadmap is about AI.
+- The AI tools themselves. AI Connector Backup extends our protection to the AI tools companies rely on, including the agents, skills, and projects they create. We have teams building support for Claude and Microsoft Copilot, with Google Gemini to follow, and we're looking at ChatGPT and Lovable.
+- Identity, for agents too. We already protect Microsoft Entra ID and Okta. Identity and access management now covers agents as well as people, and customers need to see what their agents are doing, not only their employees. Both vendors are adding AI capabilities, and we'll support those too.
+- AI-generated code. Tools like Claude and Lovable write code that ends up in repositories. We already back up GitHub, and GitLab support arrives in the new year.
+- AI inside the applications you already use. Almost every SaaS application now has an AI layer: Agentforce in Salesforce, Rovo across Atlassian products, and agents in IT service management (ITSM) tools such as ServiceNow and Jira Service Management. We're expanding our existing coverage to account for these AI features, and every new application we add will take them into account. ServiceNow ITSM, probably the most requested addition in Keepit's history, arrives early 2027.
+2. From one application to whole workflows
+AI also changes how work moves. An agent might pull a ticket from one application, process it in Jira, and mark it complete in another. Protecting one application at a time doesn't capture that workflow.
+Customers and partners are telling us they want to track what their agents are doing, not only back up the data those agents create. Tracking and auditing a workflow across applications is something we're looking into, because that's how customers are starting to use AI.
+3. Keepit for agents
+The third area is about letting agents work with Keepit directly, and giving them a safe place to do it.
+Keepit goes headless
+We built our first Model Context Protocol (MCP) server about 18 months ago, and we were deliberately cautious with it. It's read-only: You can analyze your backup metadata and check whether a backup ran, and that's about it.
+Now we're opening it up. A new team is working on backup and restore through the Keepit MCP platform, so customers can work with Keepit directly through APIs and AI tools instead of the Keepit interface. That covers analysis, reporting, automation when something hasn't gone to plan, and restores that run automatically.
+The same goes for partners. Most of our business runs through the channel, and managed service providers (MSPs) and distributors will be able to use the MCP to create and manage customer accounts instead of working through the Partner Management Console (PMC). That gives them more flexibility and more control, and it's a faster way to serve their customers.
+The AI Safe Room (upcoming)
+Many companies still tell employees they can't use AI, or that they can use only parts of it. That's going to change, and teams are already asking for access to their data in a safe environment where they can work with Claude or another tool.
+Keepit AI Safe Room will be built for that. It brings together data from the AI tools themselves, AI-generated code in Git repositories, identity systems such as Entra ID and Okta, the AI assistants in tools like Atlassian, Miro, and monday.com, and the business and productivity applications we already protect. All of it sits in an environment that's completely disconnected from production.
+Inside the Safe Room, you can train agents on a copy of your data and let them analyze it, report on it, and investigate it. If something goes wrong, production isn't affected. You can throw the environment away and start again. Once you're happy with the results, you can use that output to feed other tools and agents.
+Customers manage their own Safe Room and decide what goes into it. To start, that will be data from the applications we protect.
+Start with data you can trust
+The hype around AI is fading, and for our customers it's becoming a reality. Before they let agents near their core business data, they need to know that data is safe: backed up independently, immutable, and recoverable to a point before anything went wrong.
+That foundation is already in place, and everything on the roadmap builds on it. With data you can trust underneath, you will be able to test agents in the Safe Room, connect them through the MCP, and put them to work, knowing you can get back to a known-good state.
 
 ------------------------------------------------------------
 
@@ -2126,6 +2173,53 @@ So, where do you start?
 - Upgrade your backup strategy. Modern 3-2-1 isn’t optional — it’s essential.
 - Prove resilience. Test. Document. Be ready.
 Because if you’re not thinking about this now, I promise you — regulators will make you do it later. You don’t have to love regulations, but you do have to prepare to live with them.
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/blog/data-sovereignty-control/
+Content type: Web page
+Last modified: 2026-12-14T13:39:25+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+Who controls your data? What new Omdia research says about data sovereignty, AI, and governance
+Ask a room of IT professionals what data sovereignty means, and you'll hear about borders, jurisdiction, regulation, and geopolitics. Underneath those answers is the same question: Who controls your data? For a security leader, that comes down to something practical. If something happens, can we still get to it?
+A new Omdia study commissioned by Keepit helps answer it. For the e-book, "Data Sovereignty in a Fast-Changing World," Omdia surveyed 450 IT professionals in the U.S., Canada, the U.K., Germany, France, Spain, and Italy in August 2026 [p. 26]. Reading the results, I see a clear pattern.
+Organizations know what they want from sovereignty, and they feel the pressure building. Where they struggle is with the data outside their established processes. AI data tops that list, and governance is still catching up.
+What is data sovereignty? It starts with control
+Asked how they define data sovereignty, the largest group of respondents (45%) chose control over data. Omdia describes it as "primarily about the ability to exercise control over data, including where it is stored, who has access to it, and where it may be processed" [p. 9].
+Location is part of that definition. So are access and processing: who can reach the data and under which jurisdiction it's handled. Respondents who chose other definitions put legal frameworks, geographic boundaries, or local regulation first. Omdia notes there's no overall consensus, but control is the most common thread.
+Framing sovereignty as control turns a legal and political debate into questions an IT team can answer. Where does our data live? Who can reach it? Which providers do we depend on, and what happens if conditions change?
+The stakes are rising
+Few organizations expect the pressure to ease. Eighty percent of respondents believe data sovereignty requirements will become more stringent over the next three to five years [p. 6]. Regulation tops the list of drivers. Regulatory compliance requirements, such as the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA), were cited by 57% of respondents, more than any other factor [p. 10].
+Geopolitics adds another layer, and it makes sovereignty a continuity question. More than half of respondents (54%) are extremely or very concerned that geopolitical or legal action could interrupt access to technology they already depend on [p. 22]. Owning your data means little if you can't reach it when something goes wrong.
+Control is weakest outside production
+AI is reshaping the conversation: 85% of organizations agree AI is significantly impacting the way they approach data sovereignty [p. 18]. It's also where control is weakest. AI training data, prompts, and model outputs top the list of data that's hardest to bring into compliance with sovereignty requirements, ahead of data held by third parties, backup and archive data, and SaaS application data. Primary production data sits near the bottom.
+That doesn't make AI data uniquely risky. To me, it's another kind of cloud data. Look at what sits near the top of the list with it: data held by third parties, backup and archive data, and SaaS application data. Each sits outside the processes built for production data, because it's new, copied, or held by someone else. What the research shows is lag. AI tools arrived faster than governance, protection, and policy could follow, and organizations are feeling the growing pains. Third-party applications, backup services, and policies will catch up, and the gap will narrow. Organizations don't need to wait for that.
+Governance starts with knowing your data
+Treating data appropriately depends on knowing what it is, and the research points to a blind spot. Organizations tend to rate their overall understanding of their data highly, but their data classification often doesn't back that up. Omdia notes that this potentially exposes "gaps in their ability to achieve effective data sovereignty" [p. 19].
+Classification is where I'd start, because it's the foundation of governance. It tells you which data falls under which rules, where it may be stored, and who may access it. Without it, sovereignty policies rest on assumptions, and governance can't reach the data that needs it most.
+AI shows why. Internal policies restrict how some AI tools may be used, yet business data still finds its way into them. That's a familiar shadow IT problem, and it complicates sovereignty, because you can't classify or control data you don't know is there.
+Independent backup is where you take control back
+For data on someone else's platform, much of the control sits with the provider, which runs the infrastructure and sets the terms of the service. Email, files, identities, and collaboration run on a handful of SaaS applications, and AI tools are adding to that list. If every copy of that data sits inside the provider's own environment, your access to your data depends on your access to that provider.
+How you protect that data is the part you decide for yourself. An independent, immutable backup of your SaaS data, kept outside the provider's environment, lets you choose where that data lives, who holds it, and how you reach it if the service becomes unavailable.
+Backup is also where sovereignty and compliance meet. Backup copies are data too, so where they're stored and who can access them matters as much as it does for production data. Keeping backups in specific geographies, with copies that can't be altered and can be recovered, can support compliance efforts where requirements on data location and recovery apply.
+Five steps, both sides of the boundary
+Organizations already know how to protect the systems they run themselves. The same five steps apply to data on someone else's platform (AI data included). What changes is the question each step asks.
+- Map. Find and classify your data, including in SaaS applications, third parties, and the AI tools your teams already use, whether sanctioned or not.
+- Expose. List the providers you depend on, which jurisdiction each one operates under, and what you don't control.
+- Define. Set governance rules and recovery objectives for each class of data, including where it may be stored and who may access it, and document where the provider falls short.
+- Secure. Keep an independent copy outside the provider's environment, so a problem at your provider is far less likely to become a problem with your backups. Immutable backup data gives you a known-good version to restore after accidental deletion, corruption, or a ransomware attack.
+- Test. Restore from that independent copy on a schedule. If you can't reach your data when the provider can't be reached, your control has limits.
+Control is an architecture decision
+The first three steps start with your own organization. Steps four and five depend on how SaaS data protection is designed. With Keepit, the independent copy from step four sits in a separate, dedicated infrastructure, in our independent, vendor-neutral cloud, and backed-up data and metadata are immutable.
+The storage rules you set in step three hold as well: customers choose the region where their backup data is stored, and it stays there. Data backed up in the U.S. stays in the U.S., and data backed up in the EU stays in the EU. And for step five, customers can access their data even if they lose access to Microsoft or another SaaS provider, so a restore doesn't depend on the provider being reachable.
+So, who controls your data?
+The research doesn't describe a crisis, it describes growing pains: new kinds of data, new dependencies, and governance working to catch up. Security and IT teams have worked through that pattern before, and the same discipline applies again.
+Control comes from three things you can act on now: knowing what data you have and where it lives, naming the providers you depend on, and keeping an independent copy you can reach no matter whatever changes. If you're deciding where to begin, start with classification. Everything else in data sovereignty builds on it.
+Read the full research
+The e-book also covers who owns data sovereignty decisions, the challenges organizations face, and the trade-offs they're prepared to accept.
 
 ------------------------------------------------------------
 

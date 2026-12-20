@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/services/backup-microsoft-365/
 Content type: Web page
-Last modified: 2026-10-01T18:07:12+02:00
-Retrieved: 2026-11-01
+Last modified: 2026-10-01T21:28:52+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -150,7 +150,9 @@ Keepit’s independent cloud architecture helps keep backup data separate from t
 Keepit also supports Microsoft 365 data protection for regulatory requirements including HIPAA/HITRUST, FINRA, FISMA, GDPR, and NIS2. Its ransomware-resilient platform combines immutable and air-gapped backup with recovery capabilities designed to help organizations maintain business continuity after a ransomware incident.
 Yes. Keepit is designed for granular restore, so IT admins can recover specific files, emails, or records without restoring an entire account or environment.
 Fast search helps you find the right item across users, SaaS applications, and backup snapshots. You can then restore it to its original location with the original folder structure and metadata intact, so recovered data is ready to use. Depending on the SaaS application, other options include sharing the data or downloading it, such as a PST download for Microsoft 365 mailboxes.
-Keepit also supports larger recoveries, including prioritized restore of business-critical data and restores of multiple terabytes per day, and its point-in-time restore lets you recover data as it existed before a deletion or change. Because all backup data is kept always-hot, there is no rehydration delay and no extra fee for restores.
-Yes. Options include manually exporting mailboxes to PST files, relying on Microsoft's built-in retention features, and using a dedicated third-party backup service. Manual exports only protect you when someone remembers to run them. Under Microsoft's shared responsibility model, the customer, not the cloud service provider, is responsible for keeping a backup of the data.
-For Outlook email in Microsoft 365, look for a service that backs up Exchange Online automatically and stores the data outside Microsoft's infrastructure. Keepit backs up Exchange Online, including Outlook mail, along with OneDrive, SharePoint, and Teams/Groups, twice daily to its own independent, air-gapped cloud. Backups are immutable, and retention can be configured for up to 99 years.
-If an email or mailbox is lost, admins can search across backups and restore it in place with its original structure, share it, or download it as a PST file.
+Keepit also supports larger recoveries, including prioritized restore of business-critical data and its point-in-time restore lets you recover data as it existed before a deletion or change. Because all backup data is kept always-hot, there is no rehydration delay and no extra fee for restores.
+Options include manually exporting mailboxes to PST files, relying on Microsoft's built-in retention features, and using a dedicated third-party backup service. Manual exports only protect you when someone remembers to run them. Under Microsoft's shared responsibility model, the customer, not the cloud service provider, is responsible for keeping a backup of the data.
+For Outlook email in Microsoft 365, look for a service that backs up Exchange Online automatically and stores the data outside Microsoft's infrastructure. Keepit backs up Exchange Online, including Outlook mail, along with OneDrive, SharePoint, and Teams/Groups, twice daily to its own independent, air-gapped cloud. Backups are immutable, and retention periods vary by plan, with the option to extend to up to 99 years. If an email or mailbox is lost, admins can search across backups and restore it in place with its original structure, share it, or download it as a PST file.
+Because backups are stored independently of Microsoft, they stay available even if Outlook or Microsoft 365 goes down. During an outage, admins can give employees access to the emails and attachments they need through secure shares, so work can continue while the service is restored.
+Automated backup solutions capture data on a schedule, or continuously, without staff starting jobs by hand. For SaaS applications, the most efficient method is always-incremental backup, which copies only new and changed data after the initial backup.
+Keepit backups are automated and always incremental, so each run captures what has changed since the last backup. Some customers, such as J.Macêdo, a Brazilian food company, run Keepit for Microsoft 365 with minimal intervention after initial setup. Automation should still be paired with regular restore testing because a backup is only proven when it can be restored.

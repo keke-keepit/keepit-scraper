@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/services/backup-google-workspace/
 Content type: Web page
-Last modified: 2026-09-04T00:00:02+02:00
-Retrieved: 2026-11-01
+Last modified: 2026-10-27T13:46:41+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -17,6 +17,16 @@ Highly secure
 Immediate data immutability to ransomware. Our storage and file system ensures top-tier data security. Robust and resilient against any and all data loss.
 We offer a simple, yet powerful, backup and recovery solution which protects your Google Workspace data from intentional or unintentional deletion by employees or external cyberattacks.
 Keepit for Google Workspace (formerly G suite) covers your favorite applications:
+Data traffic: No egress, ingress, or transaction fees
+Storage (immutable backup and retention)
+Installation (100% cloud based: no hardware, no upgrades)
+Maintenance, support, and updates
+Automatic backups
+Security: Immutability, ransomware prevention with entire snapshot restore
+Compliance: HIPAA/HITRUST, FINRA, FISMA, GDPR, NIS2
+Monitoring data to detect anomalies
+Minimal account administration
+How Keepit helps you
 Data availability 24/7Granular and mass restore capabilitiesEasy setup, low maintenanceIntuitive UI and dashboardsFull auditing and traceabilityImmutable and tamper-proof data
 Data availability 24/7
 Get your Google Workspace (GSuite) data back in minutes.
@@ -25,11 +35,11 @@ Specifically designed for admins, Keepit makes manual restore processes a thing 
 With ultra-fast smart search and restore features, you can restore multiple terabytes a day and get your Google Workspace data back into its original location along with original file structure and metadata.
 Granular and mass restore capabilities
 Our Restore Capabilities Include:â¯â¯
-In-place restore: Instantly get data back to where it originally resided
-In-place archives: In-place archives of your Public Folder content
-Cross-user restore: Easily migrate content from one user into another
-Download: Examine the data before a restoreâ¯â¯
-Shareable Links: Provide users with a secure link to their data
+- In-place restore: Instantly get data back to where it originally resided
+- In-place archives: In-place archives of your Public Folder content
+- Cross-user restore: Easily migrate content from one user into another
+- Download: Examine the data before a restoreâ¯â¯
+- Shareable Links: Provide users with a secure link to their data
 Easy setup, low maintenance
 Fast federated search lets you search across all backup data so you can find what you need quickly.â¯â¯â¯
 â¯â¯
@@ -42,11 +52,11 @@ Get started and configure your first backup in just a few minutes. Once deployed
 The user interface is simple, intuitive, and easy to use. No training is needed, saving you time and skilled technical resources.â¯â¯â¯
 â¯â¯
 You can integrate Keepit with your existing systems thanks to our API-only approach.
-Audit Logs: Track any user activity inside the Keepit platform, allowing you to monitor, review, and investigate any potential breaches.
-Job Monitor: Detect abnormalities in the job monitor and discover changes on a snapshot basis as well as the number of changes made.
-Data sovereignty: Keepit operates its own data centers in multiple regions globally, helping you meet sovereignty requirements.â¯
-The Right to be Forgotten: Stay fully compliant with GDPR by preventing data from being previewed, downloaded, and restored to your production database.â¯
-Security controls: Manage who has access to data and what permissions they have with granular Role-Based Access Controls (RBAC) and ensure strong authentication with MFA and SSO.
+- Audit Logs: Track any user activity inside the Keepit platform, allowing you to monitor, review, and investigate any potential breaches.
+- Job Monitor: Detect abnormalities in the job monitor and discover changes on a snapshot basis as well as the number of changes made.
+- Data sovereignty: Keepit operates its own data centers in multiple regions globally, helping you meet sovereignty requirements.â¯
+- The Right to be Forgotten: Stay fully compliant with GDPR by preventing data from being previewed, downloaded, and restored to your production database.â¯
+- Security controls: Manage who has access to data and what permissions they have with granular Role-Based Access Controls (RBAC) and ensure strong authentication with MFA and SSO.
 Immutable and tamper-proof data
 The application does not expose any APIs or other means that allow data overwrites. Furthermore, the application uses a blockchain algorithm, which makes any low-level tampering impossible and easily evident.â¯
 In addition, Keepit features a deletion retention of all configured backup connections of at least one month thereby completely protecting the customer from data loss due to ransomware attacks.
@@ -54,44 +64,44 @@ Krona revolutionizes data protection of their Google Workspace with Keepit
 "The deployment process was very quick; everything happened within the same week. Its usability is truly a differentiator for both the IT team and our colleagues."
 — Gilharde Wasneski, Information Architecture and Security Coordinator, Krona
 With Keepit, data is stored in our vendor-neutral cloud instead of public platforms like AWS, making Keepit a true third-party backup.
-Vendor-independent cloud
-Mirrored infrastructure
-In line with the 3-2-1 backup rule and NIST framework
+- Vendor-independent cloud
+- Mirrored infrastructure
+- In line with the 3-2-1 backup rule and NIST framework
 Instant recovery
 Find what you need quickly and restore individual records or entire application datasets in a few clicks.
-Fast, easy, and granular restore
-Rapid search and eDiscovery
-Preview files securely
-Secure file sharing
-Recover data intelligently
-Top-tier coverage
+- Fast, easy, and granular restore
+- Rapid search and eDiscovery
+- Preview files securely
+- Secure file sharing
+- Recover data intelligently
+- Top-tier coverage
 Leading security
 Prevent attackers from manipulating your backups and minimize the risk of data breach with reliable security.
-Certified, cloud-native design
-Resilient and immutable
-Always-on compliance
-Protect data in transit and at rest
-Configure retention policies
-Control access rights
-Monitor data to detect anomalies
+- Certified, cloud-native design
+- Resilient and immutable
+- Always-on compliance
+- Protect data in transit and at rest
+- Configure retention policies
+- Control access rights
+- Monitor data to detect anomalies
 Cost effectiveness
 Never worry about overage costs or hidden surprises with simple and predictable pricing that saves you money.
-Easy to budget
-Software and admin savings
-Drop unnecessary licensing costs
-Upgrades and maintenance included
-No hidden costs
-Revolutionary storage efficiency
-Scale with ease
+- Easy to budget
+- Software and admin savings
+- Drop unnecessary licensing costs
+- Upgrades and maintenance included
+- No hidden costs
+- Revolutionary storage efficiency
+- Scale with ease
 Outstanding simplicity
 Minimize deployment efforts
 and significantly reduce admin time with a simple platform made to improve efficiencies.
-Truly simple and intuitive
-Less effort, more efficiency
-Easy deployment
-Set and forget
-Reduce admin time
-Quick and responsive support
+- Truly simple and intuitive
+- Less effort, more efficiency
+- Easy deployment
+- Set and forget
+- Reduce admin time
+- Quick and responsive support
 Frequently asked questions
 Does Google back up data?
 Google Workspace does not include automatic backup and offers only minimal data protection against data deletions, overwrites, and ransomware. As a Google Workspace customer, you are responsible for ensuring the necessary protection of your data, not Google.

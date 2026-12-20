@@ -1,0 +1,125 @@
+Source URL: https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Critchfield-Mechanical-Customer-Story-EN.pdf
+Content type: PDF document
+Title: unknown
+Pages: 4
+Retrieved: 2026-12-20
+
+============================================================
+
+Critchfield Mechanical 
+strengthens its disaster 
+recovery readiness for 
+Google Workspace
+Customer success story
+
+Critchfield Mechanical 
+strengthens its disaster 
+recovery readiness for 
+Google Workspace
+At Critchfield Mechanical, Inc. (CMI), the priority is making sure the team can get data back if 
+it's accidentally deleted or a system fails. IT Manager Kevin T. Nguyen oversees the 
+infrastructure, cybersecurity, and data protection behind that goal. With Google Workspace 
+at the center of daily communication and collaboration, he wanted an independent backup 
+that strengthens business continuity and disaster recovery readiness. With Keepit, he and 
+his team have it, and they're more confident in how CMI would respond to a data-loss 
+scenario.
+USA
+LOCATION
+Construction
+INDUSTRY
+500+
+EMPLOYEES
+Protecting today's data meant bringing the 
+past along
+CMI is a mechanical contractor specializing in 
+HVAC, plumbing, and mechanical systems for 
+commercial and institutional construction. Tape 
+backups had long held its historical information, 
+but they meant media management, retrieval 
+processes, and complicated recoveries. 
+
+As CMI relied more on Google Workspace, Kevin 
+saw the need for a cloud-based backup and 
+recovery solution. Beyond stronger business 
+continuity and disaster recovery readiness, the 
+team wanted to reduce its dependency on 
+physical media, protect current and historical 
+business data, and manage Google Workspace 
+backups from one centralized platform. 
+Customer success story
+“Having an independent backup 
+environment gives our IT team 
+an additional layer of protection 
+beyond the native capabilities 
+of Google Workspace.”
+Kevin T. Nguyen 
+IT manager 
+Critchfield Mechanical, Inc.
+2
+
+“Keepit and Zconnect helped us configure our Google Workspace 
+backup environment and establish a modern data protection approach.”
+Kevin T. Nguyen 
+IT manager 
+Critchfield Mechanical, Inc.
+A purpose-built, independent backup 
+tipped the decision
+CMI's requirements were reliability, security, 
+recoverability, and operational simplicity, plus 
+long-term retention and room to grow. A 
+dedicated SaaS backup service for Google 
+Workspace, with no physical infrastructure to 
+maintain, fit that list. 
+
+Independence mattered too. Kevin believes 
+backup copies should live separately from the 
+production platform, and Keepit's architecture 
+matched that thinking. It runs in its own 
+independent, vendor-neutral cloud dedicated to 
+backup and recovery, with immutable backup data 
+and metadata. 
+Day to day, the team manages Google Workspace 
+backups through one centralized interface, and 
+Keepit's granular restore gives them a structured 
+way to find and restore protected information.
+
+A cloud-based protection strategy
+CMI worked with the Keepit team and Keepit 
+partner Zconnect throughout implementation and 
+onboarding, and Kevin's team appreciated the 
+communication and support provided along the 
+way. 
+
+Today, Keepit protects more than 100TB of data in 
+the CMI environment, including active Google 
+Workspace data and the historical data CMI 
+previously kept on tape.
+Customer success story
+3
+
+A scalable foundation for what comes next 
+After onboarding Keepit, Kevin points to 
+operational benefits, including simpler 
+administration and better-organized historical 
+information. With historical data now alongside 
+current Google Workspace backups, the team can 
+also plan for growth without the infrastructure 
+considerations that come with traditional backup 
+systems. 
+About Critchfield Mechanical, Inc.
+Founded in 1977, Critchfield Mechanical, Inc. is a trusted mechanical contractor specializing in the design, 
+fabrication, and installation of HVAC and plumbing systems. The company’s integrated approach unites 
+engineering, fabrication, project management, and field installation to deliver seamless, cost-conscious 
+solutions for projects of every size and complexity. Built on quality, accountability, and trusted relationships, 
+CMI provides the expertise and personal service needed to achieve each client’s goals. 
+About Zconnect
+Zconnect is a California-based, engineer-led IT partner. The company migrates servers and file shares to the 
+cloud, helps businesses choose the right backup, and supplies the hardware and licenses those businesses 
+run on.
+Your data. Here today. Here tomorrow.
+Keepit provides a true SaaS data protection platform purpose-built for the cloud by securing data in a vendor-
+independent cloud to safeguard essential business applications, boost cyber resilience, and future-proof data protection.
+For more information visit keepit.com or follow Keepit on LinkedIn.
+© 2026 Keepit. All rights reserved. Microsoft and Microsoft Entra ID are trademarks of the Microsoft group of companies.
+Customer success story
+4

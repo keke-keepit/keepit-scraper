@@ -1,5 +1,5 @@
 KEEPIT KNOWLEDGE BASE — COMPANY
-Generated: 2026-12-13
+Generated: 2026-12-20
 Pages: 77
 ============================================================
 
@@ -555,8 +555,8 @@ Development environments have become the operational backbone of modern software
 
 Source URL: https://www.keepit.com/disaster-recovery/
 Content type: Web page
-Last modified: 2026-06-25T14:47:11+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-11-17T21:37:41+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -567,17 +567,9 @@ This guide examines the reality of SaaS data loss caused by four common scenario
 One thing is clear: Resilience in the SaaS era isn’t a one-time restore exercise. Instead, it needs to be a broader strategy shaped by how data is lost, how recovery is tested, how backup data is stored, how readiness matures, and whether control remains under the sovereignty and dependency conditions an organization faces.
 Download the guide to learn about:
 - The four most common, recurring patterns of SaaS data loss — and how control is lost in each scenario 
- 
- 
 - What resilience actually looks like in a SaaS disruption, beyond simply having a backup 
- 
- 
 - How to build a disaster recovery plan that protects your organization’s business continuity 
- 
- 
 - Where your organization stands on the disaster recovery maturity curve 
- 
- 
 - What questions to ask about data sovereignty and governance before an incident forces the issue
 
 ------------------------------------------------------------
@@ -1432,8 +1424,8 @@ Pre-Christmas dinner and drinks
 
 Source URL: https://www.keepit.com/keepit-platform/
 Content type: Web page
-Last modified: 2026-10-01T18:02:32+02:00
-Retrieved: 2026-11-01
+Last modified: 2026-10-01T21:25:22+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -1477,12 +1469,6 @@ Role-based access controls
 Enhance security with Keepit’s Role-Based Access Control (RBAC). Assign roles for precise control over user permissions, ideal for enterprises with complex teams. Every department or subsidiary can securely manage access to their data.
 Proactive data monitoring
 Keepit’s Data Protection and Anomaly Detection Dashboards help maintain backup integrity and health and allow for early identification, investigation, and remediation of risks to data.
-Read the case study
-Based on official guidance from our security department, it was important to have data centers in the same location as our company. Keepit's European-based data centers were the answer.  
-Read the case study
-We needed an easy and cost-efficient setup that is still secure and is compliant with GDPR, while still providing 100 percent uptime. Therefore, we ended up with Keepit.
-Read the case study
-âOur biggest challenge with Microsoft 365 is that it is a cloud-based Microsoft solution that is out of our control. We need an independent backup solution such as Keepit to secure our Microsoft 365 data and allow for quick restore.
 Intelligent SaaS data protection
 Ready to learn more about the Keepit platform?
 Our vendor independence, broad coverage of services, fast recovery times, and dedication to security make us #1 in SaaS data backup. Built for the cloud, with simplicity and data security at the core of our identity.
@@ -1494,14 +1480,27 @@ Keepit's approach also supports the principle of keeping backup data separate fr
 Cloud backup deduplication reduces storage requirements by avoiding the need to store multiple copies of identical data. Instead of repeatedly backing up unchanged data, an efficient backup architecture stores the initial dataset and then captures changes over time.
 Keepit uses an incremental-forever approach. After the initial backup, subsequent backups capture only new or changed data rather than creating another full copy. According to Keepit’s 2026 Annual Data Report, daily backup growth averages around 2% of the original dataset, helping keep storage usage more predictable.
 This approach is part of how Keepit provides unlimited, always-hot storage at a predictable per-seat price, without storage tiering, snapshot expiration, or separate archiving fees.
-Restore speed depends heavily on whether backup data is kept "hot" (instantly accessible) or tiered into cold/archive storage, which can add hours of rehydration delay exactly when speed matters most. It also depends on search granularity and whether restores preserve original folder structure and metadata, avoiding manual rebuild work. Keepit keeps all backup data always-hot with no tiering, offers fast federated and smart search across every snapshot, and restores in-place with metadata and hierarchy intact, enabling recovery of multiple terabytes per day. In the independent Forrester Total Economic Impact study, this combination helped customers reduce priority-user restoration time by 90% following a ransomware incident. When comparing vendors, ask specifically whether their standard storage tier is hot by default, since several competitors use cold storage in entry tiers to lower headline pricing.
+Restore speed depends heavily on whether backup data is kept "hot" (instantly accessible) or tiered into cold/archive storage, which can add hours of rehydration delay exactly when speed matters most. It also depends on search granularity and whether restores preserve original folder structure and metadata, avoiding manual rebuild work.
+Keepit keeps all backup data always-hot with no tiering, offers fast federated and smart search across every snapshot, and restores in-place with metadata and hierarchy intact. In the independent Forrester Total Economic Impact study, this combination helped customers reduce priority-user restoration time by 90% following a ransomware incident.
+When comparing vendors, ask specifically whether their standard storage tier is hot by default, since several competitors use cold storage in entry tiers to lower headline pricing.
 Keepit is a SaaS data protection service that backs up and recovers data from SaaS applications, including Microsoft 365, Google Workspace, and Salesforce, from a single platform. Its main features include:
 Independent cloud: Keepit stores backup data in its own independent, vendor-neutral cloud, separate from the SaaS provider, with two mirrored data centers in each of its seven regions and no third-party sub-processors.
 Immutable, air-gapped backups: Backup data can't be overwritten through the application's APIs or interface, and deletion retention is configured for a minimum of one month.
 Granular recovery: Fast search across backups helps admins find the data they need and restore it in place, with metadata and folder hierarchy intact.
+Business continuity during outages: Because backups are stored separately from the SaaS provider, the data stays available even if the production application goes down. With secure shares, admins can give key employees access to the files they need during an incident, so they can keep working while the service is restored.
 Predictable pricing: One per-seat price includes unlimited always-hot storage, with no fees for data ingress, egress, or restores. Retention can be configured for up to 99 years.
 Security and compliance support: Keepit is ISO/IEC 27001 certified and has an independent SOC 2 Type II report, and its capabilities can support compliance efforts such as GDPR, HIPAA, and NIS2.
 Easy administration: Admins can configure a first backup in a few minutes, and MSPs can manage multiple customers from the Partner Management Console (PMC).
+SaaS backup and data protection means copying the data held in cloud applications, such as email, files, collaboration spaces, CRM records, and identity configuration, into a separate environment so it can be restored after accidental deletion, corruption, ransomware, or a provider-side failure. Keeping that copy separate also supports business continuity: if the production application goes down and there's nowhere to restore data to, the backup stays available, and employees can securely access the data they need to keep working through the outage.
+SaaS providers secure their platforms, but under the shared responsibility model, customers remain responsible for protecting their own data. Keepit provides independent SaaS data protection with automated, always-incremental backups, immutable storage outside the primary provider's infrastructure, granular point-in-time restore, and secure sharing that gives employees access to backed-up data during an outage. Keepit covers Microsoft 365, Microsoft Entra ID, Google Workspace, Salesforce, Zendesk, Jira, Confluence, GitHub, Miro, monday.com, and other applications.
+A reliable backup solution consistently produces a usable copy and restores it when needed. Reliability is proven through testing rather than assumed. Four properties matter most: independent storage that survives failures of the source application, immutable copies that cannot be altered or deleted, automated backups that run without manual steps, and restores that have been tested against recovery objectives. Two of those objectives are the recovery point objective (RPO), the maximum amount of data loss the business can tolerate, measured as time since the last good backup, and the recovery time objective (RTO), the maximum time it should take to restore service.
+Keepit is designed around these properties. Backups run automatically and incrementally, copies are held in infrastructure separate from the SaaS provider, and immutable storage prevents anyone from overwriting or deleting backup data. Schedule restore drills for critical applications and measure the actual time to recover against your RTO, and check the age of the restored data against your RPO. Those measurements show whether the solution meets your objectives, which is what confirms reliability. For more on testing restores, see Keepit’s blog post, The anatomy of recovery: /blog/anatomy-of-recovery/
+A 3-2-1 backup strategy keeps three copies of your data, stored on two different types of media, with one copy kept offsite. It is the foundation of most backup programs because it protects against hardware failure, site loss and single points of failure. Keepit's guidance extends the rule to call for at least one copy that is both immutable and air-gapped, so ransomware or a compromised administrator cannot delete it. For SaaS data, the production application is one copy, and an independent Keepit backup provides an offsite, immutable copy outside the provider's infrastructure. Read Keepit's blog post on the updated 3-2-1 rule for more detail.
+To implement a 3-2-1 backup strategy, keep the production copy of your data, create a second copy on a different storage type, and store a third copy offsite, outside the environment where a failure or attack could reach it. Then make at least one copy immutable and isolated, so it cannot be altered or deleted even by administrators. For SaaS environments such as Microsoft 365, Google Workspace, and Salesforce, the platform itself is not a backup, so the offsite and immutable copies typically come from a third-party backup service. Set retention for each copy, automate backups, and test restores at least quarterly. Keepit provides the independent, immutable copy for SaaS applications, which supports the offsite and immutability requirements.
+The 3-2-1 methodology is a simple planning model that defines how many copies you keep, how many storage types they use, and where one copy must sit. Three copies means the production data plus two backups. Two media types reduce the chance that one technology failure affects every copy. One offsite copy protects against site-wide events such as fire, flood, regional outage or a compromised network. Modern guidance adds an immutable or air-gapped copy so that attackers and automated processes cannot reach every backup. Keepit's independent, immutable SaaS backups are designed to serve as the offsite, protected copy in this model, and restore testing confirms that each copy works.
+The 3-2-1 rule works by spreading copies across separate failure domains. You keep three copies of your data, the original and two backups. Two of the copies sit on different media or storage types, so one technology failure cannot wipe them all. One copy is stored offsite, so a local disaster or network compromise cannot reach it. The rule matters because most serious data loss comes from a single point of failure, such as a deleted folder, a failed system, or ransomware that spreads through connected storage.
+Keepit's guidance adds an air-gapped, immutable copy so that at least one recovery point is beyond the reach of attackers and compromised administrators. For SaaS data, Keepit's independent backup supplies the offsite, immutable copy.
+Organizations should combine backup strategies, such as the 3-2-1 rule, immutable and air-gapped copies, and tested recovery plans, with technologies that match their data sources. Common technology choices include on-premises backup for servers, cloud-to-cloud backup for SaaS applications, immutable object storage, and disaster recovery services for critical systems. For SaaS data, the most important technology decisions are whether the backup is independent of the application provider, whether copies are immutable, and whether restores can be granular. Keepit delivers cloud-to-cloud backup for SaaS applications with independent, immutable storage and granular restore, so it fits into a broader strategy rather than replacing one. Review your strategy against obligations such as NIS2 and DORA where they apply.
 
 ------------------------------------------------------------
 
@@ -1897,8 +1896,8 @@ If you want to lean more, please read our brochure "Phishing: What to do?"
 
 Source URL: https://www.keepit.com/pricing/
 Content type: Web page
-Last modified: 2026-10-23T20:23:25+02:00
-Retrieved: 2026-11-01
+Last modified: 2026-10-23T20:43:08+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -3382,9 +3381,20 @@ With Keepit, the cost of a large-scale ransomware recovery is not increased by s
 Backup as a Service (BaaS) pricing varies between providers and can depend on factors such as data storage, data transfer, retention periods, and backup or restore activity. Some providers charge based on the amount of data stored and may add separate fees for data egress, rehydration, or restoring data.
 Keepit uses seat pricing model designed to provide predictable costs. It includes unlimited always-hot storage with no additional fees for data ingress, data egress, restores, or transaction activity.
 Keepit also provides different data retention plans to support different business and compliance requirements, while its pricing model avoids separate per-gigabyte storage and per-restore charges. This means the quoted per-seat price is designed to provide a clearer view of the total cost of SaaS backup, without unexpected usage-based fees.
-Cloud backup pricing models vary, so the most useful comparison looks at what the price includes, not only the headline rate. Some providers charge by the amount of data stored and add separate fees for data transfer, restores, or long-term retention, which can make total cost harder to predict as data grows.
-Keepit uses seat pricing model. The price includes unlimited always-hot storage, with no separate fees for data ingress, data egress, restores, or transaction activity. Keepit offers flexible retention plans to support different business and compliance needs, and the price per seat decreases as the number of protected seats increases.
-When comparing providers, ask whether storage is unlimited or metered, whether egress, restore, or transaction fees apply, whether backup data is kept hot or tiered into archive storage, and how the price changes as retention periods and seat counts grow. Keepit also keeps data from departed users active at no extra cost, which can reduce the licensing spend tied to former employees.
+Cloud backup pricing models vary widely, so the most useful comparison looks at what the price actually includes, not only the headline rate. Providers typically charge in one of three ways: per user or seat, by storage capacity, or, less commonly, by the number of objects backed up. Each model can carry costs that only show up as your data grows.
+What to look for in "all-inclusive" pricing
+Storage caps and fair-use policies. Some per-user plans described as all-inclusive come with storage caps or fair-use limits. Once you go over them, extra charges or restrictions can apply.
+Departed and inactive users. Many providers now protect former employees' data at no extra license cost. That data still takes up storage, though, so where a cap applies it can push you toward that limit.
+Export and transfer fees. Some providers charge for bulk exports or data egress, which can make it expensive to move your data or leave the service.
+Pass-through cloud fees. Providers that run on a hyperscaler's infrastructure may pass that platform's storage or transfer costs on to customers.
+What counts as a user or seat. Definitions differ. Shared mailboxes, service accounts, or licensed versus active users may be counted differently, which affects your real seat count.
+Keepit's backup is priced per seat, and the price per seat decreases as the number of protected seats grows. Storage is unlimited and unmetered at every tier, with no fair-use caps and no per-GB fees, so departed users' data never counts against an allowance. There are no separate fees for data ingress, egress, restores, or transactions. Because Keepit runs its own independent data centers, there are no hyperscaler fees to pass on, and all backup data stays hot, with no tiering into archive storage.
+Retention periods vary by plan, and organizations that need longer retention can extend it to up to 99 years with an add-on. For organizations paying for extra Microsoft SharePoint storage, the optional Hot Archive add-on moves inactive data out of SharePoint while keeping it easily accessible. Because it's designed to reduce storage costs, it's priced on capacity rather than per seat.
+A cost-effective SaaS backup solution keeps total costs predictable as your data grows and does not consume significant staff time. Pricing model matters most. Storage-based pricing can rise sharply as Microsoft 365, Google Workspace, or Salesforce data expands, while per-user pricing makes budgets easier to forecast.
+Keepit uses per-user pricing with always-incremental backups, so costs do not depend on storage consumption. Savings also come from how the platform is used. Keepit’s ROI calculator summarizes year-one benefits in three areas: reduced SaaS licensing costs, where IT teams can offboard departed employees and cancel their subscriptions while keeping former users’ data available in hot storage; granular ransomware recovery, where priority data can be restored in place with metadata and hierarchies intact to reduce downtime; and IT efficiency, where staff can search for and restore lost files quickly.
+The calculator’s year-one summary shows example figures for these areas, so treat them as illustrations rather than guaranteed results. Keepit customer Fruki Bebidas, a Brazilian beverage company, estimated savings of over BRL 150,000 over its contract period after replacing a per-gigabyte platform. Use the Keepit ROI calculator to model your own environment.
+Managed backup solutions differ mainly in their pricing model, which can include storage, users, applications, and the features covered. Some vendors charge by the gigabyte, so costs can rise as client data grows. Others charge per user or per application, which is easier to quote and price with a margin. When comparing features, check application coverage, immutable storage, retention options, granular and self-service restore, anomaly detection, audit logging, and tenant management.
+Keepit charges per user, uses always-incremental backups, offers immutable storage and flexible retention options, and provides granular restore and audit logs. To compare fairly, model each vendor using your average client profile, including user counts, data volume and expected growth, retention periods, and expected restores per month.
 
 ------------------------------------------------------------
 
@@ -3598,16 +3608,21 @@ We needed an easy and cost-efficient setup that is still secure and is compliant
 
 Source URL: https://www.keepit.com/search/
 Content type: Web page
-Last modified: 2023-09-13T17:33:17+02:00
-Retrieved: 2026-10-11
+Last modified: 2023-09-13T20:33:49+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
-From data loss to bad AI decisions: The SaaS protection gap
+When identity fails: Rethinking SaaS recovery, resilience, and control
 Read customer case
 Read the report
-Watch on-demand
-Watch now
+Popular services
+Browse categories
+IT applications
+Product and DevOps applications
+Microsoft applications
+Atlassian applications
+Other applications
 Download whitepaper
 Read the report
 Register now
@@ -3909,8 +3924,8 @@ Read the case study
 
 Source URL: https://www.keepit.com/why-keepit/
 Content type: Web page
-Last modified: 2026-10-01T17:54:46+02:00
-Retrieved: 2026-11-01
+Last modified: 2026-10-01T21:21:27+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -3957,12 +3972,6 @@ Broad SaaS app support: Backup and recovery for Microsoft 365, Entra ID, Salesfo
 Predictable pricing model: Flat, per-user pricing with no hidden fees or added costs.
 Future-proof data protection: Scales with your needs, ensuring ROI, operational efficiency, and adaptability over time.
 Industry-leading support: Global support ready to assist whenever you need it.
-Read the case study
-Based on official guidance from our security department, it was important to have data centers in the same location as our company. Keepit's European-based data centers were the answer.  
-Read the case study
-We needed an easy and cost-efficient setup that is still secure and is compliant with GDPR, while still providing 100 percent uptime. Therefore, we ended up with Keepit.
-Read the case study
-âOur biggest challenge with Microsoft 365 is that it is a cloud-based Microsoft solution that is out of our control. We need an independent backup solution such as Keepit to secure our Microsoft 365 data and allow for quick restore.
 Frequently asked questions
 The best backup solutions for cyber resilience combine independent backup infrastructure, immutable and air-gapped protection, reliable recovery, and independently assessed security controls. A key consideration is whether backup data remains separate from the primary SaaS environment, so it can remain accessible if the SaaS provider experiences an outage or security incident.
 Keepit provides vendor-independent SaaS data protection through an independent cloud that stores backup data separately from SaaS providers. Keepit’s architecture aligns with the 3-2-1 backup rule and NIST framework, helping maintain separate backup data and uninterrupted access during SaaS vendor downtime. Keepit also provides immutable, air-gapped protection across 18+ SaaS applications from a single platform.
@@ -3975,14 +3984,19 @@ Keepit’s independent cloud is designed to avoid dependence on a single SaaS or
 When evaluating backup providers, check whether the backup infrastructure is independent of your SaaS provider, whether it relies on a single hyperscaler, how third-party dependencies are managed, and whether your backup data can be stored in an appropriate region.
 In a multi-cloud environment, the main risk is a backup tool that's itself dependent on one of the clouds you're trying to diversify away from. Look for a vendor with independent infrastructure rather than a reseller of a single hyperscaler's storage, regional data location choices matching where your workloads run, and no egress penalties for moving data between environments. Keepit runs its own infrastructure across seven regions (Americas, EU, EMEA, APAC) with no third-party sub-processors and no dependency on AWS, Azure, or Google Cloud for its core storage layer, and includes unlimited data traffic (no egress/ingress fees) in every tier — so protecting SaaS applications spanning multiple cloud ecosystems doesn't introduce new cross-cloud cost or dependency risk.
 Support reputation is best judged through independent review platforms rather than vendor marketing — check G2, Gartner Peer Insights, Capterra, and TrustRadius ratings and read the review text, not just the score. Keepit is rated across all four platforms and offers tiered support from Essential (business hours, email) up to 24/7 Enterprise Support (phone and email, 1-24 hour target response by severity, named Customer Success Manager and quarterly business reviews at the top tier). MSP partners have specifically praised support quality: Quorum's Managing Director noted that "Keepit's support offering truly exceeds the standard... their support team really goes the extra mile," and multiple customer case studies cite responsiveness during time-sensitive recovery situations as a differentiator.
+Cloud storage and file-sync services are designed to store and share files, not to act as an independent backup. Because they typically sync changes across devices and users, an accidental deletion, an overwrite, or ransomware encryption can carry through to the synced copy. A purpose-built backup service keeps a separate copy of the data with its own retention and restore capabilities.
+Keepit focuses on SaaS data protection. It automatically backs up SaaS applications such as Microsoft 365, Google Workspace, and Salesforce, and stores the data in an independent, vendor-neutral cloud that is separate from the SaaS provider. Backups are immutable, so no API or interface can overwrite stored backup data, and retention can be configured for up to 99 years.
+Recovery is also different. Keepit offers fast search across backups and granular restore that returns data to its original location with folder structure and metadata intact, rather than requiring you to rebuild it by hand. Pricing is per seat and includes unlimited always-hot storage, with no fees for data ingress, egress, or restores.
 The cost of data loss can extend beyond the value of the lost data itself. It can include ransomware recovery costs, business disruption, IT administration time, SaaS licensing expenses, and the cost of maintaining alternative backup infrastructure.
 According to a January 2024 Forrester Consulting Total Economic Impact™ study commissioned by Keepit, organizations using Keepit achieved a 163% three-year return on investment, with an $821,000 net present value and a payback period of less than six months. The study found that Keepit reduced costs and improved productivity through faster recovery, reduced SaaS licensing expenses, and avoidance of on-premises backup costs.
 The study identified several key financial benefits over three years:
 The study also found that vital users experienced 90% faster recovery, helping reduce IT workload and minimize downtime following data loss or ransomware.
 The actual cost of data loss varies depending on the organization's size, the amount and type of data affected, the cause of the loss, and how quickly data can be restored. Keepit therefore provides an ROI calculator that organizations can use to estimate the potential financial benefits based on their own requirements.
-Cloud storage and file-sync services are designed to store and share files, not to act as an independent backup. Because they typically sync changes across devices and users, an accidental deletion, an overwrite, or ransomware encryption can carry through to the synced copy. A purpose-built backup service keeps a separate copy of the data with its own retention and restore capabilities.
-Keepit focuses on SaaS data protection. It automatically backs up SaaS applications such as Microsoft 365, Google Workspace, and Salesforce, and stores the data in an independent, vendor-neutral cloud that is separate from the SaaS provider. Backups are immutable, so no API or interface can overwrite stored backup data, and retention can be configured for up to 99 years.
-Recovery is also different. Keepit offers fast search across backups and granular restore that returns data to its original location with folder structure and metadata intact, rather than requiring you to rebuild it by hand. Pricing is per seat and includes unlimited always-hot storage, with no fees for data ingress, egress, or restores.
+There is no single most effective SaaS backup solution for every organization, because effectiveness depends on the applications you run, your recovery objectives, your compliance obligations, and how much administration your team can take on. The strongest solutions share a few traits: backups stored independently of the primary SaaS provider, immutable copies that cannot be altered or deleted, automated always-incremental protection, and granular restore that brings back a single file, mailbox, or record without a full rollback.
+Keepit is built around these principles and protects Microsoft 365, Microsoft Entra ID, Google Workspace, Salesforce, Jira, Confluence, GitHub, Miro, and other SaaS applications from one platform. To compare options fairly, test each vendor's restore process against your own critical applications, check independent security certifications, and model pricing against your actual user count, data volume, and retention needs, since storage caps or capacity-based fees can raise costs as your data grows.
+Published rankings of enterprise backup solutions change frequently and weight criteria differently, so no single list should be treated as definitive. For SaaS data, enterprise buyers typically shortlist vendors that offer independent, immutable backup storage, broad SaaS application coverage, granular and bulk restore, data residency options, role-based administration, and support for compliance frameworks such as GDPR, NIS2 and DORA. Data sovereignty goes beyond data residency: buyers also need to know who owns and operates the infrastructure holding their backups and whether a foreign jurisdiction could compel access to that data. Keepit is a SaaS-focused backup platform used by enterprises and public sector organizations across Europe, North America and Asia-Pacific, including organizations in finance, education, healthcare, insurance, and manufacturing. Keepit describes its approach to data sovereignty as running a vendor-independent cloud, owning its full technology stack, and keeping backup data physically and logically separate from production environments. To build your own shortlist, score vendors against your application list, recovery objectives and regulatory requirements, then run a timed restore test during the proof of concept.
+Published rankings of enterprise backup solutions change frequently and weight criteria differently, so no single list should be treated as definitive. For SaaS data, enterprise buyers typically shortlist vendors that offer independent, immutable backup storage, broad SaaS application coverage, granular and bulk restore, data residency options, role-based administration, and support for compliance frameworks such as GDPR, NIS2 and DORA. Data sovereignty goes beyond data residency: buyers also need to know who owns and operates the infrastructure holding their backups and whether a foreign jurisdiction could compel access to that data. Keepit is a SaaS-focused backup platform used by enterprises and public sector organizations across Europe, North America and Asia-Pacific, including organizations in finance, education, healthcare, insurance, and manufacturing. Keepit approaches data sovereignty by running a vendor-independent cloud, owning its full technology stack, and keeping backup data physically and logically separate from production environments. To build your own shortlist, score vendors against your application list, recovery objectives and regulatory requirements, then run a timed restore test during the proof of concept.
+Start with business requirements, then test options against them. Key factors include the recovery time objective (RTO) and recovery point objective (RPO) for each critical application, data sources and volumes, regulatory and retention obligations, data residency, the backup's independence from the production platform, immutability, restore granularity, administrative effort, and total cost as data grows. For SaaS applications, a method that stores backups outside the provider and supports item-level restore usually meets these needs better than a provider's built-in feature alone. Keepit's SaaS backup is built around these criteria, with regional storage options, immutable copies, flexible retention option and per-user pricing. Validate your choice with a proof of concept that includes a timed restore.
 
 ------------------------------------------------------------
 

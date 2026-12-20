@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/help/entra-id-category/application-and-service-principal-restores/
 Content type: Web page
-Last modified: 2026-08-25T16:29:13+02:00
-Retrieved: 2026-08-30
+Last modified: 2026-12-18T11:48:57+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -22,8 +22,8 @@ Note: If a Key Vault instance is connected but can't be reached, or if the permi
 Secure handling of secrets
 Keepit handles secrets as follows:
 - If no Key Vault instance is connected, Keepit doesn't recreate any secrets.
-- Keepit doesn't generate cryptographic secrets. It uses Entra ID and Azure Key Vault endpoints to do so, applying the same security parameters in all cases.
+- Keepit doesn't generate cryptographic secrets. It uses Entra ID and Azure Key Vault endpoints to do so.
 - Password credentials are stored briefly in RAM on Keepit servers only and are never written to a snapshot or persisted elsewhere.
 - Key credentials' public keys are stored briefly in RAM on Keepit servers only and are never written to a snapshot or persisted elsewhere. Keepit never fetches private keys from the Key Vault.
 Security parameters of recreated secrets
-Keepit recreates secrets with the following fixed parameters:
+Keepit recreates secrets with the following parameters:

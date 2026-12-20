@@ -1,0 +1,44 @@
+Source URL: https://www.keepit.com/blog/data-sovereignty-control/
+Content type: Web page
+Last modified: 2026-12-14T13:39:25+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+Who controls your data? What new Omdia research says about data sovereignty, AI, and governance
+Ask a room of IT professionals what data sovereignty means, and you'll hear about borders, jurisdiction, regulation, and geopolitics. Underneath those answers is the same question: Who controls your data? For a security leader, that comes down to something practical. If something happens, can we still get to it?
+A new Omdia study commissioned by Keepit helps answer it. For the e-book, "Data Sovereignty in a Fast-Changing World," Omdia surveyed 450 IT professionals in the U.S., Canada, the U.K., Germany, France, Spain, and Italy in August 2026 [p. 26]. Reading the results, I see a clear pattern.
+Organizations know what they want from sovereignty, and they feel the pressure building. Where they struggle is with the data outside their established processes. AI data tops that list, and governance is still catching up.
+What is data sovereignty? It starts with control
+Asked how they define data sovereignty, the largest group of respondents (45%) chose control over data. Omdia describes it as "primarily about the ability to exercise control over data, including where it is stored, who has access to it, and where it may be processed" [p. 9].
+Location is part of that definition. So are access and processing: who can reach the data and under which jurisdiction it's handled. Respondents who chose other definitions put legal frameworks, geographic boundaries, or local regulation first. Omdia notes there's no overall consensus, but control is the most common thread.
+Framing sovereignty as control turns a legal and political debate into questions an IT team can answer. Where does our data live? Who can reach it? Which providers do we depend on, and what happens if conditions change?
+The stakes are rising
+Few organizations expect the pressure to ease. Eighty percent of respondents believe data sovereignty requirements will become more stringent over the next three to five years [p. 6]. Regulation tops the list of drivers. Regulatory compliance requirements, such as the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA), were cited by 57% of respondents, more than any other factor [p. 10].
+Geopolitics adds another layer, and it makes sovereignty a continuity question. More than half of respondents (54%) are extremely or very concerned that geopolitical or legal action could interrupt access to technology they already depend on [p. 22]. Owning your data means little if you can't reach it when something goes wrong.
+Control is weakest outside production
+AI is reshaping the conversation: 85% of organizations agree AI is significantly impacting the way they approach data sovereignty [p. 18]. It's also where control is weakest. AI training data, prompts, and model outputs top the list of data that's hardest to bring into compliance with sovereignty requirements, ahead of data held by third parties, backup and archive data, and SaaS application data. Primary production data sits near the bottom.
+That doesn't make AI data uniquely risky. To me, it's another kind of cloud data. Look at what sits near the top of the list with it: data held by third parties, backup and archive data, and SaaS application data. Each sits outside the processes built for production data, because it's new, copied, or held by someone else. What the research shows is lag. AI tools arrived faster than governance, protection, and policy could follow, and organizations are feeling the growing pains. Third-party applications, backup services, and policies will catch up, and the gap will narrow. Organizations don't need to wait for that.
+Governance starts with knowing your data
+Treating data appropriately depends on knowing what it is, and the research points to a blind spot. Organizations tend to rate their overall understanding of their data highly, but their data classification often doesn't back that up. Omdia notes that this potentially exposes "gaps in their ability to achieve effective data sovereignty" [p. 19].
+Classification is where I'd start, because it's the foundation of governance. It tells you which data falls under which rules, where it may be stored, and who may access it. Without it, sovereignty policies rest on assumptions, and governance can't reach the data that needs it most.
+AI shows why. Internal policies restrict how some AI tools may be used, yet business data still finds its way into them. That's a familiar shadow IT problem, and it complicates sovereignty, because you can't classify or control data you don't know is there.
+Independent backup is where you take control back
+For data on someone else's platform, much of the control sits with the provider, which runs the infrastructure and sets the terms of the service. Email, files, identities, and collaboration run on a handful of SaaS applications, and AI tools are adding to that list. If every copy of that data sits inside the provider's own environment, your access to your data depends on your access to that provider.
+How you protect that data is the part you decide for yourself. An independent, immutable backup of your SaaS data, kept outside the provider's environment, lets you choose where that data lives, who holds it, and how you reach it if the service becomes unavailable.
+Backup is also where sovereignty and compliance meet. Backup copies are data too, so where they're stored and who can access them matters as much as it does for production data. Keeping backups in specific geographies, with copies that can't be altered and can be recovered, can support compliance efforts where requirements on data location and recovery apply.
+Five steps, both sides of the boundary
+Organizations already know how to protect the systems they run themselves. The same five steps apply to data on someone else's platform (AI data included). What changes is the question each step asks.
+- Map. Find and classify your data, including in SaaS applications, third parties, and the AI tools your teams already use, whether sanctioned or not.
+- Expose. List the providers you depend on, which jurisdiction each one operates under, and what you don't control.
+- Define. Set governance rules and recovery objectives for each class of data, including where it may be stored and who may access it, and document where the provider falls short.
+- Secure. Keep an independent copy outside the provider's environment, so a problem at your provider is far less likely to become a problem with your backups. Immutable backup data gives you a known-good version to restore after accidental deletion, corruption, or a ransomware attack.
+- Test. Restore from that independent copy on a schedule. If you can't reach your data when the provider can't be reached, your control has limits.
+Control is an architecture decision
+The first three steps start with your own organization. Steps four and five depend on how SaaS data protection is designed. With Keepit, the independent copy from step four sits in a separate, dedicated infrastructure, in our independent, vendor-neutral cloud, and backed-up data and metadata are immutable.
+The storage rules you set in step three hold as well: customers choose the region where their backup data is stored, and it stays there. Data backed up in the U.S. stays in the U.S., and data backed up in the EU stays in the EU. And for step five, customers can access their data even if they lose access to Microsoft or another SaaS provider, so a restore doesn't depend on the provider being reachable.
+So, who controls your data?
+The research doesn't describe a crisis, it describes growing pains: new kinds of data, new dependencies, and governance working to catch up. Security and IT teams have worked through that pattern before, and the same discipline applies again.
+Control comes from three things you can act on now: knowing what data you have and where it lives, naming the providers you depend on, and keeping an independent copy you can reach no matter whatever changes. If you're deciding where to begin, start with classification. Everything else in data sovereignty builds on it.
+Read the full research
+The e-book also covers who owns data sovereignty decisions, the challenges organizations face, and the trade-offs they're prepared to accept.

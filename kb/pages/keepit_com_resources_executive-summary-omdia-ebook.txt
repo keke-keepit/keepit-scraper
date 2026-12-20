@@ -1,0 +1,17 @@
+Source URL: https://www.keepit.com/resources/executive-summary-omdia-ebook/
+Content type: Web page
+Last modified: 2026-12-15T20:40:51+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+Executive Summary: Key findings from new research on data sovereignty
+AI adoption, tighter regulations, and rising geopolitical tension are pushing organizations to rethink where their data lives, who can reach it, and which suppliers they depend on. Data sovereignty has become one of the defining questions for IT and security leaders. What's less clear is how organizations are responding.
+To find out, Keepit commissioned Omdia to survey 450 IT professionals across North America and Europe. This executive summary presents the five main findings, from how organizations define sovereignty and who owns it to what their main challenges are, and how it's shaping their supplier choices. The picture is one of rising priority and real growing pains, with AI data among the hardest to get right.
+Here's what you'll learn: 
+- How sovereignty has become a budget priority, with 88% of organizations planning to increase spending on sovereignty-related infrastructure over the next two years.
+- What sovereignty means in practice, and how IT leaders define it: 45% say it is primarily about control over data
+- Where organizations struggle most, from AI training data, prompts, and model outputs to backup and SaaS application data
+- How sovereignty is reshaping supplier decisions, and why 54% are extremely or very concerned that a geopolitical or legal event could cut off technology they rely on
+Download the executive summary to see how your peers are approaching sovereignty. You'll also get a five-step approach on how to bring data on someone else's platform under the same governance structure as your production data: map, expose, define, secure, and test. See for yourself how these steps can be applied to close the governance gap
+Want all the data, regional comparisons of Europe and the U.S., and Omdia's full analysis? Read the full eBook now to dig deep into the data.

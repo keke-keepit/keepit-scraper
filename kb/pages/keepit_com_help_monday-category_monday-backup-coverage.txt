@@ -1,9 +1,12 @@
 Source URL: https://www.keepit.com/help/monday-category/monday-backup-coverage/
 Content type: Web page
-Last modified: 2026-08-21T22:21:41+02:00
-Retrieved: 2026-08-23
+Last modified: 2026-12-15T08:11:45+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
-HomeHelp centerMondayMonday backup coverageMonday backup coverage Help center - MondayBy The table below shows the detailed backup and restore coverage of the latest version of Keepit for monday.com.Knowledge baseMonday connector
-HomeHelp centerMondayMonday backup coverageMonday backup coverage Help center - MondayBy Coverage detailsFor a list of coverage details, please download this document. Knowledge baseMonday connector
+Monday backup coverage
+The table below shows the detailed backup and restore coverage of the latest version of Keepit for monday.com.
+Backup of monday.com is currently available only for accounts on the Enterprise and Pro plans.
+Seat counting follows the same logic as monday.com. Members and admins are backed up and counted as seats. Viewers and guests are neither backed up nor counted.
+For a list of coverage details, please download this document.

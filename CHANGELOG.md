@@ -1,5 +1,37 @@
 # Keepit KB Changelog
 
+## 2026-12-20
+
+Added (8):
+- https://www.keepit.com/blog/ai-resilience-starts-with-the-foundation/
+- https://www.keepit.com/blog/data-sovereignty-control/
+- https://www.keepit.com/customers/critchfield/
+- https://www.keepit.com/resources/events/partner-update-stockholm/
+- https://www.keepit.com/resources/executive-summary-omdia-ebook/
+- https://lp.keepit.com/hubfs/content-assets/EN/Omdia-eBook-executive-summary.pdf
+- https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Critchfield-Mechanical-Customer-Story-EN.pdf
+- https://lp.keepit.com/hubfs/product-sheets/Keepit-enhanced-compliance-add-on.pdf
+
+Modified (18):
+- https://www.keepit.com/customers/oxford-university-innovation/
+- https://www.keepit.com/disaster-recovery/
+- https://www.keepit.com/help/entra-id-category/restore-an-entra-id-app-registration/
+- https://www.keepit.com/help/entra-id-category/restore-an-entra-id-service-principal/
+- https://www.keepit.com/help/microsoft-365-category/microsoft-365-backup-coverage/
+- https://www.keepit.com/help/microsoft-365-category/selecting-users-for-exchange-onedrive-and-teams-chats-backup/
+- https://www.keepit.com/help/monday-category/monday-backup-coverage/
+- https://www.keepit.com/keepit-platform/
+- https://www.keepit.com/pricing/
+- https://www.keepit.com/resources/events/
+- https://www.keepit.com/search/
+- https://www.keepit.com/security/
+- https://www.keepit.com/services/
+- https://www.keepit.com/services/backup-google-workspace/
+- https://www.keepit.com/services/backup-microsoft-365/
+- https://www.keepit.com/services/backup-microsoft-365/microsoft-teams/
+- https://www.keepit.com/why-keepit/
+- https://www.keepit.com/help/entra-id-category/application-and-service-principal-restores/
+
 ## 2026-12-13
 
 Added (10):

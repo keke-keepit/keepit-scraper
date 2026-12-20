@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — CUSTOMERS
-Generated: 2026-12-13
-Pages: 74
+Generated: 2026-12-20
+Pages: 75
 ============================================================
 
 Source URL: https://www.keepit.com/customers/
@@ -365,6 +365,34 @@ The Keepit platform is poised to facilitate even more workloads, ensuring compan
 With Keepit, I can confidently attend any SLT meeting and can assure them that every user data is backed up.
 – James Mallett, 
 Head of Global Infrastructure, Cognita
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/customers/critchfield/
+Content type: Web page
+Last modified: 2026-12-17T13:20:32+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+Critchfield Mechanical strengthens its disaster recovery readiness for Google Workspace
+At Critchfield Mechanical, Inc. (CMI), the priority is making sure the team can get data back if it's accidentally deleted or a system fails. IT Manager Kevin T. Nguyen oversees the infrastructure, cybersecurity, and data protection behind that goal. With Google Workspace at the center of daily communication and collaboration, he wanted an independent backup that strengthens business continuity and disaster recovery readiness. With Keepit, he and his team have it, and they're more confident in how CMI would respond to a data-loss scenario.
+Protecting today's data meant bringing the past along
+CMI is a mechanical contractor specializing in HVAC, plumbing, and mechanical systems for commercial and institutional construction. Tape backups had long held its historical information, but they meant media management, retrieval processes, and complicated recoveries.
+As CMI relied more on Google Workspace, Kevin saw the need for a cloud-based backup and recovery solution. Beyond stronger business continuity and disaster recovery readiness, the team wanted to reduce its dependency on physical media, protect current and historical business data, and manage Google Workspace backups from one centralized platform.
+A purpose-built, independent backup tipped the decision
+CMI's requirements were reliability, security, recoverability, and operational simplicity, plus long-term retention and room to grow. A dedicated SaaS backup service for Google Workspace, with no physical infrastructure to maintain, fit that list.
+Independence mattered too. Kevin believes backup copies should live separately from the production platform, and Keepit's architecture matched that thinking. It runs in its own independent, vendor-neutral cloud dedicated to backup and recovery, with immutable backup data and metadata.
+Day to day, the team manages Google Workspace backups through one centralized interface, and Keepit's granular restore gives them a structured way to find and restore protected information.
+– Kevin T. Nguyen
+IT Manager Critchfield Mechanical, Inc.
+A cloud-based protection strategy
+CMI worked with the Keepit team and Keepit partner Zconnect throughout implementation and onboarding, and Kevin's team appreciated the communication and support provided along the way.
+Today, Keepit protects more than 100TB of data in the CMI environment, including active Google Workspace data and the historical data CMI previously kept on tape.
+– Kevin T. Nguyen
+IT Manager Critchfield Mechanical, Inc.
+A scalable foundation for what comes next
+After onboarding Keepit, Kevin points to operational benefits, including simpler administration and better-organized historical information. With historical data now alongside current Google Workspace backups, the team can also plan for growth without the infrastructure considerations that come with traditional backup systems.
 
 ------------------------------------------------------------
 
@@ -1453,8 +1481,8 @@ Technical Supervisor of the Microsoft 365 platform at Örnsköldsvik Municipalit
 
 Source URL: https://www.keepit.com/customers/oxford-university-innovation/
 Content type: Web page
-Last modified: 2026-01-24T15:40:48+01:00
-Retrieved: 2026-10-25
+Last modified: 2026-10-19T20:13:48+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -1465,14 +1493,12 @@ Oxford University is one of the world’s leading educational institutions, supp
 Handling intellectual property assets for the University involves retaining the records, of IPs and related transactions, for a period of 33 years. Highly valuable patents often form the basis for new companies with roughly 20 companies spun out as commercial entities every year. The consequences of losing data associated with these patents would be huge, both from a reputational and financial perspective.
 Goals & Objectives
 The core objective of integrating a SaaS data backup solution was to protect the IP of the commercial entities that emerge from the University of Oxford, by providing OUI with an additional 33-year data backup retention period, meeting the requirement for intellectual property protection.
-Keepit’s technology has demonstrated to us that, even if Microsoft offered a similar backup with long-term retention, Oxford University would still opt for an independent backup and restore solution as an indispensable extra layer of data protection, and as a vital component of the University retaining control of its own data.
 Lasse Thomsen
 Former Information Systems Manager, Oxford University Innovation Ltd.
 Microsoft’s existing backup and recovery systems did not provide the long-term facilities required by OUI. Most data loss is often caused by simple human error and is difficult to identify until it is already unrecoverable; thus, a long-term backup and recovery system was needed to provide comprehensive redundancy, ensuring best possible protection.
 Approach
 After a rigid selection and security process which evaluated Keepit’s long term value as a partner for the University, Keepit was onboarded just prior to its cloud migration from Exchange 2010 to Microsoft 365 to provide additional security during the migration process. The migration was able to happen overnight with no data loss.
 To mitigate the dangers associated with data loss by ensuring that quick data recovery is always possible, OUI worked with Keepit to install its SaaS-based solution to protect data in the cloud by automatically backing up, finding and recovering historic data in a matter of minutes.
-We searched the market extensively for backup and restore products ahead of choosing Keepit as the right solution for the University’s needs for long-term data retention.
 Lasse Thomsen
 Former Information Systems Manager, Oxford University Innovation Ltd.
 The final stage is Keepit’s ongoing work with OUI as an integral IT partner. Keepit’s support with moving to the cloud ensures that all data is backed up and protected correctly, and that it is not reliant on a single provider for its data backup and recovery systems.

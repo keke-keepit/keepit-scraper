@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/help/microsoft-365-category/microsoft-365-backup-coverage/
 Content type: Web page
-Last modified: 2026-07-13T15:01:53+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-18T12:49:51+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -10,6 +10,13 @@ Microsoft 365 Government Cloud
 We do not support the backup of Microsoft 365 Government Community Cloud (GCC, GCC High, or similar) tenants. The exception is GCC tenants that use a .com domain — these can be backed up.
 GoDaddy-provisioned Microsoft 365 tenants
 Keepit doesn't support the backup of Microsoft 365 tenants provisioned through GoDaddy. GoDaddy-hosted tenants use a local mail client that isn't exposed via Exchange. As a result, Keepit's backup requests can't detect or access this data — it's invisible by design, and there's no API available to identify a GoDaddy tenant in advance.
+Users without an Exchange Online mailbox
+Keepit backs up Exchange Online mailboxes only. If a user has no Exchange Online mailbox, Keepit can't back up that user's Exchange data, and Microsoft returns an error for the user. In Exchange Online, these users have the recipient type MailUser.
+A user has no Exchange Online mailbox in these cases:
+- The mailbox is on your on-premises Exchange server (Exchange hybrid). Exchange Online holds only a reference to the user.
+- The mailbox was moved out of Exchange Online, either to on-premises Exchange or to another Microsoft 365 tenant.
+- The user is synchronized from on-premises Active Directory, has an Exchange Online license, and already has mailbox attributes on-premises. Microsoft keeps the user as a MailUser and doesn't create a cloud mailbox.
+- The user never had a mailbox. For example, the account is an external or contractor account that has only an email address.
 Exchange Public Folders
 We do not back up posts created in Outlook Online or Desktop. 
 Groups & Teams

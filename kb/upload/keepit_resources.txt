@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — RESOURCES
-Generated: 2026-12-13
-Pages: 97
+Generated: 2026-12-20
+Pages: 99
 ============================================================
 
 Source URL: https://www.keepit.com/resources/
@@ -444,36 +444,28 @@ Keepit has the solution. With true third-party cloud backup, Keepit offers you i
 
 Source URL: https://www.keepit.com/resources/events/
 Content type: Web page
-Last modified: 2026-11-30T22:58:54+01:00
-Retrieved: 2026-12-06
+Last modified: 2026-12-14T23:23:45+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
-Keepit events
+When identity fails: Rethinking SaaS recovery, resilience, and control
+Read customer case
+Read the report
+Popular services
+Browse categories
+IT applications
+Product and DevOps applications
+Microsoft applications
+Atlassian applications
+Other applications
+Download whitepaper
+Read the report
+Register now
+Careers at Keepit
+Find a partner
+Watch now
 Join us at an upcoming event. We are eager to meet you!
-Europe
-Nov 30 - Dec 3, 2026 | Amsterdam, NetherlandsESPC 2026
-Europe
-December 2-3, 2026 | Houten, NetherlandsCloud Expo
-Europe
-December 3, 2026 | Prague, CzechiaPower Conference 2026
-Americas
-December 8-10, 2026 | Las Vegas, NVGartner IT Infrastructure, Operations & Cloud Strategies Conference 2026
-Europe
-February 23-24, 2027 | Bern, SwitzerlandSwiss Cyber Security Days
-Europe
-February 25-26, 2027 | Brescia, ItalyIT & Cybersecurity Meeting
-Americas
-March 8-10, 2027 | Orlando, FloridaGartner Data & â¨Analytics Summit
-Europe
-March 10-11, 2027 | Hannover, GermanysecIT by heise
-Europe
-March 9, 2027 | Lille, FranceForum INCYBER â¨Europe
-Europe
-March 23-25, 2027 | Cannes, FranceIT & Cybersecurity Meetings
-Europe
-April 13-14, 2027 | Rome, ItalyItaliaSec
-Australia
 
 ------------------------------------------------------------
 
@@ -989,6 +981,45 @@ Agenda
 
 ------------------------------------------------------------
 
+Source URL: https://www.keepit.com/resources/events/partner-update-stockholm/
+Content type: Web page
+Last modified: 2026-12-17T13:41:20+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+Keepit Partner Update
+Insight, enablement and connection — a stronger partnership
+The Keepit Partner Update is a regional event designed to keep you fully aligned with Keepit — our strategy, priorities, and direction.
+This update is about enablement and insight. You’ll get the knowledge you need to succeed with Keepit, hear what’s ahead, and gain practical takeaways you can apply directly to your business.
+We bring together partners across roles, sizes, and markets to share real experiences, learn from one another, and strengthen how we work together. The focus is simple: connect, learn, and move forward — together.
+Register now
+Event details
+What you’ll gainâ¯
+- Real partner stories and customer cases that inspire new businessâ¯
+- Clear insight into why Keepit is a solid, long-term business partnerâ¯
+- Practical enablement to strengthen pipeline, impact, and confidenceâ¯
+- A focused partner experience — facilitated by Keepit
+What to expectâ¯
+The Keepit Partner Update is part of a new regional event series. Each session delivers strategic updates, practical insights, and opportunities for dialogue — designed to support a strong and aligned partnership.
+Agenda
+12:45 - 13:00 | Registration
+13:00 - 13:20 | Security Trends (Peter Lindström - RPM Sweden)
+13:20 - 14:00 | When the cloud goes dark (Kim Larsen - CISO Keepit)
+14:00 - 14:10 | Also
+14:00 - 14:20 | Keepit AI Truth Cloud
+14:20 - 14:50 | Tech news & Roadmap
+14:50 - 15:00 | Summary
+15:00 - 18:30 | Shooting Activity
+19:00 - 22:00 | Dinner at 3sixty Skybar
+Location
+Scandinavian Shooting Sport Center AB, Sjöviksvägen 122, plan 1, 117 57 Liljeholmen, Stockholm
+Entrance: Infart E
+By foot: Sjöviksvägen 122, Plan 1
+By car: Sjöviksvägen 136
+
+------------------------------------------------------------
+
 Source URL: https://www.keepit.com/resources/events/pex-stockholm/
 Content type: Web page
 Last modified: 2026-01-16T15:04:41+01:00
@@ -1046,6 +1077,26 @@ Tom's Watch Bar
 1601 19th St Unit 100
 Denver, CO 
 80202
+
+------------------------------------------------------------
+
+Source URL: https://www.keepit.com/resources/executive-summary-omdia-ebook/
+Content type: Web page
+Last modified: 2026-12-15T20:40:51+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+Executive Summary: Key findings from new research on data sovereignty
+AI adoption, tighter regulations, and rising geopolitical tension are pushing organizations to rethink where their data lives, who can reach it, and which suppliers they depend on. Data sovereignty has become one of the defining questions for IT and security leaders. What's less clear is how organizations are responding.
+To find out, Keepit commissioned Omdia to survey 450 IT professionals across North America and Europe. This executive summary presents the five main findings, from how organizations define sovereignty and who owns it to what their main challenges are, and how it's shaping their supplier choices. The picture is one of rising priority and real growing pains, with AI data among the hardest to get right.
+Here's what you'll learn: 
+- How sovereignty has become a budget priority, with 88% of organizations planning to increase spending on sovereignty-related infrastructure over the next two years.
+- What sovereignty means in practice, and how IT leaders define it: 45% say it is primarily about control over data
+- Where organizations struggle most, from AI training data, prompts, and model outputs to backup and SaaS application data
+- How sovereignty is reshaping supplier decisions, and why 54% are extremely or very concerned that a geopolitical or legal event could cut off technology they rely on
+Download the executive summary to see how your peers are approaching sovereignty. You'll also get a five-step approach on how to bring data on someone else's platform under the same governance structure as your production data: map, expose, define, secure, and test. See for yourself how these steps can be applied to close the governance gap
+Want all the data, regional comparisons of Europe and the U.S., and Omdia's full analysis? Read the full eBook now to dig deep into the data.
 
 ------------------------------------------------------------
 

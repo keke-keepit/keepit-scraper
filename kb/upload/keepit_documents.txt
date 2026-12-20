@@ -1,6 +1,6 @@
 KEEPIT KNOWLEDGE BASE — DOCUMENTS (PDFs)
-Generated: 2026-12-13
-Documents: 188
+Generated: 2026-12-20
+Documents: 191
 ============================================================
 
 Source URL: https://cppa.ca.gov/regulations/pdf/ccpa_statute.pdf
@@ -29401,6 +29401,162 @@ specific geographies?
 
 ------------------------------------------------------------
 
+Source URL: https://lp.keepit.com/hubfs/content-assets/EN/Omdia-eBook-executive-summary.pdf
+Content type: PDF document
+Title: unknown
+Pages: 3
+Retrieved: 2026-12-20
+
+============================================================
+
+© 2026 Keepit. All rights reserved.
+1
+Data sovereignty has become one of the defining questions for IT and security leaders. AI adoption, tighter 
+regulation, the growth of public cloud, and rising geopolitical tension are all pushing organizations to 
+rethink where their data lives, who can reach it, and which suppliers they depend on.
+To understand how organizations are responding, Keepit commissioned Omdia to survey 450 IT professionals 
+across North America and Europe in August 2026. “Data Sovereignty in a Fast-Changing World” looks at 
+how organizations prioritize and define sovereignty, who owns it, where they struggle, how it’s shaping their 
+technology and supplier choices, and how approaches differ by region. The picture is one of rising priority 
+and real growing pains, with AI data among the hardest to get right. 
+What the research found
+Key findings from new Omdia 
+research on data sovereignty
+1.	
+Sovereignty is already a key enterprise priority. 
+Budgets are moving now, and requirements are tightening.
+2.	 Sovereignty is primarily about control. 
+Control means knowing where your data is stored, who can access it, and where it’s processed.
+3.	 It’s a team sport, but chief information officers (CIOs) are in the driver’s seat. 
+Your strategy has to hold up in front of legal, compliance, and the board. 
+4.	 Complexity and pace of change are the key challenges. 
+AI data, backups, and software-as-a-service (SaaS) application data lag behind production data. 
+5.	 Sovereignty is reshaping data locality and supplier decisions. 
+When you choose suppliers, weigh sovereignty and resilience together.
+Kim Larsen
+Group Chief Information Security Officer, Keepit 
+Sovereignty is already a key enterprise priority, and budgets are following
+Sovereignty is now on the agenda for executives and boards at many organizations. That’s true in every region 
+Omdia studied, including North America, and across industries and company sizes. 
+Organizations are also putting money behind it. Over the next two years, 88% plan to increase their spending 
+on sovereignty-related infrastructure, either significantly or moderately [p. 7]. Most also expect the rules to 
+get stricter over the next three to five years.
+Why it matters: Your peers are budgeting for sovereignty now. If you treat sovereignty as a compliance 
+project for later, you’ll be catching up as the rules tighten.
+1
+
+© 2026 Keepit. All rights reserved.
+2
+No single obstacle dominates. The most common struggles are fitting sovereignty into existing infrastructure, 
+keeping up with changing rules, staying agile, and managing different rules across jurisdictions.
+Some data is much harder to govern than the rest. AI training data, prompts, and model outputs top the list, 
+named by 35% of respondents [p. 18]. Omdia notes this isn’t surprising, given AI data’s “nascent, quickly 
+evolving, and fast-growing nature.” Data held by third parties comes next, followed by backup and archive 
+data and SaaS application data. Primary production data sits near the bottom of the list. In Germany, backup 
+and SaaS data topped the list.
+Visibility is part of the gap. Many organizations still lack comprehensive data classification. 
+Why it matters: The hardest data to govern is the data outside established processes, whether it’s new, 
+copied, or held somewhere else. Bring it into the same processes as your production data. 
+Asked how they define data sovereignty, 45% say it’s primarily about control over data: where it’s stored, who 
+can access it, and where it’s processed [p. 9]. There’s no single definition yet, so approaches will vary. 
+Compliance is still the strongest driver. Most organizations also cite other reasons, including cybersecurity, 
+risk, generative AI, and geopolitics.
+Why it matters: Be ready to show where your data is stored, who can access it, where it’s processed, and that 
+you still own your data even if it’s stored outside your own physical infrastructure. 
+Sovereignty is a team sport, but CIOs are in the driver’s seat
+Sovereignty is primarily about control 
+Complexity and pace of change are the key challenges
+2
+3
+4
+Within IT, the CIO (or equivalent) is the primary owner of sovereignty decisions for 49% of organizations [p. 
+13]. Other leaders are involved too, including executives and the heads of data, compliance, privacy, and AI 
+governance. Very few organizations leave the decision to IT alone. Many have set up a dedicated sovereignty 
+committee or made sovereignty part of their wider data governance. Some have also created dedicated AI 
+governance committees.
+Why it matters: Your sovereignty strategy has to make sense to IT, legal, compliance, and the board. Be ready 
+to explain your choices in business terms.
+Nearly all respondents expect sovereignty to change where they store their data. For now, the moves 
+they’ve planned for the next two years are small. Geopolitics is raising the stakes: 54% are extremely or very 
+concerned that a geopolitical or legal event could cut off technology they rely on [p. 22]. 
+That concern shows up in how organizations choose suppliers. Their top requirements are data residency 
+guarantees and compliance certifications. Next comes the ability to run a platform without connecting to the 
+supplier’s own cloud, portal, or management service. Most accept that sovereignty comes with trade-offs, 
+such as higher costs. They’re far less willing to accept reduced uptime or functionality.
+Why it matters: When you evaluate suppliers, ask how they keep your data accessible if a provider, a 
+jurisdiction, or a policy changes. Treat sovereignty and resilience as one set of requirements.
+Sovereignty is reshaping data locality and supplier decisions 
+5
+
+© 2026 Keepit. All rights reserved.
+3
+Closing the governance gap
+Taken together, the findings point to a familiar pattern. Every new kind of data goes through growing pains: 
+the business adopts it quickly, and governance and protection follow later. That’s why AI data tops the list 
+today, with third-party data, backups, and SaaS application data close behind.
+Most organizations already know how to protect the systems they run themselves. They take inventory, set 
+recovery objectives, back up, and rehearse restores. The gap opens with data on someone else’s platform: 
+SaaS applications, third parties, and now AI tools. These five steps apply on both sides of that line:
+Some of these steps are still hard for AI data. That’s a reason to start with the first two now. You can’t govern 
+data you haven’t found, and you can’t control a dependency you haven’t named. Know your data, know 
+who holds it, and decide how it should be treated. Protection will catch up if organizations apply the same 
+discipline to all their data. 
+1.	
+Map. Find where your data lives, including in SaaS applications and AI tools. 
+2.	 Expose. List the providers you depend on and what you don’t control. 
+3.	 Define. Set recovery objectives for that data, and document where the provider falls short. 
+4.	 Secure. Keep an independent copy outside the provider’s environment. 
+5.	 Test. Restore from that copy on a schedule, so you know it works when you need it.
+Own-operated 
+systems and data
+Systems and data 
+on other platforms
+1. Map
+ Inventory 
+systems, data, 
+and owners
+Find where our 
+data lives
+2. Expose
+Confirm what we 
+fully control
+List provider 
+dependencies
+3. Define
+Set recovery 
+time and point 
+objectives
+Set objectives 
+and document 
+the provider gap
+4. Secure
+Back up 
+and rehearse 
+restores
+Keep an 
+independent 
+copy
+5. Test
+Exercise 
+recovery on a 
+schedule
+Restore from the 
+independent 
+copy
+Get the full research 
+The complete e-book has all the data, the regional 
+comparisons, and Omdia’s full analysis.
+About the research: Omdia surveyed 450 IT professionals online in 
+North America (U.S. and Canada), the United Kingdom, Germany, France, 
+Spain, and Italy. All help evaluate, buy, manage, or build data sovereignty 
+solutions at private- or public-sector organizations. Fieldwork took place 
+Aug. 18-31, 2026. Respondents work at organizations with 500 or more 
+employees. Source: Omdia, Data Sovereignty in a Fast-Changing World, 
+November 2026, commissioned by Keepit.
+Download the e-book
+
+------------------------------------------------------------
+
 Source URL: https://lp.keepit.com/hubfs/content-assets/EN/Principles-of-true-SaaS-data-protection-EN.pdf
 Content type: PDF document
 Title: unknown
@@ -39996,6 +40152,134 @@ intelligent choices
 
 ------------------------------------------------------------
 
+Source URL: https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Critchfield-Mechanical-Customer-Story-EN.pdf
+Content type: PDF document
+Title: unknown
+Pages: 4
+Retrieved: 2026-12-20
+
+============================================================
+
+Critchfield Mechanical 
+strengthens its disaster 
+recovery readiness for 
+Google Workspace
+Customer success story
+
+Critchfield Mechanical 
+strengthens its disaster 
+recovery readiness for 
+Google Workspace
+At Critchfield Mechanical, Inc. (CMI), the priority is making sure the team can get data back if 
+it's accidentally deleted or a system fails. IT Manager Kevin T. Nguyen oversees the 
+infrastructure, cybersecurity, and data protection behind that goal. With Google Workspace 
+at the center of daily communication and collaboration, he wanted an independent backup 
+that strengthens business continuity and disaster recovery readiness. With Keepit, he and 
+his team have it, and they're more confident in how CMI would respond to a data-loss 
+scenario.
+USA
+LOCATION
+Construction
+INDUSTRY
+500+
+EMPLOYEES
+Protecting today's data meant bringing the 
+past along
+CMI is a mechanical contractor specializing in 
+HVAC, plumbing, and mechanical systems for 
+commercial and institutional construction. Tape 
+backups had long held its historical information, 
+but they meant media management, retrieval 
+processes, and complicated recoveries. 
+
+As CMI relied more on Google Workspace, Kevin 
+saw the need for a cloud-based backup and 
+recovery solution. Beyond stronger business 
+continuity and disaster recovery readiness, the 
+team wanted to reduce its dependency on 
+physical media, protect current and historical 
+business data, and manage Google Workspace 
+backups from one centralized platform. 
+Customer success story
+“Having an independent backup 
+environment gives our IT team 
+an additional layer of protection 
+beyond the native capabilities 
+of Google Workspace.”
+Kevin T. Nguyen 
+IT manager 
+Critchfield Mechanical, Inc.
+2
+
+“Keepit and Zconnect helped us configure our Google Workspace 
+backup environment and establish a modern data protection approach.”
+Kevin T. Nguyen 
+IT manager 
+Critchfield Mechanical, Inc.
+A purpose-built, independent backup 
+tipped the decision
+CMI's requirements were reliability, security, 
+recoverability, and operational simplicity, plus 
+long-term retention and room to grow. A 
+dedicated SaaS backup service for Google 
+Workspace, with no physical infrastructure to 
+maintain, fit that list. 
+
+Independence mattered too. Kevin believes 
+backup copies should live separately from the 
+production platform, and Keepit's architecture 
+matched that thinking. It runs in its own 
+independent, vendor-neutral cloud dedicated to 
+backup and recovery, with immutable backup data 
+and metadata. 
+Day to day, the team manages Google Workspace 
+backups through one centralized interface, and 
+Keepit's granular restore gives them a structured 
+way to find and restore protected information.
+
+A cloud-based protection strategy
+CMI worked with the Keepit team and Keepit 
+partner Zconnect throughout implementation and 
+onboarding, and Kevin's team appreciated the 
+communication and support provided along the 
+way. 
+
+Today, Keepit protects more than 100TB of data in 
+the CMI environment, including active Google 
+Workspace data and the historical data CMI 
+previously kept on tape.
+Customer success story
+3
+
+A scalable foundation for what comes next 
+After onboarding Keepit, Kevin points to 
+operational benefits, including simpler 
+administration and better-organized historical 
+information. With historical data now alongside 
+current Google Workspace backups, the team can 
+also plan for growth without the infrastructure 
+considerations that come with traditional backup 
+systems. 
+About Critchfield Mechanical, Inc.
+Founded in 1977, Critchfield Mechanical, Inc. is a trusted mechanical contractor specializing in the design, 
+fabrication, and installation of HVAC and plumbing systems. The company’s integrated approach unites 
+engineering, fabrication, project management, and field installation to deliver seamless, cost-conscious 
+solutions for projects of every size and complexity. Built on quality, accountability, and trusted relationships, 
+CMI provides the expertise and personal service needed to achieve each client’s goals. 
+About Zconnect
+Zconnect is a California-based, engineer-led IT partner. The company migrates servers and file shares to the 
+cloud, helps businesses choose the right backup, and supplies the hardware and licenses those businesses 
+run on.
+Your data. Here today. Here tomorrow.
+Keepit provides a true SaaS data protection platform purpose-built for the cloud by securing data in a vendor-
+independent cloud to safeguard essential business applications, boost cyber resilience, and future-proof data protection.
+For more information visit keepit.com or follow Keepit on LinkedIn.
+© 2026 Keepit. All rights reserved. Microsoft and Microsoft Entra ID are trademarks of the Microsoft group of companies.
+Customer success story
+4
+
+------------------------------------------------------------
+
 Source URL: https://lp.keepit.com/hubfs/content-assets/case-stories/Keepit-Danish-Cancer-Society-Customer-Case-EN.pdf
 Content type: PDF document
 Title: unknown
@@ -48140,6 +48424,57 @@ integrations
 Customizations
 Find the complete 
 coverage here.
+
+------------------------------------------------------------
+
+Source URL: https://lp.keepit.com/hubfs/product-sheets/Keepit-enhanced-compliance-add-on.pdf
+Content type: PDF document
+Title: Keepit Enhanced Compliance add-on  - One pager
+Pages: 1
+Retrieved: 2026-12-20
+
+============================================================
+
+Keepit Enhanced 
+Compliance add-on
+If your compliance requirements are specific, your contract terms and audit 
+support can be, too.
+Enhanced Compliance is an add-on for Keepit customers who need contract terms and audit support beyond our 
+standard agreement. Whatever the reason — regulation, governance, or risk policy requirement — we’ll work 
+through it with you in a structured way to fulfill your needs. 
+What it can cover
+Regulatory and outsourcing requirements
+Your customized contract
+Contract terms that can support your obligations under 
+the Digital Operational Resilience Act (DORA) and 
+comparable national or sector outsourcing frameworks 
+for financial institutions and other regulated 
+organizations. 
+Customer-specific terms, supplementary agreements, 
+and customer-prescribed schedules your procurement or 
+legal team requires where Keepit's standard 
+documentation doesn't already cover them.
+Data protection and security addenda
+Third-party and supply chain due dilligence
+Terms for jurisdiction- or sector-specific requirements 
+beyond Keepit's standard Data Processing Agreement.
+Support for customers who face heightened vendor 
+oversight. 
+A running service, not a document pack 
+Every day, Keepit retains your data, stores it immutably, and keeps it retrievable with documentation that 
+supports compliance auditing. Your obligation doesn't pause, so the service doesn't either. That's why Enhanced 
+Compliance is a subscription. When an audit, legal hold, or regulator request arrives, it's handled at the support 
+service level of your platform package tier. 
+Availability and how to get started 
+This add-on is available for customers on Business Resilience or Enterprise Resilience packages. 
+
+Raise compliance requirements early in the contracting process so there's time for review and negotiation. Keepit reviews every 
+request case by case, looking at scope, technical feasibility, operational requirements, and commercial considerations. 
+
+Talk to your Keepit partner to start the conversation. 
+Your data. Here today. Here tomorrow.
+For more information visit keepit.com or follow Keepit on LinkedIn.
+© 2026 Keepit. All rights reserved.
 
 ------------------------------------------------------------
 

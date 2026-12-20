@@ -1,12 +1,12 @@
 Source URL: https://www.keepit.com/help/entra-id-category/restore-an-entra-id-service-principal/
 Content type: Web page
-Last modified: 2026-09-29T13:46:55+02:00
-Retrieved: 2026-10-04
+Last modified: 2026-12-18T11:52:13+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
 Restore an Entra ID service principal
-Restoring a service principal will update application properties and reestablish links to its owners, users, and groups.
+Restoring a service principal updates application properties and reestablishes links to its owners, users, and groups.
 Restore a service principal
 1. In your connector, find the service principal you want to restore.
 2. Optional: If you want to restore an item from an earlier point in time, open the Snapshots Viewer. Then select the appropriate snapshot.
@@ -24,17 +24,27 @@ Restoring a service principal will reestablish the following relationships:
 - Assignments - links to users and groups that are assigned to this service principal will be restored
 - Owners - links to users who are owners of this service principal will be restored.
 Note: A relationship can be reestablished only if the linked object exists in Entra ID.
+Restoring with related objects
+When you restore a service principal, the users and groups linked to it are included in the restore. Keepit then adds and removes links in Entra ID so that the assignments and owners match the snapshot you selected.
+This means that Keepit adds back any assignment or ownership that you removed after the snapshot was taken.
+Warning: Restoring a service principal can give users access that you removed after the backup. Before you restore, make sure the snapshot reflects the assignments and owners you want. After the restore, review the service principal's owners and assignments in Entra ID.
 New ID
 - If the service principal has been soft deleted (the service principal remains in the recycle bin for 30 days), it will be restored with its original ID.
 - If the service principal has been permanently deleted, it will be restored with a new ID.
 This diagram shows the relationships that are restored:
 Limitations
-Due to API limitations, we do not back up or restore the following:
+Due to API limitations, Keepit doesn't back up or restore the following:
 - Roles and administrators
 - Single sign-on
 - Self-service
 - Permissions
-For how Keepit handles secrets and certificates during a restore, see Application and service principal restores.
+Keepit also doesn't back up or restore data in Certificates & secrets unless the connector has an Azure Key Vault instance connected.
+If a Key Vault instance is connected, Keepit recreates secrets and certificates with new validity periods:
+- Password credentials: Keepit uses the lifetime of the original secret, counted from the restore. If your app management policy rejects that lifetime, Keepit tries shorter lifetimes. If the policy rejects all of them, Keepit doesn't create the secret. Keepit still recreates the service principal, but reports it as failed. In that case, create the secret manually in Entra ID, or adjust the policy and run the restore again.
+- Key credentials: Certificates are valid for 6 months.
+For more information, see Application and service principal restores.
 Permissions
-To ensure the application works properly, grant the permissions requested by the application after you restore the service principal.
-In Entra ID, open the service principal, then click Permissions. Click the button Grant admin consent.
+To make sure the application works properly, grant the permissions that the application requests after you restore the service principal.
+1. In Entra ID, open the service principal.
+2. Select Permissions.
+3. Select Grant admin consent.

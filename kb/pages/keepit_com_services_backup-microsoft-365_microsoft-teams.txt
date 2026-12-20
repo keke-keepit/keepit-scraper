@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/services/backup-microsoft-365/microsoft-teams/
 Content type: Web page
-Last modified: 2025-02-23T21:37:29+01:00
-Retrieved: 2026-08-02
+Last modified: 2024-07-19T21:52:34+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -20,9 +20,9 @@ All-inclusive pricing, matched to your user accounts, includes everything: reten
 Introducing Keepit for Microsoft Teams
 Keepit for Teams makes manual, time-consuming backup and recovery processes a thing of the past.
 Built in the cloud, for the cloud, Keepit gives you:
-Smart Search. Find your data at lightning speed with Keepit's Smart Search.
-File Previewer. Previewing the file ensures you restore the right data.
-Restore Options. Perform in-place restores to Teams, download data directly, or create a secure, shareable link.
+- Smart Search. Find your data at lightning speed with Keepit's Smart Search.
+- File Previewer. Previewing the file ensures you restore the right data.
+- Restore Options. Perform in-place restores to Teams, download data directly, or create a secure, shareable link.
 And many more features, so that you are always in control of your data.
 "We considered Microsoft's backup and archiving capabilities to be insufficient for our purposes and were impressed by the scope of Keepit's backup and archiving capabilities, as well as the granularity of their restore function."
 Thomas Ulrich

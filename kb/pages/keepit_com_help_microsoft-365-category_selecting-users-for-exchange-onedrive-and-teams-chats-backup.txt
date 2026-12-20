@@ -1,11 +1,10 @@
 Source URL: https://www.keepit.com/help/microsoft-365-category/selecting-users-for-exchange-onedrive-and-teams-chats-backup/
 Content type: Web page
-Last modified: 2026-06-30T17:02:58+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-18T12:51:49+01:00
+Retrieved: 2026-12-20
 
 ============================================================
 
-Selecting users for Exchange, OneDrive, and Teams chats backup
 This article explains how to select which users and groups Keepit backs up for Exchange, OneDrive, and Teams chats, and how to keep new users protected automatically.
 Use AD groups
 We recommend using Active Directory (AD) groups to add users to your backup. This makes it easier to configure the backup of multiple users at a time and gives you more control over what new users are added to the backup.
@@ -13,4 +12,17 @@ If you haven't already, create dedicated groups of users in your Active Director
 Note: Dynamic distribution list groups don't appear in the backup configuration because these groups don't have members. Instead, they act as email filters that dynamically determine recipients for each email sent to the group.
 Add new users and groups automatically
 The backup configuration automatically adds new users and groups to your backup, so your users and data stay protected without extra setup.
-Here's how the auto-add options work:
+We recommend you select All groups and include all needed groups and users under this level. If needed, you can then exclude specific groups or users while keeping the auto-add function enabled.
+Note: Selecting a user doesn't guarantee Exchange backup. If the user has no Exchange Online mailbox, Keepit can't back up that user's Exchange data.
+Exclude a user, group type, or group
+To exclude specific users or groups while keeping the auto-add function enabled, clear the checkboxes next to their names. Excluded items display a red checkmark to indicate their exclusion from the backup.
+Important: Exclusion takes precedence over inclusion. If you exclude a user or a group, but that user is also part of a group that's selected in the configuration, Keepit still excludes the user.
+Limit which users are added automatically
+If you don't want new users automatically added to your backup, include only specific AD groups in your backup and don't add new users to those groups.
+Change your group and user selection
+Group selection takes precedence over user selection. When you change the group selection, Keepit resets the user selection.
+If you previously excluded users and then select any of the group-level checkboxes, Keepit overrides your original exclusions. Select Cancel to revert to your previous selection.
+Sync Exchange, OneDrive, and Teams chats user selection
+By default, Keepit syncs user selections for Exchange, OneDrive, and Teams chats. Changes to a group or user selection in one data area apply to all three.
+If you want distinct selections for each data area, unlink the user selections.
+Important: If you previously chose different groups for Exchange, OneDrive, and Teams chats and then link their selections, Keepit syncs based on the data area where you enable it. For example, if you enable sync in the Exchange configuration, Keepit clears the OneDrive and Teams chats selections and applies the Exchange selection to both — and the reverse is also true.

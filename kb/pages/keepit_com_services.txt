@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/services/
 Content type: Web page
-Last modified: 2026-07-14T23:42:39+02:00
-Retrieved: 2026-12-06
+Last modified: 2026-07-15T00:01:24+02:00
+Retrieved: 2026-12-20
 
 ============================================================
 
@@ -29,6 +29,12 @@ Keepit backs up every connected application automatically and always incremental
 In a hybrid environment, business data is spread across on-premises servers and a growing number of SaaS applications: email and files in Microsoft 365, customer records in Salesforce, identities in Entra ID or Okta, and projects in Jira or monday.com. Legacy on-premises backup tools often weren't designed for SaaS applications, and SaaS providers expect customers to protect their own data under the shared responsibility model. Without a dedicated approach, SaaS data can be the least protected part of a hybrid environment.
 A practical approach is complementary rather than consolidated: keep your existing tools for on-premises infrastructure, and add a dedicated SaaS backup service for cloud applications. Keepit is an independent, vendor-neutral cloud built for SaaS data protection, covering applications such as Microsoft 365, Entra ID, Google Workspace, Salesforce, Jira, and GitHub from one platform. As more applications move to the cloud, you add them to Keepit instead of extending on-premises backup infrastructure. ALPLA, a global packaging manufacturer, took this approach during a fast-paced cloud migration and avoided the cost of maintaining and scaling on-premises backup capacity.
 Because Keepit stores backups separately from both the SaaS vendor's environment and your own infrastructure, it supports the 3-2-1 backup rule as more of your data moves to the cloud
+Cloud backup is commonly used for day-to-day data recovery, IT efficiency, regulatory compliance, and disaster recovery. A cloud backup platform can help organizations recover accidentally deleted data, retain information from former employees, meet data-retention requirements, and restore data after ransomware, outages, or other major incidents.
+Day-to-day recovery: Cloud backup provides fast, granular recovery when files, emails, records, or other SaaS data are accidentally deleted or lost. Keepit offers multiple restore options and hot data storage to help organizations recover data quickly and minimize disruption to operations.
+IT efficiency: Organizations can retain former employees' data without continuing to pay for their SaaS licenses. Keepit keeps departed-user data active for free, while helping IT teams reduce the time required for user offboarding and data restoration.
+Compliance and data retention: Cloud backup can help organizations retain data for as long as required by regulations or internal policies. Keepit supports configurable data retention and provides enhanced search, filtering, and audit logs to help organizations locate and document data for audits. The platform supports compliance requirements including GDPR, HIPAA, and NIS2.
+Disaster recovery: Keeping backup data separate from production data is an important part of disaster recovery readiness. Keepit's vendor-independent cloud provides separate backup storage and supports the 3-2-1 backup rule. Its immutable backup data is designed to remain complete and restorable in the event of ransomware, platform outages, or other data-loss scenarios.
+Together, these capabilities allow organizations to use cloud backup not only for recovering individual items, but also for IT efficiency, compliance, business continuity, and broader disaster recovery preparedness.
 Keepit is a SaaS data protection service that backs up and recovers data from a wide range of SaaS applications, including Microsoft 365, Microsoft Entra ID, Google Workspace, Salesforce, and Jira, all from a single platform. Its main features include:
 Independent cloud: Keepit stores backup data in its own independent, vendor-neutral cloud, separate from the SaaS provider, with two mirrored data centers in each of its seven regions and no third-party sub-processors.
 Immutable, air-gapped backups: Backup data can't be overwritten through the application's APIs or interface, and deletion retention is set to a minimum of one month.

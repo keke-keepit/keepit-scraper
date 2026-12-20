@@ -1,0 +1,44 @@
+Source URL: https://www.keepit.com/blog/ai-resilience-starts-with-the-foundation/
+Content type: Web page
+Last modified: 2026-12-18T08:51:17+01:00
+Retrieved: 2026-12-20
+
+============================================================
+
+AI resilience starts with the foundation: What we have today and what we're building
+Most conversations about AI risk stay abstract. At a recent event in London, my job was to bring the discussion down to earth: What does all of this mean for the product, what do we have today, and what are we building next?
+Here's what I told the room.
+The agent has your permissions
+Start with how agents actually work inside an organization. An agent acts on behalf of the person who runs it, with that person's permissions. So, when a systems administrator uses an agent for something entirely innocent and the agent does something unintended, it does it with administrator privileges.
+That makes this an internal risk. Nobody broke in from the outside. The organization compromises itself, and a lot of companies haven't yet realized how much danger that creates.
+Our customers see that risk. They're starting to ask what rolling out AI would mean for them, and how we can help protect their data when they do. They're also watching the incidents pile up: AI that goes rogue or runs unmanaged without anybody tracking what it's doing.
+What's already in place
+We designed Keepit long before AI agents existed. As it turns out, the architecture we built puts us in a great position to support what our customers are doing with AI right now.
+Independence. We run our own infrastructure in independent data centers, with no dependence on hyperscalers. If a SaaS application or a hyperscaler goes down, your backup data stays reachable. You can't keep working inside the application, but you can access your data, download it, move it, and show it to the people who need it.
+Immutability. Backed-up data can only be added to. Neither a person nor an AI agent can change data that's already been backed up, which matters even more in the AI era.
+Point-in-time recovery. Because of how our snapshots work, you can always get back to a point before something went wrong. If an agent went rogue last week, or you need to see a record as it stood a year or two ago, you can pull up a version you know is untouched.
+Roadmap: What we're building next
+That's the foundation, and what we're building on top of it, as part of AI Truth Cloud, falls into three areas. Not everything on our roadmap is about AI, and we're still adding the business applications customers ask for, but AI is a core focus.
+1. Coverage that follows AI
+We protect 19 SaaS applications today, with three more due in the next couple of months and a roadmap for another 10. A growing share of that roadmap is about AI.
+- The AI tools themselves. AI Connector Backup extends our protection to the AI tools companies rely on, including the agents, skills, and projects they create. We have teams building support for Claude and Microsoft Copilot, with Google Gemini to follow, and we're looking at ChatGPT and Lovable.
+- Identity, for agents too. We already protect Microsoft Entra ID and Okta. Identity and access management now covers agents as well as people, and customers need to see what their agents are doing, not only their employees. Both vendors are adding AI capabilities, and we'll support those too.
+- AI-generated code. Tools like Claude and Lovable write code that ends up in repositories. We already back up GitHub, and GitLab support arrives in the new year.
+- AI inside the applications you already use. Almost every SaaS application now has an AI layer: Agentforce in Salesforce, Rovo across Atlassian products, and agents in IT service management (ITSM) tools such as ServiceNow and Jira Service Management. We're expanding our existing coverage to account for these AI features, and every new application we add will take them into account. ServiceNow ITSM, probably the most requested addition in Keepit's history, arrives early 2027.
+2. From one application to whole workflows
+AI also changes how work moves. An agent might pull a ticket from one application, process it in Jira, and mark it complete in another. Protecting one application at a time doesn't capture that workflow.
+Customers and partners are telling us they want to track what their agents are doing, not only back up the data those agents create. Tracking and auditing a workflow across applications is something we're looking into, because that's how customers are starting to use AI.
+3. Keepit for agents
+The third area is about letting agents work with Keepit directly, and giving them a safe place to do it.
+Keepit goes headless
+We built our first Model Context Protocol (MCP) server about 18 months ago, and we were deliberately cautious with it. It's read-only: You can analyze your backup metadata and check whether a backup ran, and that's about it.
+Now we're opening it up. A new team is working on backup and restore through the Keepit MCP platform, so customers can work with Keepit directly through APIs and AI tools instead of the Keepit interface. That covers analysis, reporting, automation when something hasn't gone to plan, and restores that run automatically.
+The same goes for partners. Most of our business runs through the channel, and managed service providers (MSPs) and distributors will be able to use the MCP to create and manage customer accounts instead of working through the Partner Management Console (PMC). That gives them more flexibility and more control, and it's a faster way to serve their customers.
+The AI Safe Room (upcoming)
+Many companies still tell employees they can't use AI, or that they can use only parts of it. That's going to change, and teams are already asking for access to their data in a safe environment where they can work with Claude or another tool.
+Keepit AI Safe Room will be built for that. It brings together data from the AI tools themselves, AI-generated code in Git repositories, identity systems such as Entra ID and Okta, the AI assistants in tools like Atlassian, Miro, and monday.com, and the business and productivity applications we already protect. All of it sits in an environment that's completely disconnected from production.
+Inside the Safe Room, you can train agents on a copy of your data and let them analyze it, report on it, and investigate it. If something goes wrong, production isn't affected. You can throw the environment away and start again. Once you're happy with the results, you can use that output to feed other tools and agents.
+Customers manage their own Safe Room and decide what goes into it. To start, that will be data from the applications we protect.
+Start with data you can trust
+The hype around AI is fading, and for our customers it's becoming a reality. Before they let agents near their core business data, they need to know that data is safe: backed up independently, immutable, and recoverable to a point before anything went wrong.
+That foundation is already in place, and everything on the roadmap builds on it. With data you can trust underneath, you will be able to test agents in the Safe Room, connect them through the MCP, and put them to work, knowing you can get back to a known-good state.
