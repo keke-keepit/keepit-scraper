@@ -1,0 +1,1360 @@
+Source URL: https://lp.keepit.com/hubfs/Administration/KeepitTechnicalandOrganizationalMeasures.pdf
+Content type: PDF document
+Title: Keepit Technical and Organizational Measures
+Pages: 19
+Retrieved: 2026-12-27
+
+============================================================
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+ 
+Technical and 
+Organizational 
+Measures 
+Keepit  
+ 
+Document Owner: Information Security Team 
+Version: 2.0 
+Status: Approved 
+Issue date: November 2026
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+Contents 
+1. Measures of pseudonymisation and encryption ................................................................................................. 4 
+2. Measures for ensuring ongoing confidentiality, integrity, availability and resilience of processing systems 
+and services .................................................................................................................................................... 4 
+3. Measures for ensuring the ability to restore the availability and access to Customer Content in a timely 
+manner in the event of a physical or technical incident ..................................................................................... 6 
+4. Processes for regularly testing, assessing and evaluating the effectiveness of technical and 
+organizational measures in order to ensure the security of the processing ....................................................... 8 
+5. Measures for user identification and authorisation ............................................................................................. 9 
+6. Measures for the protection of Customer Content during storage .................................................................... 10 
+7. Measures for ensuring physical security of locations at which Customer Content is processed ........................ 11 
+8. Measures for ensuring events logging ............................................................................................................ 12 
+9. Measures for ensuring system configuration, including default configuration ................................................... 13 
+10. Measures for internal IT and IT security governance and management ......................................................... 13 
+11. Measures for certification/assurance of processes and products ................................................................... 14 
+12. Measures for ensuring data minimisation ...................................................................................................... 15 
+13. Measures for ensuring data quality ............................................................................................................... 15 
+14. Measures for ensuring accountability ............................................................................................................ 16 
+15. Measures for allowing data portability and ensuring erasure.......................................................................... 17 
+16. Measures for ensuring secure processing of special categories of personal data (GDPR Article 9) ................ 18 
+17. Specific technical and organizational measures Keepit has to implement to assist the Customer ................... 19
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+Introduction 
+Keepit provides a data protection platform for cloud-to-cloud backup and recovery services. 
+This document describes the technical and organizational security measures implemented by Keepit (including any 
+relevant certifications) to ensure an appropriate level of security, taking into account the nature, scope, context and 
+purpose of the processing, as well as the risks to the rights and freedoms of natural persons. 
+Keepit shall be entitled and obligated to determine the technical and organizational security measures to be applied 
+in order to establish the necessary and agreed level of data security. Keepit may update such measures from time 
+to time, provided that any updates do not result in a decrease of the overall level of protection of Customer Content. 
+The Customer is solely responsible for assessing whether the technical and organizational measures implemented 
+in connection with the Services meet the Customer’s requirements with respect to the Customer Content, including, 
+but not limited to, any requirements arising under the GDPR. 
+Keepit A/S currently has one sub-processor, Keepit Poland sp. z o.o., its wholly owned Polish subsidiary which it 
+engages in connection with the delivery and support of the Services. Keepit’s current list of sub-processors is 
+published at www.keepit.com/data-processing-agreement/, and changes are notified to the Customer in accordance 
+with the Data Processing Agreement. This may change from time to time, as Keepit may engage additional or 
+replacement sub-processors or cease to engage existing sub-processors in accordance with the Data Processing 
+Agreement. The published sub-processor list is the authoritative source for the sub-processors engaged by Keepit 
+at any given time. 
+All capitalized terms used herein shall have the meanings ascribed to them in the applicable Agreement. 
+Note: Certain measures described in this document do not relate directly to Keepit’s processing activities in 
+connection with the provision of the Services. Such measures are nevertheless included to provide the Customer 
+with a comprehensive overview of Keepit’s overall security posture.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+1. Measures of pseudonymisation and encryption 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+1.1 
+Encryption of portable data carriers 
+(laptops/notebooks, USB sticks, 
+smartphones, etc.) 
+N/A for the provision of the Services. Customer Content will be 
+stored exclusively in the data center location chosen by the 
+Customer in accordance with Keepit’s Terms of Service. 
+Additionally, the use of removable media is governed under 
+Keepit’s organizational policies. 
+1.2 
+Encrypted data transmission or data 
+sharing concept 
+All Customer Content is encrypted at rest and in transit. For 
+data in transit, Keepit employs TLS. For data encryption at rest, 
+Keepit employs AES. 
+The encryption protocols employed are in line with the state of 
+the art and ensure effective protection against cryptanalysis 
+attempts, including by public authorities in the relevant third 
+countries. 
+1.3 
+E-mail encryption 
+Keepit uses Microsoft 365. E-mail is encrypted in transit using 
+TLS. 
+1.4 
+Test procedures that are suitable to 
+ensure that no Customer Content is 
+used for test runs (e.g., by 
+anonymising Customer Content) 
+N/A. Keepit does not use Customer Content in the development 
+or testing of the Services. 
+1.5 
+Customer Content is 
+pseudonymised and/or anonymised 
+for processing 
+N/A. The Services have been built as an inherently immutable 
+data store, and Customer Content is recorded and stored in the 
+same format as delivered from the chosen SaaS Workload(s). 
+Customer Content is encrypted at rest and in transit and is not 
+used in non-production environments. 
+ 
+2. Measures for ensuring ongoing confidentiality, integrity, availability and 
+resilience of processing systems and services 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+2.1 
+Regular maintenance and control of 
+technology 
+Keepit conducts risk assessments at planned intervals, which 
+include risks evaluated based on critical functions and assets. 
+Additionally, Keepit conducts risk assessments related to the 
+processing of all Customer Content and maintains an action 
+plan to mitigate identified risks above the acceptable threshold. 
+2.2 
+Central smartphone administration 
+software (e.g., deleting specific 
+Customer Content where 
+smartphones are lost) 
+N/A for the provision of the Services. Customer Content is not 
+stored on or accessible from Keepit’s mobile devices and 
+therefore central smartphone administration has not been 
+implemented. Corporate mobile devices are covered by 
+Keepit’s Malware Protection Policy. 
+2.3 
+Other mobile device 
+management/policy 
+N/A for the provision of the Services. 
+Keepit has a Mobile Devices and Teleworking Policy in place, 
+within the scope of its ISO/IEC 27001:2022 certified Information 
+Security Management System. 
+2.4 
+Use of a firewall (hardware or 
+software) 
+Keepit has implemented software and hardware firewalls where 
+needed. 
+2.5 
+Privilege management/assignment 
+of privileges in data processing 
+Internally at Keepit, environments are segregated between 
+teams (Quality Assurance, Operations, Development), each
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+systems by system or IT 
+administrators (e.g., different 
+responsibilities, expertise, 
+prevention of unauthorized or 
+accidental changing of data etc.) 
+with role-specific access, applying segregation of duties. 
+Access is controlled through VPN certificates which are granted 
+appropriately based on the duties of the employee/consultant. 
+There is no possibility of gaining access to corporate systems, 
+programs and environments without a VPN certificate. 
+Within Keepit’s platform, Customer login to the Services is 
+secured via HTTPS using TLS certificates, ensuring safe and 
+secure transmission of data and login credentials. 
+2.6 
+All Customer Content processing 
+takes place within the EU (incl. 
+use/access, system hosting, 
+maintenance, etc.) 
+Provided that the Customer chooses a data center location 
+within the EU, all Customer Content processing takes place 
+within the EU. 
+Keepit operates separate data center regions, each of which is 
+completely isolated from the others. Customer Content will 
+exclusively be stored in the data center location(s) designated 
+by the Customer, in accordance with the Terms of Service.  
+Customer Content cannot be transferred from one data center 
+location to another. 
+Keepit A/S currently engages one sub-processor, Keepit Poland 
+sp. z o.o., its wholly owned Polish subsidiary, which is 
+established in the EU. 
+Any engagement of a further sub-processor is carried out in 
+accordance with the Data Processing Agreement, and the 
+Customer is notified of any such change in accordance with that 
+agreement. 
+2.7 
+Careful selection of sub-processors 
+according to defined written criteria 
+Keepit A/S currently engages one sub-processor, Keepit Poland 
+sp. z o.o., which supports the delivery and support of the 
+Services. Keepit’s current list of sub-processors is published at 
+https://www.keepit.com/data-processing-agreement/. 
+Sub-processors are selected in accordance with Keepit’s 
+supplier management process. A security risk assessment is 
+carried out before onboarding, based on the classification of the 
+information involved, the access required and the type of 
+service provided. All agreements are reviewed by Keepit’s 
+Legal department before signing and must set out the 
+applicable information security and data protection 
+requirements, including requirements for the handling of 
+incidents. 
+2.8 
+Clear contractual arrangements with 
+sub-processors (service partner 
+tasks/responsibilities, data 
+protection agreements, etc.) 
+Keepit ensures that the same data protection obligations as set 
+out in the Data Processing Agreement between the Customer 
+and Keepit are imposed on each sub-processor by way of a 
+written contract, in accordance with e.g., Article 28(4) of the 
+GDPR. 
+Keepit notifies the Customer in writing of any engagement, 
+change or disengagement of a sub-processor, in accordance 
+with the applicable Data Processing Agreement. 
+2.9 
+Monitoring/control of sub-processors 
+(and of the technical and 
+organizational measures in 
+particular) 
+Keepit obtains, on a yearly basis, an auditor’s report from an 
+independent third party concerning the sub-processor’s 
+compliance with the GDPR, the applicable EU or Member State 
+data protection provisions and the Data Processing Agreement. 
+A SOC 2 Type II and/or ISO/IEC 27001:2022 certification is 
+sufficient for this purpose. 
+Where the sub-processor forms part of Keepit’s own 
+organization, including by being an affiliate of Keepit, this audit 
+may be conducted as a consolidated or group-level audit 
+covering the relevant entities. A SOC 2 Type II and/or ISO/IEC
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+27001:2022 certification is sufficient for this purpose and is 
+submitted to the Customer upon request. 
+2.10 
+Processing contracts pursuant to 
+GDPR Article 28 
+There is a Data Processing Agreement in place between the 
+Customer and Keepit, where the instructional authority is laid 
+down in writing. 
+2.11 
+Measures to ensure that only 
+Keepit’s (sub-processor’s) 
+authorized employees and 
+consultants perform the processing 
+pursuant to the Customer’s 
+instructions (e.g. directives, work 
+instructions, user access control, 
+confidentiality requirement, etc.). 
+Keepit does not access Customer Content unless the Customer 
+specifically instructs Keepit to gain access hereto. 
+Keepit has implemented controls for requesting, approving, 
+granting, modifying, revoking and revalidating user access to 
+systems and applications containing Customer Content. Access 
+is granted on the basis of role-based access control (RBAC). 
+Access rights, including remote access to Keepit environments, 
+are reviewed for continued business need at the intervals 
+defined in Keepit’s documented access management 
+procedures. 
+2.12 
+Physical or logical separation of 
+productive and test systems as well 
+as use of VPN. 
+Environments are segregated. Access is controlled through 
+VPN certificates, which are granted appropriately based on the 
+duties of the employee/consultant, so that the Quality 
+Assurance, Development and Operations teams each only have 
+access to their respective environments. 
+2.13 
+Physically or logically separated 
+storage/processing of Customer 
+Content (multi-client capability, 
+client-specific segregation) 
+Keepit is multitenant by logic. All Customer Content will be 
+segregated from the data of other Customers. 
+2.14 
+Written policies for telework or 
+remote working 
+The principles of remote working are documented in Keepit’s 
+Mobile Devices and Teleworking Policy, as well as in its Clear 
+Desk and Clear Screen Policy. Remote access to corporate 
+infrastructure is ensured only via corporate VPN service. 
+ 
+3. Measures for ensuring the ability to restore the availability and access to 
+Customer Content in a timely manner in the event of a physical or technical 
+incident 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+3.1 
+Regular data backup routines of 
+Customer Content 
+Unless the Customer chooses different parameters for backups 
+in the Services (including scope and timing), Keepit’s policy is 
+to provide at least one (1) backup per day, in accordance with 
+Keepit’s Terms of Service. All Customer Content is stored in 
+two physically separate data centers within the location chosen 
+by the Customer. Both data centers operate in active-active 
+mode, with Customer Content replicated between them in real 
+time, so that a complete, up-to-date copy is held in each facility 
+(see also No. 4.7). Stored Customer Content is immutable and 
+cannot be altered or deleted outside the Customer’s configured 
+retention settings. 
+3.2 
+Air conditioning and temperature 
+monitoring in server rooms 
+Keepit engages co-location providers, such as Cibicom and 
+Equinix, which provide the facility, power, cooling and physical 
+security. The facilities are equipped with cooling and 
+temperature monitoring, environmental alerting, CCTV and fire 
+detection.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+3.3 
+Smoke and fire detectors, sprinkler 
+systems, fire protection doors, 
+protective measures against water 
+damage, etc. 
+Keepit’s data center locations, are equipped with fire alarm 
+systems, early fire detection systems and suitable fire 
+extinguishers. 
+3.4 
+Uninterruptible power supply (UPS) 
+Uninterruptible power supply and backup power generation at 
+the data centers form part of the facility services operated by 
+Keepit’s co-location providers, Cibicom and Equinix, and are 
+evidenced in their certifications. 
+3.5 
+Disaster recovery plan 
+Keepit has a formal DR/BC plan in place which is tested on a 
+yearly basis. 
+3.6 
+Clear reporting lines in the event of 
+combustion, fire, or other 
+emergencies 
+Clear reporting lines and escalation plans are implemented. 
+3.7 
+Malware safeguards are in place 
+(anti-spyware/spam filters, IDS or 
+IPS systems) 
+Network and server activity is monitored on a 24/7 basis by 
+Keepit’s Operations team, with escalation to Keepit’s Security 
+Operations Center for classification and response. 
+Security monitoring is supported by a SIEM platform that 
+centralizes and correlates events from across Keepit’s 
+infrastructure. Logs from network, security, and host-level 
+sources are collected in Keepit’s SIEM cluster, where 
+automated alerting rules flag policy violations and suspicious 
+activity. Alerts are routed to the SOC team for investigation and 
+response. 
+3.8 
+Patch management in place 
+Patch management is governed by Keepit’s Vulnerability 
+Management Policy, which is part of Keepit’s Information 
+Security Management System (ISMS). Vulnerabilities are 
+identified through security monitoring, vendor advisories, public 
+vulnerability databases, monthly automated vulnerability 
+scanning, and penetration testing. The Security team assesses 
+each vulnerability by severity, exploitability, and business 
+impact. Remediation follows defined timeframes based on 
+severity. 
+ 
+3.9 
+Other methods to prevent the use of 
+outdated software versions (e.g., 
+operating systems, databases, 
+application software) 
+Asset owners track end-of-support dates and plan upgrades or 
+decommissioning before support ends. Monthly scans flag 
+outdated versions for remediation. Where an update is not 
+possible, compensating controls are applied. 
+3.10 
+Other measures to identify, manage, 
+mitigate and/or remediate 
+vulnerabilities within Keepit 
+computing environments 
+Keepit maintains measures to identify, manage, mitigate and/or 
+remediate vulnerabilities within Keepit computing environments. 
+Security measures include: 
+•  Patch management 
+•  Service and system segregation 
+•  Minimal installs, minimal services activated 
+•  Keepit runs an in-house threat intelligence process that 
+monitors trusted sources on an ongoing basis, including 
+vendor advisories, security communities and public 
+vulnerability databases 
+• Threat hunting 
+•  Vulnerability scanning (all internal systems) and periodic 
+penetration testing (Internet facing systems) for remediation of 
+identified vulnerabilities
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+4. Processes for regularly testing, assessing and evaluating the effectiveness 
+of technical and organizational measures in order to ensure the security of 
+the processing 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+4.1 
+Regular checks (e.g., analysis of 
+access events, privileges 
+assignment, etc.) 
+Keepit conducts risk assessments at planned intervals, 
+including risks evaluated based on critical functions and assets. 
+To ensure reliable around-the-clock operation, Keepit closely 
+monitors Keepit’s production systems’ physical operational 
+health and software stack health. 
+Keepit performs an internal security audit at least annually. 
+Additionally, Keepit obtains on a yearly basis an independent 
+third-party SOC 2 Type II report, confirming that internal 
+controls meet the trust services criteria for Security, Availability, 
+Confidentiality and Privacy. 
+4.2 
+Regular verification and assessment 
+of technical and organizational 
+measures taken to ensure the 
+security of the processing, e.g., by 
+performing penetration tests 
+A third-party company provides penetration testing based on 
+OWASP Top 10 on a yearly basis. After completing the 
+penetration test, any findings are tracked internally for 
+resolution in accordance with Keepit’s Vulnerability 
+Management Policy. 
+4.3 
+Regular testing, assessment, and 
+evaluation of organizational and 
+technical measures efficiency 
+(GDPR Articles 28(3)(c) and 32) 
+Keepit implements and maintains appropriate organizational 
+and technical measures to protect the Customer Content 
+processed under the Agreement pursuant to GDPR Articles 
+28(3)(c) and 32. 
+These measures are based on industry best practices. 
+4.4 
+Regular verification of internal data 
+protection processes (incl. raising 
+awareness and training of persons 
+involved in the processing) 
+Keepit employees and consultants go through data privacy 
+training on a regular basis (at least once every year). 
+Furthermore, employees and consultants are contractually 
+bound and legally required to adhere to Keepit policies, 
+including the Information Security Policy. 
+The Information Security Awareness Training is mandatory for 
+all current and new employees. New employees complete the 
+Information Security Awareness Training on their first day at 
+Keepit as part of their onboarding process. Thereafter 
+employees are required to complete the training once annually.  
+In addition, Keepit’s data protection processes are subject to 
+annual privacy audits conducted by Keepit’s Data Protection 
+Officer. The audit each year focuses on pre-selected areas and 
+covers the implementation and effectiveness of existing 
+policies, procedures and controls relevant to the selected area. 
+Findings are reported to management and tracked to closure. 
+Each annual audit also verifies the implementation of findings 
+from the previous year’s audit. 
+4.5 
+Special procedures and rules for 
+verifying, assessing, and evaluating 
+whether the technical and 
+organizational measures set forth in 
+this table are efficient and up to 
+date. 
+Keepit verifies that its technical and organizational measures 
+remain effective and up to date through the governance 
+processes of its ISO/IEC 27001:2022-certified ISMS. The ISMS 
+is audited internally by independent auditors and assured by 
+third parties through ISO/IEC 27001:2022 certification and a 
+SOC 2 Type II examination, supplemented by penetration 
+testing (please refer to Nos. 4.2 and 11.8). 
+4.6 
+Failover procedures and systems 
+Keepit has an internal failover procedure in place. Additionally, 
+Keepit has its status page used for notifying and managing 
+incidents: https://status.keepit.com/, which Customers can 
+subscribe to.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+4.7 
+Segregated and secure storage of 
+backup data carriers 
+Once backup data reaches the Keepit platform, it is immediately 
+replicated across two physically and logically separate data 
+centers within the designated region, operating in active-active 
+mode to ensure continuous data replication. This practice 
+provides resilience in the event that a facility is permanently lost 
+(e.g., due to fire or natural disaster) and ensures continuous 
+availability of Customer Content in the event of a temporary 
+facility disruption (e.g., failure of power or cooling systems). 
+Keepit’s data center regions are completely isolated from one 
+another. The two data centers within a region are connected for 
+the purpose of this replication. 
+4.8 
+Servers located outside the 
+company (hosting, cloud) 
+Keepit operates its own independent private cloud. All 
+computing, storage and network infrastructure used to deliver 
+the Services is owned and operated by Keepit. 
+This infrastructure is housed in third-party co-location facilities 
+operated by Keepit’s data center partners, Cibicom and Equinix, 
+which provide the facility, power, cooling and physical security. 
+Keepit does not use a public cloud provider for the provision of 
+the Services. 
+4.9 
+Secured server rooms 
+Keepit has a Physical and Environmental Security Policy in 
+place which defines restricted areas and access to it. 
+ 
+5. Measures for user identification and authorisation 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+5.1 
+Employees and consultants can 
+work under their own user profiles 
+only (no account sharing) 
+Keepit’s employees and consultants work under specified and 
+fully identified accounts. Service accounts are used only where 
+they are required for the operation of the Services. Shared 
+accounts exist only in test environments, which are separate 
+from Keepit’s corporate identity platform and contain no 
+Customer Content. 
+5.2 
+Users are granted access rights 
+and/or administrative privileges on a 
+need-to-know basis only 
+(hierarchical permissions and 
+privileges concepts e.g., user 
+profiles, roles, limited folder 
+permissions). 
+The principle of least privilege is followed within Keepit. A 
+formal procedure is in place for granting access to systems 
+where access is needed. 
+5.3 
+Login by password, token, 
+certification-based authentication 
+Internally at Keepit, MFA is activated for each user account via 
+SSO integration where applicable, otherwise native MFA is 
+enabled. Workstations are protected by full-disk encryption, 
+automatic screen lock and password protection on reactivation. 
+ 
+Within the Keepit platform, the Customer can enforce SSO for 
+all users. Where the Customer activates this, the Master Admin 
+role, with the highest privileges and permissions, is also 
+required to use SSO. The Customer can also enable MFA for 
+all users, using a time-based one-time password (TOTP) and/or 
+restricting sign-in to trusted IP addresses. 
+For certificate-based authentication to Keepit infrastructure, 
+please refer to No. 5.7.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+5.4 
+Use of two-factor authentication 
+solutions for user accounts. 
+ Please refer to No. 5.3. 
+5.5 
+Password policy and rules (e.g., 
+special characters, minimum length) 
+Keepit has a formal Acceptable Use Policy in place that e.g., 
+accounts for password requirements at Keepit. 
+5.6 
+Automatic time-out screen saver 
+when computer is left idle 
+Keepit employee workstations lock automatically when left idle, 
+and a password is required to unlock them. This is set out in 
+Keepit’s Clear Desk and Clear Screen Policy and Acceptable 
+Use Policy. 
+ 
+Within the Keepit platform, users are automatically signed out 
+after 15 minutes of inactivity and must sign in again to continue. 
+5.7 
+VPN technology 
+Access is controlled through VPN certificates, which are 
+granted appropriately based on the duties of the 
+employee/consultant. The infrastructure that supports the 
+Services — including the test and development environments 
+and the code repository — is accessible only over the corporate 
+VPN. 
+5.8 
+Organizational measures to prevent 
+unauthorized access to personal 
+data at the workplace (e.g., training) 
+Employees and consultants go through data privacy training on 
+a regular basis (at least once every year). 
+Additionally, employees and consultants are contractually 
+bound and legally required to adhere to Keepit policies, 
+including the Information Security Policy. The Information 
+Security Awareness Training is mandatory for all current and 
+new employees. New employees complete the Information 
+Security Awareness Training on their first day at Keepit as part 
+of their onboarding process. Thereafter employees are required 
+to complete the Information Security Awareness Programme 
+which consists of multiple mandatory trainings. 
+ 
+6. Measures for the protection of Customer Content during storage 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+6.1 
+Protection of remote maintenance 
+access points, servers, end devices, 
+external remote maintenance 
+interfaces (remote access) by Keepit 
+is logged and access is restricted to 
+the relevant system under 
+maintenance/support. Where 
+possible, remote access by Keepit’s 
+employees and consultants is 
+digitally monitored on screen of the 
+system under maintenance. Keepit 
+regularly verifies the logs. 
+Customer Content will exclusively be stored in the data center 
+designated by the Customer. Keepit does not access Customer 
+Content unless the Customer specifically instructs Keepit to 
+gain access hereto. Access granted on the Customer’s 
+instruction is recorded in the audit log, which is available to the 
+Customer through the Keepit user interface (please refer to No. 
+8.1).
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+7. Measures for ensuring physical security of locations at which Customer 
+Content is processed 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+7.1 
+Manual locking system 
+Physical security controls at the data centers are maintained by 
+Keepit’s co-location providers, Cibicom and Equinix, under their 
+certified security programmes. Access to the facilities is 
+controlled and monitored at all times. No Keepit Customer is 
+permitted access to the data centers. 
+Physical security at Keepit office locations is governed by 
+Keepit’s Physical and Environmental Security Policy, which 
+defines restricted areas, access card control and visitor 
+management. No Customer Content is stored at Keepit’s office 
+locations. 
+7.2 
+Electronic locking system (e.g., pin 
+readers, access cards, etc.) 
+Access to the data centers is restricted by electronic access 
+control systems operated by the co-location providers, so that 
+only individuals provisioned with such access may enter. These 
+systems are also used to monitor, log and notify the co-location 
+personnel of physical security alarms. 
+7.3 
+Key management and sign-in/sign-
+out procedure, incl. authorized 
+presence-check by security/co-
+location personnel 
+To gain access to the data center facilities, security or co-
+location personnel verify the visitor’s valid government-issued 
+photo identification. Visitors are required to sign a visitor log 
+upon entry and are escorted by authorized co-location 
+personnel at all times when accessing the data center. 
+Key and access card management at the facilities is maintained 
+by the co-location providers under their certified security 
+programmes. 
+7.4 
+Protection from unauthorized access 
+through exposed openings and 
+projections (e.g. underground 
+culverts, light wells, fire escape 
+stairs, balconies, etc.) 
+The data center facilities are purpose-built for high physical 
+security, with certified intruder-resistant construction, perimeter 
+fencing, CCTV coverage and controlled, monitored access 
+points. All areas of the data centers, including cages, are 
+monitored and recorded using CCTV. 
+Detailed construction and access specifications are held by the 
+co-location providers, Cibicom and Equinix, and are evidenced 
+in their certifications. 
+7.5 
+Use of security guards and/or alarm 
+system, including light 
+barriers/motion sensors 
+Monitoring of data center activity is performed by the co-
+location providers’ security guards and monitoring systems. The 
+alarm monitoring and intrusion detection system monitors the 
+status of the various devices associated with the security 
+system, such as alarm contacts, glass breakage detectors, 
+motion detectors and tamper switches. 
+7.6 
+CCTV of access points 
+Surveillance cameras are used for security monitoring of the 
+data centers on a 24/7 basis. CCTV cameras are positioned 
+throughout the data centers to monitor and record activity inside 
+and outside the facilities. 
+7.7 
+Written regulations for 
+visitors/control of third-party 
+presence 
+There are regulations in place for off-site employees and 
+consultants. To gain access to a facility, security or co-location 
+personnel verify valid government-issued photo identification. 
+Visitors are required to sign a visitor log upon entry and are 
+escorted by an authorized person throughout the visit. No 
+Keepit Customer is permitted access to the data centers. 
+7.8 
+Employees/consultants /visitors 
+must wear ID badges (to ensure that 
+authorized/unauthorized presence is 
+detected) 
+Access to the data centers is controlled and monitored by the 
+co-location providers under their certified security programmes.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+7.9 
+Alerts to identify potential issues 
+within the data centers 
+The co-location providers use environmental controls that alert 
+their personnel to potential issues within the data centers, 
+including issues affecting critical electrical components, power 
+management equipment, heating and ventilation equipment, 
+and fire detection and suppression equipment. 
+ 
+8. Measures for ensuring events logging 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+8.1 
+Any sign-in, transfer, failed access 
+attempt, data access, administrator 
+activities, editing or correction of 
+stored Customer Content are 
+logged. 
+Keepit maintains an audit log of events in the Keepit platform. 
+The Customer can view and filter the audit log in the Keepit 
+user interface and download it as a CSV file. Audit data can 
+also be retrieved through the Keepit API, for example to feed it 
+into the Customer’s SIEM solution. Access to the audit log, both 
+in the user interface and through the API, is restricted to the 
+Master Admin, Compliance Admin and Audit roles. For each 
+recorded event, the audit log shows the user who initiated the 
+event, the type of event, the event itself, whether it succeeded 
+or failed, the IP address of the user and the date and time. 
+Events are recorded across user, account, connector, 
+connection, recovery, reporting, security and compliance 
+categories. These include sign-ins and failed authentication 
+attempts; creation and deletion of tokens; creation, deletion and 
+modification of users, including changes to role, password and 
+expiration date; changes to connectors and connections; 
+restore, download and preview jobs; browsing of backed-up 
+data; creation of secure shares and browsing of a shared folder 
+by an outside user; changes to SSO, MFA and SIEM 
+integrations; and assignment or removal of a right-to-be-
+forgotten label. 
+Audit records are protected against modification and deletion. 
+The audit logs are kept for the duration of the Customer 
+relationship between Keepit and the Customer and for an 
+additional 30 days after termination or non-renewal of the 
+Agreement. 
+8.2 
+Logging of processing activities, 
+including, without limitation, data 
+access by data recipients according 
+to No. 5.2 above. 
+Please refer to No. 8.1. 
+8.3 
+Logging and logfile analyses of all 
+system activities (e.g. job logfiles, 
+windows event logs, etc.) 
+Please refer to No. 8.1. 
+8.4 
+Use of a log record to document, 
+comply with accountability 
+requirements and potential tracking 
+of security events and error causes. 
+The Customer can integrate the Services with its security 
+information and event management (SIEM) solution. Audit log 
+and Job Monitor events can be sent automatically to a 
+supported SIEM solution, and audit log data can be retrieved 
+through the Keepit API for use with other SIEM solutions. This 
+allows the Customer to correlate events from the Services with 
+its other security events. SIEM integration is enabled on 
+request. 
+8.5 
+Clocks in information processing 
+systems (PCs, notebooks, etc.) are 
+synchronized with suitable time 
+All Keepit environments use NTP servers, which are 
+synchronized with external NTP providers.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+sources to enable targeted analysis 
+of security incidents. 
+ 
+ 
+9. Measures for ensuring system configuration, including default 
+configuration 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+9.1 
+Data protection-friendly default 
+settings (GDPR Article 25(2)) 
+When designing and building the Keepit cloud and the Services, 
+Keepit has incorporated Privacy by Design principles in the 
+development process. 
+Keepit designed the Keepit platform for the specific purpose of 
+providing secure and reliable long-term storage for SaaS 
+backup data. In pursuit of this objective, Keepit created a 
+uniquely powerful information architecture that employs a 
+blockchain-like Merkle tree structure and an innovative 
+“incremental forever” approach to deliver performance and cost 
+benefits that would not be possible on general-purpose storage 
+services. 
+Keepit provides a number of important fundamental features 
+and characteristics, including: 
+•  Vendor-neutrality 
+•  Resilience and data immutability 
+•  Secure, reliable, and change-based long-term data storage 
+•  Easy and fast data recovery 
+ 
+10. Measures for internal IT and IT security governance and management 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+10.1 
+Processes and policies are in place 
+ensuring that the Data Protection 
+Officer (DPO), Security team and 
+other relevant internal departments/ 
+employees are involved in a timely 
+manner and receive access to all 
+information. 
+Keepit has internal processes and policies in place ensuring 
+that the DPO, Security team and other relevant departments 
+and employees are involved in all matters relating to IT and 
+Information Security as well as data protection. 
+Additionally, Keepit maintains an Incident Management Policy 
+as well as a Procedure for handling Personal Data Breaches, 
+which amongst others account for the notifications provided to 
+the Customer where a data breach or other security incidents 
+are known or reasonably suspected. Such notifications will be 
+provided in accordance with the applicable Data Processing 
+Agreement (if any). 
+10.2 
+Strict internal data protection and 
+data security policies based on EU 
+certification, codes of conduct, 
+recognized international standards 
+(e.g. ISO) or best practices are in 
+place.  
+Keepit bases the technical and organizational measures it 
+applies to protect Customer Content processed under the 
+Agreement on industry best practices. 
+Additionally, Keepit is ISO/IEC 27001:2022 certified and obtains 
+on a yearly basis an independent third-party SOC 2 Type II 
+report, confirming that internal controls meet the trust services 
+criteria for Security, Availability, Confidentiality and Privacy.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+11. Measures for certification/assurance of processes and products 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+11.1 
+Instructions and policies for contract 
+management 
+Keepit has internal policies and instructions in place for contract 
+management. 
+11.2 
+Regular training of employees and 
+consultants, use of policies and/or 
+work instructions 
+Keepit employees and consultants are contractually bound by 
+non-disclosure obligations and go through data privacy training 
+on a regular basis (at least once every year). 
+Furthermore, employees and consultants are contractually 
+bound and legally required to adhere to the Keepit employee 
+handbook and policies, including the Information Security 
+Policy. On a regular basis, the employees and consultants are 
+trained in how to comply with the Information Security Policies. 
+The Information Security Awareness Training is mandatory for 
+all current and new employees. New employees complete the 
+Information Security Awareness Training on their first day at 
+Keepit as part of their onboarding process. Thereafter 
+employees are required to complete the Information Security 
+Awareness Programme which consists of multiple mandatory 
+trainings. 
+11.3 
+Data protection measures and 
+information for the onboarding/ 
+offboarding processes of employees 
+and consultants 
+Please refer to No. 11.2 above. 
+Additionally, Keepit has internal policies in place which account 
+for the processes that are applied before, during, and after the 
+hiring of employees and/or engagement of consultants. This 
+includes the performance of screening and background check, 
+where applicable, in accordance with relevant laws, regulations, 
+ethics, and Keepit’s internal guidelines. 
+De-registration from all of Keepit’s networks and systems forms 
+part of the offboarding process of employees and consultants. 
+By default, de-registration takes place on the last working day 
+of the employee or consultant being offboarded, but may take 
+place earlier, in full or in part, where necessary. 
+11.4 
+Performance of risk assessments 
+incl. definition of suitable technical 
+and organizational measures as 
+provided in GDPR Articles 28(3)(c) 
+and 32 
+Keepit implements and maintains appropriate technical and 
+organizational measures as specified in this document to 
+protect the Customer Content processed under the Agreement 
+pursuant to GDPR Articles 28(3)(c) and 32. Keepit periodically 
+assesses risks related to the processing of all Customer 
+Content and maintains an action plan to mitigate identified risks 
+above the acceptable threshold. 
+11.5 
+Incident response management 
+Keepit maintains an Incident Management Policy as well as a 
+Procedure for handling Personal Data Breaches, which 
+amongst others account for the notifications provided to the 
+Customer where a data breach or other security incidents are 
+known or reasonably suspected. Such notifications will be 
+provided in accordance with the applicable Data Processing 
+Agreement (if any). 
+11.6 
+ISO/IEC 27001 certificate 
+The Keepit service holds the ISO/IEC 27001:2022 certification 
+and an independent SOC 2 Type II report. Additionally, Keepit 
+has successfully obtained industry-recognized certifications 
+such as ENS, TISAX, TX-RAMP and EcoVadis, with more 
+certifications planned ahead. 
+Certification documentation can be provided upon request. 
+11.7 
+ISMS 
+Keepit has an Information Security Management System in 
+place in accordance with ISO/IEC 27001:2022 requirements.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+11.8 
+Auditing 
+Keepit will conduct independent third-party audits of its 
+organizational procedures, security, and assets on a yearly 
+basis as part of its SOC 2 Type II examination, confirming that 
+internal controls meet the trust services criteria for Security, 
+Availability, Confidentiality and Privacy. The most recent audit 
+report can be requested by the Customer free of charge, 
+subject to confidentiality. 
+Keepit may, at its discretion, discontinue its SOC 2 audit in 
+favor of another relevant audit. 
+The Customer may at its own expense contest the scope and/or 
+methodology of the report and may in such cases at its own 
+expense request a new audit/inspection under a revised scope 
+and/or different methodology, agreed by the parties. 
+Based on the results of such an audit/inspection, the Customer 
+may request further measures to be taken to ensure 
+compliance with the GDPR, the applicable EU or Member State 
+data protection provisions and the Data Processing Agreement 
+(if any). 
+To protect the data centers, no Customers will be allowed 
+inside the data centers. 
+ 
+12. Measures for ensuring data minimisation 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+12.1 
+Data protection-friendly default 
+settings (GDPR Article 25(2)) 
+Keepit is secure by design (please also refer to No. 9.1. above). 
+The Customer determines what shall be backed up within the 
+Services and the Customer has the ability to define and narrow 
+the scope of the data import connectors as well as certain 
+granular restore functionalities that minimize unnecessary large 
+restores. Finally, all Customer Content is hashed (based on the 
+blockchain-like Merkle tree structure) which does not only 
+provide for the immutability of the Customer Content but also 
+completely removes the need for deduplication of Customer 
+Content by default. 
+12.2 
+Modal and temporal limitation of the 
+storage scope (compliance with 
+retention periods) 
+Data retention refers to the amount of time Customer Content 
+remains in the backup. The Customer can configure data 
+retention rules for the Customer Content within the Services in 
+accordance with its internal policies and requirements.   
+Keepit offers up to 99 years of retention depending on the data 
+retention included in the Agreement. 
+ 
+13. Measures for ensuring data quality 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+13.1 
+Measures to ensure that data can be 
+corrected/adjusted 
+N/A. The Services have been built as an inherently immutable 
+data store. Customer Content is recorded and stored in the 
+same format as delivered from the chosen SaaS Workload(s).
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+14. Measures for ensuring accountability 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+14.1 
+Storage of logfiles in line with data 
+privacy requirements 
+In accordance with No. 8.1. 
+14.2 
+List and documentation of 
+processing contracts with sub-
+processors 
+Keepit A/S currently engages one sub-processor, Keepit Poland 
+sp. z o.o., its wholly owned Polish subsidiary. Keepit’s current 
+list of sub-processors is published at 
+https://www.keepit.com/data-processing-agreement/. 
+Keepit engages the sub-processor by way of a contract which 
+imposes on the sub-processor, in substance, the same data 
+protection obligations as the ones imposed on Keepit in 
+accordance with the Data Processing Agreement between the 
+Customer and Keepit, and Keepit obtains on a yearly basis an 
+auditor’s report from an independent third party concerning the 
+sub-processor’s compliance. 
+Where the sub-processor forms part of Keepit’s own 
+organization, including by being an affiliate of Keepit, this audit 
+may be conducted as a consolidated or group-level audit 
+covering the relevant entities. A SOC 2 Type II and/or ISO/IEC 
+27001:2022 certification is sufficient for this purpose and is 
+submitted to the Customer upon request. 
+ 
+Please refer to Nos. 2.6 to 2.9. 
+14.3 
+Appointment of a Data Protection 
+Officer (in writing) 
+Keepit has appointed a Data Protection Officer, who can be 
+contacted at dpo@keepit.com. 
+14.4 
+Data protection know-how available 
+in the company (e.g., training, 
+certificate, contract with external 
+data protection advisor, etc.) 
+This is further defined in Keepit’s internal Legal and Regulatory 
+Compliance Policy. 
+14.5 
+Established data protection 
+management system incl. process to 
+safeguard data subject rights 
+Keepit safeguards data subject rights in the role of data 
+controller in accordance with Keepit’s privacy policy available 
+here: https://www.keepit.com/privacy-policy/. 
+Additionally, Keepit has an internal guideline in place on how to 
+handle data subject requests. 
+14.6 
+Employees and consultants 
+committed in writing to confidentiality 
+(Article 28(3)b, GDPR) 
+Keepit employees and consultants are contractually bound by 
+non-disclosure obligations and go through data privacy training 
+on a regular basis (at least once every year). 
+14.7 
+Adequate internal policies are in 
+place for open or concealed 
+requests for information by public 
+authorities, as well as standard 
+procedures to provide transparent 
+information to the Customer. 
+Keepit maintains a Customer Data Request Policy which 
+governs how Keepit responds to requests from competent 
+authorities, such as courts, government agencies or regulatory 
+bodies, for access to Customer Content. 
+Any such request is processed by Keepit’s Legal department. 
+Before any disclosure, Keepit will attempt to redirect the request 
+to the Customer, so that the Customer has the opportunity to 
+address the request directly. Where redirection is not possible, 
+Keepit will notify the Customer of the request, unless Keepit is 
+prohibited by law from doing so. 
+Customer Content will be disclosed only where the authority 
+provides valid legal authorisation, which is verified by Keepit’s 
+Legal department. Requests that Keepit considers unlawful or 
+unenforceable are refused. Where a request appears 
+excessively broad, Keepit may challenge or contest it, and any 
+disclosure is strictly limited to what the request requires.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+The confidentiality provisions of Keepit’s Terms of Service apply 
+in addition to the above. 
+ 
+15. Measures for allowing data portability and ensuring erasure 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+15.1 
+Proper destruction/erasure of data 
+carriers (e.g. shredding, erasure 
+pursuant to BSI requirements in line 
+with the GDPR) 
+As part of Keepit’s storage life cycle management, the media on 
+which Customer Content has been located will either be 
+overwritten or destroyed. Keepit uses industry best practices 
+concerning data sanitization (the process of deliberately, 
+permanently, and irreversibly removing or destroying the data 
+stored on a memory device to make it unrecoverable). 
+15.2 
+Granular remote deletion of cloud 
+resources for the Customer: auto 
+delete triggered by unauthorized 
+access; Customer Content is 
+automatically erased after retrieval 
+by the senders or can at least be 
+manually deleted 
+Customer Content will be deleted in accordance with the 
+retention rules set by the Customer (please refer to No. 12.2. 
+for further elaboration of data retention rules). 
+Accounts and connectors are subject to a holding period before 
+deletion, which is 30 days by default. The Customer cannot 
+delete account or connector data without this holding period, 
+and the holding period cannot be shortened or waived by the 
+Customer or by a Keepit partner. 
+Upon termination or expiry of the Agreement, Keepit will retain 
+all Customer Content processed under the Agreement for 30 
+days after the deletion of the Customer’s account or termination 
+thereof. This ‘deletion retention period’ will ensure that the 
+Customer’s access to Customer Content can be re-established 
+after any conceivable targeted attack against the Customer’s 
+primary data and backup data. After expiration of the ‘deletion 
+retention’ period, Keepit will delete all records of the Customer 
+Content without undue delay. 
+15.3 
+Erasure of data in accordance with 
+GDPR Article 17 (“Right to be 
+forgotten”) 
+The Customer can correct data in their live environment, after 
+which this will be backed up within the Services. However, it will 
+not be possible to correct content that has already been backed 
+up within the Services, as the Customer Content will be stored 
+in an immutable form in accordance with the purpose of a 
+backup solution.  
+Notwithstanding the aforementioned, the Services offer a “right 
+to be forgotten” feature, which preserves the immutability of the 
+backup while blurring/putting the marked records beyond use. 
+The Customer applies a label to the records concerned, and 
+once the label is applied those records are excluded from any 
+restore or download, so that records subject to an erasure 
+request do not re-enter the Customer’s production environment. 
+15.4 
+Data portability: provision of 
+Customer Content to the Customer 
+in a usable and interoperable form 
+Keepit’s help center provides a register of exportable data by 
+SaaS Workload, which describes for each SaaS Workload the 
+data and formats that can be exported. The register also lists 
+items that are backed up but cannot be downloaded directly 
+through the Keepit user interface, and notes how these items 
+can be recovered where applicable, for example through 
+restore operations.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+16. Measures for ensuring secure processing of special categories of 
+personal data (GDPR Article 9) 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+16.1 
+End-to-end e-mail encryption and 
+content encryption for every 
+transmission. 
+Please refer to No. 1.2 - Keepit uses Microsoft 365 and its 
+default encryption, and information is encrypted in transit using 
+TLS. 
+16.2 
+Possibilities/privileges to access 
+traffic and location data limited to a 
+small group of persons. 
+No, Keepit does not distinguish between data types/categories. 
+Keepit only processes data by automatic means. Keepit does 
+not access and is not familiar with the content of the Customer 
+Content unless the Customer specifically instructs Keepit to 
+gain access hereto. 
+Keepit enforces a system high model – very restricted access to 
+any Customer Content. 
+16.3 
+Particularly restrictive access 
+limitations (including access for 
+employees and consultants only 
+who completed specific training) to 
+special categories of personal data 
+Keepit does not access Customer Content unless the Customer 
+specifically instructs Keepit to gain access hereto. 
+Keepit has implemented proper controls for requesting, 
+approving, granting, modifying, revoking and revalidating user 
+access to systems and applications containing Customer 
+Content. All access requests are approved on the basis of role-
+based access controls (RBAC) and are reviewed for continued 
+business need, as described in No. 2.11. 
+Keepit employees and consultants go through data privacy 
+training on a regular basis and are trained in how to comply with 
+the Information Security Policies in accordance with No. 4.4. 
+Lastly, please note that Keepit does not distinguish between 
+GDPR Article 6 and Article 9 data. Customer Content may 
+consist of any types of personal data about data subjects. It is 
+entirely dependent on the Customer’s type of data and its use 
+of the Services. Keepit has therefore implemented and 
+maintains a level of security that takes into account that the 
+processing may involve a large volume of personal data, 
+including personal data subject to GDPR Article 9. 
+16.4 
+Measures for separating special 
+categories from other personal data 
+and provision of functionalities and 
+processes by Keepit 
+N/A. Customer Content is recorded and stored in the same 
+format as delivered from the chosen SaaS Workload(s). 
+16.5 
+Data access logs 
+Please refer to No. 8.1. 
+16.6 
+Particularly restrictive limitations of 
+further transfers 
+No, Keepit does not distinguish between GDPR Article 6 and 
+Article 9 data. Keepit enforces a system high model. 
+Please note that Customer Content is stored exclusively in the 
+location chosen by the Customer in accordance with the 
+Agreement. 
+Keepit’s support organization may occasionally, as part of an 
+ongoing support issue with the Customer, be requested by the 
+Customer to access Customer Content. The request and the 
+granting of access will be logged. Technical and organizational 
+measures are in place to limit access to Customer Content.
+
+PUBLIC 
+ 
+ 
+© 2026 Keepit. All rights reserved 
+17. Specific technical and organizational measures Keepit has to implement 
+to assist the Customer 
+No. 
+Security measures 
+Implementation description of the security measures by 
+Keepit 
+17.1 
+Technical and organizational 
+measures relating to the assistance 
+of the Customer by Keepit are 
+subject to the same requirements as 
+set out in Nos. 1-16.  
+Taking into account the nature of the processing, the 
+information available and insofar as it is possible, Keepit 
+provides reasonable assistance to the Customer by appropriate 
+technical and organizational measures for the fulfilment of the 
+Customer’s obligation to respond to requests for exercising the 
+data subject's rights laid down in GDPR Chapter III, as 
+accounted for in the applicable Data Processing Agreement. 
+Keepit assists the Customers in ensuring compliance with the 
+Customer’s obligations pursuant to GDPR Articles 32-36, as 
+accounted for in the applicable Data Processing Agreement.

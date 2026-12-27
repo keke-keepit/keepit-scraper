@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/data-processing-agreement/
 Content type: Web page
-Last modified: 2026-03-12T21:16:54+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-12-21T19:21:16+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -18,6 +18,8 @@ Customers in the EU/EEA (excluding Denmark, Sweden, and Norway)
 Keepit offers to enter the European Commission’s standard contractual clauses between controllers and processors within the EU/EEA (cf. GDPR Article 28).
 Customers outside the EU/EEA
 Keepit offers to enter its standard Data Processing Agreement applicable to customers located outside the regions listed above.
+Business Associate Agreement (BAA) for Keepit USA Inc.
+Keepit offers to enter its standard Business Associate Agreement applicable to customers located in this region.
 Sub-processors
 At Keepit we grow our resources responsibly. Keepit uses its wholly-owned and EU based affiliates to support the provision of Keepit’s services to our customers. Below you can find important information about the identity, location and role of each Keepit affiliate involved in the provision of our services, based on the Keepit entity that you have entered into contract with.
 For customers of Keepit A/S:

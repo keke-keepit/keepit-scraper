@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/pricing/
 Content type: Web page
-Last modified: 2026-10-23T20:43:08+02:00
-Retrieved: 2026-12-20
+Last modified: 2026-12-21T19:40:51+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -20,7 +20,7 @@ Core Continuity includes:
 Business Resilience
 Ideal for organizations with a mature, or maturing SaaS data protection foundation, looking for advanced protection, visibility and control over data.
 Business Resilience includes everything in Core Continuity plus:
-- Recovery for up to 10 years
+- Recovery for up to 15 years
 - Support for Microsoft 365 multi-geo capabilities
 - Access to add-ons to expand your data protection strategy
 Enterprise Resilience
@@ -43,8 +43,8 @@ PST Download
 Support for Microsoft 365 multi-geo capabilities
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -124,8 +124,8 @@ Intune device compliance policies and device configuration profiles
 BitLocker key protectors
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -200,8 +200,8 @@ Resilience
 Power BI workspaces, capacities, and reports
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -278,8 +278,8 @@ Support for standard and custom object types, files, and attachments
 Sandbox backup and restore with anonymization
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -356,8 +356,8 @@ Tenant-wide shared Google Drives
 Google Forms data
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -432,8 +432,8 @@ Resilience
 Entities and data for Dynamics 365 for Sales, Customer Service, Field Service, Project Service Automation, and Marketing
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -510,8 +510,8 @@ Azure Pipelines
 Azure Repos
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -587,8 +587,8 @@ Tickets, views, users, groups, and organizations
 Automations, macros, and triggers
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -670,8 +670,8 @@ Blog Posts
 Blog Posts: âBlog postâ, Version historyâ, Restrictionsâ, Contentâ, Content version historyâ, Custom contentâ, Footer comments and version historyâ, Replies to footer content and version historyâ, Inline comments and replies (backup only), Inline comments version historyâ, Attachmentsâ, Attachments version historyâ
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -755,8 +755,8 @@ Workflows
 Workflows: Workflowsâ, Workflow schemesâ, Workflow schemes drafts (backup only)â
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -834,8 +834,8 @@ Requests: Request, Request Attachments, Request Comments, Request Remote Links, 
 Issues: Issue, Issue Attachments, Issue Comments, Issue Remote Links, Issue Votes*, Issue Watchers, Issue Worklogs, Child Issues, Linked Issues
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -927,8 +927,8 @@ Administrationâ: Resourcesâ, Resources setsâ, Custom Role Definitionsâ, Cust
 âGeneralâ: Thread Insight Configâ, Related IP Zonesâ, Org-wide CAPTCHA Settings (IE)*â, CAPTCHA Instances (IE)*â, User lockout settingsâ, Authentication settings (IE)ââ
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -1010,8 +1010,8 @@ Signing groups: Signing groups, Membership
 Permission profiles: Permission profiles, Membership
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -1087,8 +1087,8 @@ Employee data: Employee ID, Name, Surname, Email, Address, Employee tables, Empl
 Company data: Company tables, Company fields, Company files, Time off types, Time off policies
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -1166,8 +1166,8 @@ Spaces: Boards, Members, Settings
 Board items: App cards, Cards, Documents, Embeds, Formats, Images, Shapes, Sticky notes, Texts
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -1246,8 +1246,8 @@ Collaboration and Documents: Pull requests
 Metadata and other: User
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -1326,8 +1326,8 @@ Users: Definition, Teams, Photo
 Teams: Members, Workspaces, Boards, Photo
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on
@@ -1404,8 +1404,8 @@ Companies: Definitions, User mappings, Projects mappings
 Products / Workspaces: Definitions, Sheets, Sheet collections, Sheet versions, Files and folders, Packages, Issues, Issue comments, Issue attachments, Issue settings, Templates, Transmittals
 Data Retention
 5 Years
-10 years
-10 years
+15 years
+15 years
 Unlimited data retention
 Add-on
 Add-on

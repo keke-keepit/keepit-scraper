@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/customers/deutscher-arzteverlag/
 Content type: Web page
-Last modified: 2026-01-15T13:39:38+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-03-19T21:09:49+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -13,7 +13,6 @@ Business continuity is essential to Deutscher Ärzteverlag’s publishing operat
 Why Keepit delivers reliable, compliant data protection
 When evaluating potential data protection providers, the IT team prioritized ease of use, cost-effectiveness, and reliability. Keepit stood out for its simple deployment, intuitive interface, and ability to deliver fast, secure restores with minimal administrative effort.
 Keepit’s European data centers were another decisive factor. By ensuring that all data remains within the EU, the platform supports Deutscher Ärzteverlag’s compliance with GDPR and meets the company’s high standards for data privacy and security.
-Keepit’s ease of use, reliability, and European data centers made it the ideal solution for us — ensuring full GDPR compliance and seamless data protection.
 – Thomas Wübbelsmann 
 Head of IT Infrastructure & User Helpdesk, Deutscher Ärzteverlag 
 In addition, Keepit’s vendor independence aligned well with Deutscher Ärzteverlag’s strategy to remain flexible and avoid vendor lock-in. This independence allows compatibility across multiple platforms and systems, ensuring the solution can adapt to future organizational needs.
@@ -22,6 +21,5 @@ Faster recovery and greater peace of mind
 Since implementing Keepit, Deutscher Ärzteverlag has significantly improved its ability to recover lost or deleted data. Restores are faster and more reliable, and the IT team knows the entire Microsoft 365 environment is continuously protected. The transition has also reduced administrative overhead, freeing staff to focus on improving infrastructure rather than troubleshooting recovery issues.
 Keepit’s platform also streamlines day-to-day operations by making backup and recovery straightforward and intuitive. With fast setup, simple navigation, and seamless integration across key applications, the team can keep data secure, compliant, and easily recoverable — all with minimal effort.
 Wübbelsmann encourages other organizations to explore Keepit through a demo to see how simple and secure SaaS data protection can be.
-Keepit makes backup and recovery incredibly easy — and that reliability gives us real confidence.
 – Thomas Wübbelsmann 
 Head of IT Infrastructure & User Helpdesk, Deutscher Ärzteverlag

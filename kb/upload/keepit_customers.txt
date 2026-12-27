@@ -1,20 +1,25 @@
 KEEPIT KNOWLEDGE BASE — CUSTOMERS
-Generated: 2026-12-20
+Generated: 2026-12-27
 Pages: 75
 ============================================================
 
 Source URL: https://www.keepit.com/customers/
 Content type: Web page
-Last modified: 2026-09-09T16:33:13+02:00
-Retrieved: 2026-09-13
+Last modified: 2026-12-04T14:10:41+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
-From data loss to bad AI decisions: The SaaS protection gap
+When identity fails: Rethinking SaaS recovery, resilience, and control
 Read customer case
 Read the report
-Watch on-demand
-Watch now
+Popular services
+Browse categories
+IT applications
+Product and DevOps applications
+Microsoft applications
+Atlassian applications
+Other applications
 Download whitepaper
 Read the report
 Register now
@@ -56,8 +61,8 @@ Global IT Manager at Abacus Medicine
 
 Source URL: https://www.keepit.com/customers/alfred-talke/
 Content type: Web page
-Last modified: 2024-05-10T20:28:40+02:00
-Retrieved: 2026-08-02
+Last modified: 2026-01-08T12:07:43+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -70,14 +75,12 @@ Goals and Objectives
 TALKE is in a transition period, modernizing their old legacy systems and outsourcing their complete local and wide-area network – all while moving their over 350 business-critical applications to the cloud, hereunder SAP and Microsoft applications.
 So far, the digitalization process started with Microsoft 365, including OneDrive and OneNote, Exchange and Active Directory, as well as moving TALKE’s large SharePoint on-premises server into the cloud. At the same time, the company has begun to embrace Teams instead of Skype. From the get-go, backup and restore are not possible from the cloud services, which is a massive security problem.
 The goal was, therefore, to implement one backup platform to securely and easily handle backup and restore all the cloud instances, from Microsoft 365 and Exchange, to SharePoint and Teams from the very beginning.
- We needed an easy and cost-efficient setup that is still secure and is compliant with GDPR, while still providing 100 percent uptime. Therefore, we ended up with Keepit.
 Nenad Ljubetic
 Head of IT, TALKE
 Approach
 Keepit initially presented a proof of concept tailored to TALKE’s needs and requirements, built from detailed discussions, where Keepit learned about the company’s key needs and business requirements, as well as their daily work and dataflow. Under the implementation, TALKE’s IT tested the workflow of restoring data, which performed flawlessly every time.
 Results
 Since the integration of Keepit’s solution, TALKE has had a seamless backup solution with no errors and an uptime of 100 percent. Restoring files and data on request from the 4,600 employees is easy and done quickly. Shortly after the collaboration was initiated, TALKE had to restore some specific emails, which was done without restoring the whole mailbox. TALKE’s data is now backed up and secured within the borders of Europe, living up to both German and European Data Protection and Privacy regulations (GDPR).
-It’s a fire-and-forget solution, meaning that after we implemented it, there has not been the need for a lot of maintenance, and it is easy to use and to restore files as the request arrives. Having a functional and problem-free backup and restore strategy is an absolute must-have for us in our industry, and Keepit helps us with that
 Nenad Ljubetic
 Head of IT, TALKE
 
@@ -85,36 +88,31 @@ Head of IT, TALKE
 
 Source URL: https://www.keepit.com/customers/alpla/
 Content type: Web page
-Last modified: 2024-03-27T23:37:06+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-01-08T11:44:40+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 The Most Scalable Backup and Recovery Solution for ALPLA's Fast-Paced Cloud Migration
 ALPLA is one of the world’s leading manufacturers of high-quality plastic packaging with around 22,000 employees across 45 countries. Keepit is a true enabler for ALPLA’s journey to the cloud, providing the IT Infrastructure team with intelligent backup and recovery to safeguard their cloud SaaS data.
-Keepit allows us to easily scale our business, adding new Microsoft 365 users with no hidden costs.
 Stefan Toefferl
 Senior Data Center Engineer, ALPLA
 Saving Money While Scaling the Business
 ALPLA’s rapid global expansion requires an agile Microsoft 365 backup and recovery solution that can keep up with this growth. Keepit automatically detects and adds new users to the backup set, saving valuable admin time. As an additional benefit, Senior Data Center Engineer Stefan Toefferl is now saving money by avoiding the costs needed to maintain and scale on-premise backup capabilities.
-Keepit truly is a simple-to-understand and user-centric solution for any scaling enterprise.
 Stefan Toefferl
 Senior Data Center Engineer, ALPLA
 Full Control of Business Data
 Microsoft’s restore options and retention period do not meet ALPLA’s requirements. Toefferl saw the need for a third-party backup that provided a retention period of up to 10 years, which was easily accommodated with Keepit. Now, Toefferl can easily identify and restore data at any time, like in the case of data breach or during audits.
-We quickly figured out that we needed a backup as Microsoft does not meet our retention requirements. Also, the restore options provided are extremely limited.
 Stefan Toefferl
 Senior Data Center Engineer, ALPLA
 As Keepit operates a cloud in multiple regions across the globe, ALPLA can remain fully independent of Microsoft’s data storage locations, ensuring compliance to EU regulations including GDPR.
 Fast and Simple eDiscovery
 Finding the right data to restore can be a tedious task, especially when very little information is provided by users. Keepit’s unique and intelligent search features helps ALPLA easily identify and restore data. For ALPLA, one of the most valuable features is the option to share a secure link to download a file, quickly getting the data back to the users. Keepit provides more than just an ordinary backup - it helps ALPLA become more efficient in their daily IT operations, ensuring business continuity at all times.
-Keepit provides search filters that make eDiscovery simple, allowing us to quickly find and restore an exact file.
 Stefan Toefferl
 Senior Data Center Engineer, ALPLA
 Looking Ahead
 Keepit’s simple and intuitive solution makes it possible for ALPLA’s IT team to easily manage the data of 10,000+ users. Toefferl characterizes Keepit’s solution as simple and easy to understand, requiring no training therefore saving the team valuable time.
 Having teamed up with Keepit to handle cloud SaaS data backup, proper data protection and management remains an integral part of ALPLA’s global expansion and safe journey to the cloud.
-We trust that Keepit provides the most efficient and flexible backup solution. An on-premise solution would be much too cumbersome for our team to maintain.
 Stefan Toefferl
 Senior Data Center Engineer, ALPLA
 
@@ -428,8 +426,8 @@ Data Centre Manager, Deakin University
 
 Source URL: https://www.keepit.com/customers/deutscher-arzteverlag/
 Content type: Web page
-Last modified: 2026-01-15T13:39:38+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-03-19T21:09:49+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -441,7 +439,6 @@ Business continuity is essential to Deutscher Ärzteverlag’s publishing operat
 Why Keepit delivers reliable, compliant data protection
 When evaluating potential data protection providers, the IT team prioritized ease of use, cost-effectiveness, and reliability. Keepit stood out for its simple deployment, intuitive interface, and ability to deliver fast, secure restores with minimal administrative effort.
 Keepit’s European data centers were another decisive factor. By ensuring that all data remains within the EU, the platform supports Deutscher Ärzteverlag’s compliance with GDPR and meets the company’s high standards for data privacy and security.
-Keepit’s ease of use, reliability, and European data centers made it the ideal solution for us — ensuring full GDPR compliance and seamless data protection.
 – Thomas Wübbelsmann 
 Head of IT Infrastructure & User Helpdesk, Deutscher Ärzteverlag 
 In addition, Keepit’s vendor independence aligned well with Deutscher Ärzteverlag’s strategy to remain flexible and avoid vendor lock-in. This independence allows compatibility across multiple platforms and systems, ensuring the solution can adapt to future organizational needs.
@@ -450,7 +447,6 @@ Faster recovery and greater peace of mind
 Since implementing Keepit, Deutscher Ärzteverlag has significantly improved its ability to recover lost or deleted data. Restores are faster and more reliable, and the IT team knows the entire Microsoft 365 environment is continuously protected. The transition has also reduced administrative overhead, freeing staff to focus on improving infrastructure rather than troubleshooting recovery issues.
 Keepit’s platform also streamlines day-to-day operations by making backup and recovery straightforward and intuitive. With fast setup, simple navigation, and seamless integration across key applications, the team can keep data secure, compliant, and easily recoverable — all with minimal effort.
 Wübbelsmann encourages other organizations to explore Keepit through a demo to see how simple and secure SaaS data protection can be.
-Keepit makes backup and recovery incredibly easy — and that reliability gives us real confidence.
 – Thomas Wübbelsmann 
 Head of IT Infrastructure & User Helpdesk, Deutscher Ärzteverlag
 
@@ -458,18 +454,16 @@ Head of IT Infrastructure & User Helpdesk, Deutscher Ärzteverlag
 
 Source URL: https://www.keepit.com/customers/deutsches-rotes-kreutz/
 Content type: Web page
-Last modified: 2024-02-09T23:39:06+01:00
-Retrieved: 2026-07-21
+Last modified: 2025-12-12T15:29:10+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 Microsoft 365 data backup by Keepit for DRK Hessen
 The migration of approximately 80% of DRK’s data to the Microsoft Cloud created a need for a comprehensive external data backup solution. Based on the requirements of the employees, fundamental conditions were specified that had to be met by an external backup and recovery solution. Of particular importance was the cloud-to-cloud backup of files from Microsoft Outlook, Microsoft Teams, SharePoint Online and OneDrive for Business.
-Restoring content in private channels from Microsoft Teams was particularly important to us. Keepit® makes that possible.
 Norbert Gerlach
 IT Director DRK Hessen e.V.
 Data protection, or the General Data Protection Regulation (DSGVO), now also influences the choice of digital applications. In this context and with a cloud solution, it was particularly important for the DRK that the data be stored in Western Europe or Germany.
-The growing number of cyberattacks also made a backup and recovery solution increasingly relevant for DRK.
 Norbert Gerlach
 IT Director DRK Hessen e.V.
 Simple and speedy implementation
@@ -569,20 +563,18 @@ Head of IT at ELIN Group
 
 Source URL: https://www.keepit.com/customers/emmi/
 Content type: Web page
-Last modified: 2025-12-02T13:52:11+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-03-19T21:17:56+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 Emmi selects Keepit, names the solution a âscalable and future-proofâ choice
 Faced with the challenge of finding a comprehensive, globally available backup solution (due to the expiration of their former solution,) Emmi AG chose Keepit to securely back up their data on Keepit’s independent cloud. As the largest dairy processing company in Switzerland, Emmi required a solution like Keepit’s – one with the global infrastructure to support their needs. Emmi ultimately concluded that Keepit delivered the secure, user-friendly, transparent solution they were looking for.
-Overall, Keepit contributes significantly to Emmi's risk management goals by providing a reliable and scalable backup solution that secures business operations.
 – Marc Baumann, 
 Lead Data Platform Services, Emmi
 Ticks the box for global scalability
 Emmi knew they needed a service provider who could provide a global and scalable offering – one that could maintain pace with their international business activities. Ensuring business continuity and smooth operations on a global scale is no small feat. Keepit’s scalability was therefore a significant contributing factor to Emmi’s risk management goal of ensuring reliable data backup and recovery across countries and time zones.
 Emmi also knew they wanted to be able to store their data on an independent cloud – separate from Microsoft. Keepit met this requirement with the added benefit of offering its backup-as-a-service from Swiss data centers. Keepit stores two copies of Emmi’s data backups on its own storage solution in two data centers – ensuring a clean air gap. This benefit was one of the key deciding factors in Emmi’s security requirements.
-With Emmi's international business activities, it was also important that technology partners could provide a globally available and scalable offering. Keepit is proving to be the ideal partner for mastering the challenges of a globally active dairy.
 – Marc Baumann, 
 Lead Data Platform Services, Emmi
 Delivers unlimited storage at a fixed price
@@ -867,8 +859,8 @@ Head of IT Department at Handwerkskammer Aachen
 
 Source URL: https://www.keepit.com/customers/hdi/
 Content type: Web page
-Last modified: 2025-11-28T13:13:53+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-03-13T00:09:21+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -877,13 +869,11 @@ Insurance solutions provider HDI handles some of the most sensitive personal dat
 Nonstop availability at the center of compliance
 As an insurance company, HDI handles sensitive data that is overseen by some of the toughest regulations in Europe, including the Digital Operational Resilience Act (DORA). "In Germany, for example, we need to have 24/7 availability as we're considered critical infrastructure and regulated under BaFin and DORA; insurance fees need to be paid out in the case of a crisis," explains Philipp Poppe from HDI.
 Keepit's solution can provide HDI with needed confidence that all backups will be available, if needed. Other features such as immutability by default and granular recovery make it easier to comply with any and all regulations and to provide the necessary documentation for audits.
-We have the highest data protection needs as we handle live data, personal data for life insurances, and private insurances. We have only a very short time range to get 'back to live' in case of a disaster.
 - Philipp Poppe,
 HDI Cloud, Product Manager Core Services
 Keepit's independent cloud and data centers as a differentiator
 Keepit is the world's only vendor-independent cloud for SaaS data protection. With data centers in seven regions, including Europe, customers can be sure of both data security and sovereignty.
 Keepit Backup for Microsoft Entra ID gives companies like HDI visibility into their data by detecting what changes have occurred and allowing them to correct them quickly - something an insurance provider like HDI requires to keep its systems compliant.
-Keepit has their own data centers, so we are completely non-reliant on Microsoft Entra ID in case of service outages.
 - Niko Pieper, 
 HDI Cloud Core Services
 Uncomplicated procurement process
@@ -891,7 +881,6 @@ In addition to the benefits of Keepit's platform, HDI also appreciated the swift
 "We chose to do a proof of concept in our procurement and ended up with Keepit after testing multiple solutions. The discussions around the contract and the purchase with both Keepit and our joint partner Bechtle were very cooperative, which helped us to reach some timelines, which were tight," told Philipp Poppe, and continued: "Very fast replies and easy discussions were also needed for our procurement department, which isn't always that easy, especially at a German insurance company."
 Simplicity and ease of use
 "We are three people managing a very complex infrastructure, so an easy-to-use solution was a must," said Niko Pieper. Keepit's platform has been purpose-built for the cloud and is easily integrated with existing systems. The solution requires little to no training and can be set up quickly to ensure the customer's backups are visible almost instantly.
-We really appreciated how easy it was to set up Keepit, and (now) it’s very fast to find what information you need when using the platform.
 - Niko Pieper, 
 HDI Cloud Core Services
 
@@ -1021,15 +1010,14 @@ Bortoluzzi sees J.Macêdo's Keepit footprint expanding as the company introduces
 
 Source URL: https://www.keepit.com/customers/jacops/
 Content type: Web page
-Last modified: 2026-04-16T21:54:54+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-18T16:58:03+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 Keepitâ¯helpsâ¯JACOPS strengthen resilience and business continuity
 As an infrastructure-driven organization active across construction, utilities, and technical services, JACOPSâ¯operatesâ¯in environments where downtimeâ¯isn’tâ¯just inconvenient — it can directlyâ¯impactâ¯projects, safety communication, and client commitments. With a hybrid IT landscape that’s increasingly Microsoft cloud-centric, theâ¯Belgianâ¯company needed a data protection strategy built for resilience, compliance, and long-term growth.
 Geoffrey Desmet, IT infrastructure manager at JACOPS, oversees end-to-end IT operations, workingâ¯across internal teams, business units, and external partners to ensure operational continuity andâ¯a strongâ¯security posture.â¯
-We handle sensitive operational data, project documentation, and communication with government and enterprise clients.â¯That means integrity, retention, and recoverabilityâ¯aren’tâ¯optional —â¯they’reâ¯core requirements.
 – Geoffrey Desmetâ¯ 
 IT Infrastructure Manager, JACOPSâ¯
 Moving beyond native Microsoft retentionâ¯
@@ -1041,14 +1029,12 @@ Whyâ¯vendorâ¯independence and EU data residency matteredâ¯
 Two factors stood out during the evaluation process: European data residency and true vendor independenceâ¯was important to the Belgian company.â¯
 EU-based storage was essential for regulatory compliance and simplifying data protection impact assessments. It also reinforces trust with clients who expect EU-only data processing.â¯
 Vendor independence was equally important.â¯In the event ofâ¯a Microsoft tenant compromise, outage, ransomware attack, or identity breach, JACOPS needed confidence that its backups would remain isolated and unaffected.â¯â¯
-Vendor independenceâ¯isâ¯crucial for us.â¯If the Microsoft tenant is compromised, we need to know our backup isâ¯completely separateâ¯and unaffected.
 – Geoffrey Desmetâ¯ 
 IT Infrastructure Manager, JACOPSâ¯
 Security architecture further reinforced that decision. The IT team required write-once immutable backup copies, strong encryption, and clear separation from production systems to address modern ransomware threats and reduce exposure to insider risks.â¯
 Immutable protection with fast, granular restoreâ¯
 Keepit delivered the independent, immutable backup environment JACOPS was looking for, along with full Microsoft 365 coverage and rapid, granular recovery.â¯
 Backups run automatically. Retention policies are enforced without manual intervention. Restores are simple and precise — whether recovering an entire site, a specific file, or an individual Teams conversation. The intuitive interface enables the IT team toâ¯locate, preview, and restore data in just a few steps.
-Restore times have gone from hours to minutesâ¯with Keepit.â¯We now have full Microsoft 365 coverage, zero manual retention overhead, and much better visibility into our backups.
 – Geoffrey Desmetâ¯ 
 IT Infrastructure Manager, JACOPSâ¯
 Stronger posture, greater confidenceâ¯
@@ -1198,27 +1184,23 @@ Head of Digital Innovation and Smart Enterprise at LAPP
 
 Source URL: https://www.keepit.com/customers/lasselsberger/
 Content type: Web page
-Last modified: 2024-03-27T23:38:23+01:00
-Retrieved: 2026-08-02
+Last modified: 2026-01-08T11:39:27+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 Lasselsberger Group chooses Keepit for Top Tier Data Protection
 Keepit provides Lasselsberger with scalable and automated backup of all Microsoft 365 data. Before migrating to the cloud, enterprise data was stored locally on 1,000+ computers and servers across locations posing a major risk of data loss. A security breach on Microsoft’s cloud data would result in costly downtime, affecting Lasselsberger’s supply chain and daily global operations.
-Not only does Keepit provide us with a strong and reliable backup, we also get instant recovery and can share data across the company in less than a minute.
 Mario Hinterndorfer
 Head of Group IT Infrastructure, Lasselsberger
-The Keepit platform works perfectly and is the most comprehensive backup and recovery solution in the market.
 Mario Hinterndorfer
 Head of Group IT Infrastructure, Lasselsberger
 Dedicated Data Protection Cloud
 With Keepit, Lasselsberger’s M365 data is now stored in a dedicated private cloud at a separate location independent of Microsoft’s public cloud. Head of Group IT Infrastructure Mario Hinterndorfer now enjoys peace-of-mind with an automatic backup in place, ensuring the business is always running.
-With Keepit, we no longer have to do all the manual updating of backup software.
 Mario Hinterndorfer
 Head of Group IT Infrastructure, Lasselsberger
 Fast Recovery Saves Admin Time
 Now, less infrastructure specialists are required to administer all M365 data, as Keepit’s finding and recovery features make restore tasks super easy and fast. Retrieving data from past users was a true administrative nightmare before Keepit cloud backup; sharing data across Lasselsberger’s subsidiaries could take hours due to unstable internet connections. With Keepit’s intuitive UI and granular recovery features, finding and sharing data requires only minimal administrative effort.
-Sharing data only takes around 30 seconds. The backup solution provides great functions and flexibility, making our tasks simple and efficient. 
 Mario Hinterndorfer
 Head of Group IT Infrastructure, Lasselsberger
 Recovery is easy and agile with Keepit: Users receive a secure link with a custom expiration date, allowing them to choose the exact data they need to restore. Instant recovery is a key value to Lasselsberger’s infrastructure specialists who anticipate a major spike in Microsoft Teams and OneDrive users due to increased remote work during Covid-19.
@@ -1230,8 +1212,8 @@ Keepit provides an indispensable layer of security, guaranteeing a stable, centr
 
 Source URL: https://www.keepit.com/customers/lauda/
 Content type: Web page
-Last modified: 2025-11-28T13:20:47+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T20:29:06+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -1240,13 +1222,11 @@ LAUDA, a German temperature equipment and systems company, was in search of a re
 Reliability and compliance as key differentiators
 “Keepit impressed us with its ease of use, reliable data backup, and fast recovery options. We also appreciated the independent data storage outside the Microsoft infrastructure and compliance with the European General Data Protection Regulation (GDPR),” says Jürgen Irmer, Manager IT-Infrastructure at LAUDA Dr. R. Wobser GmbH & Co KG. LAUDA.
 Data backup and recovery are integral to compliance. European born and operated, Keepit specializes in backup management and disaster recovery and prioritizes compliance by designing services to make complying with regulations like GDPR and NIS2 easier for customers. Keepit runs its own data centers in seven regions, ensuring data sovereignty.
-Keepit impressed us with its ease of use, reliable data backup, and fast recovery options.
 – Jürgen Irmer, 
 Manager IT-Infrastructure at LAUDA
 Fast and granular recovery combined with a user-friendly interface
 Keepit was able to offer LAUDA with a platform that included all the features they needed, including comprehensive daily backups, fast and granular restore options, a user-friendly interface, comprehensive search functions, and detailed audit logs.
 The Keepit platform requires no training and ensures every step is easy for the end user from setup to continuous monitoring
-Keepit ensures that we can quickly restore Entra ID access in the event of an emergency.
 – Jürgen Irmer, 
 Manager IT-Infrastructure at LAUDA
 Securing Microsoft Entra ID was paramount
@@ -1690,28 +1670,24 @@ Director of Systems and DevOps, Point Loma Nazarene University
 Source URL: https://www.keepit.com/customers/porsche-holding/
 Content type: Web page
 Last modified: 2025-12-12T15:48:29+01:00
-Retrieved: 2026-07-21
+Retrieved: 2026-12-27
 
 ============================================================
 
 Porsche Holding Salzburg migrates to the cloud, chooses Keepit for ransomware protection
 Initially seeking SaaS data backup to protect their company from ransomware threats, Porsche Holding Salzburg became a customer with Keepit to ensure that their 30,000 user accounts were secure and protected from data loss. Andreas Fackler and Michael Bojko, both System Engineers at Porsche Informatik, share Porsche Holding’s story of migrating their data from on-prem to the cloud. Read the full story to learn how Keepit delivers SaaS cloud data protection on a global scale for Porsche Holding.
-More companies are affected by ransomware globally. By working with Keepit, we now have a solution if an event like this ever arose.
 Andreas Fackler
 System Engineer atâ¯Porsche Informatik
 Making the switch: from on-prem to the cloud
 After moving from a locally installed, on-prem mail system to Microsoft 365, Porsche Holding was on the lookout for a SaaS cloud backup solution. After researching the SaaS data backup solutions available, Keepit’s user-friendly, transparent backup and recovery process was the most appealing option for Porsche Informatik.
-We were searching for a SaaS solution, and we didn’t want to back up all the data on-prem. Keepit’s simple, easy-to-use cloud backup delivered what we were looking for.
 Michael Bojko
 System Engineer at Porsche Informatik
 European data centers add extra level of security
 Keepit’s European headquarters was also a key selling point. In fact, Porsche Holding’s security department recommended that the data be stored in the same location as the company. With data centers in Germany and Denmark, Porsche Holding could ensure that their data would be stored in Europe. Of course, Keepit always follows the 3-2-1 principle of backup, where 2 copies of data are stored at separate locations, and one copy is backed up in an off-site, private cloud. This principle ensures that their data can survive any calamity, making it impenetrable to ransomware and accidental deletion.
-Based on official guidance from our security department, it was important to have data centers in the same location as our company. Keepit’s European-based data centers were the answer.
 Michael Bojko
 System Engineer at Porsche Informatik
 Fast and simple onboarding leads to a smooth start
 After a quick, one-week onboarding process, Porsche Holding shared their satisfaction with the simple setup and friendly customer service. They felt supported in the process, highlighting that the Keepit team checked in regularly to make sure that their onboarding was going smoothly.
-We felt perfectly supported in the onboarding process, which only took one week. If we have any questions, we always get an answer. The Keepit team is trustworthy and friendly.
 Michael Bojko
 System Engineer at Porsche Informatik
 
@@ -1821,8 +1797,8 @@ With Keepit, Salesforce Ben chose an intelligent approach to SaaS data protectio
 
 Source URL: https://www.keepit.com/customers/saxo-bank/
 Content type: Web page
-Last modified: 2024-03-27T23:38:41+01:00
-Retrieved: 2026-10-11
+Last modified: 2026-01-24T15:41:12+01:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -1830,12 +1806,10 @@ How Keepit helps Saxo Bank to navigate complex compliance
 In 2019, Saxo Bank implemented Keepit as the backup and recovery service for all employees on Microsoft 365. Saxo Bank has recently implemented Microsoft Teams and plans to introduce more features going forward in collaboration with Keepit as the trusted provider, protecting their cloud SaaS data.
 Navigating complex compliance
 A multinational financial services provider, Saxo Bank is subject to stringent compliance and regulatory control across its operations worldwide. This in turn requires an efficient search function that enables Saxo Bank to find and share specific data with its legal team within minutes. Keepit’s unique find and restore features facilitates this.
-An impressive element of Keepit's solution is that it often takes only minutes to find and share the specific item with our Legal team, whilst it often took much longer with our on-prem solution. 
 Thomas Ulrich
 Head of Digital Workplace & Support Services, Saxo Bank
 Extensive archiving capability
 It was key for Saxo Bank to have backup functionality outside of the Microsoft ecosystem and meet compliance requirements as they do for Cisco phones and Skype for Business today. Keepit’s solution not only safeguards emails and files for Saxo Bank’s 1,600+ global employees worldwide, it also provides the ability to rapidly gain access to any piece of backed-up information.
-It is very important to back up our Microsoft applications in a sophisticated and fulsome manner. We considered Microsoft's backup and archiving capabilities to be insufficient for our purposes and were impressed by the scope of Keepit's backup and archiving capabilities, as well as the granularity of their restore function.
 Thomas Ulrich
 Head of Digital Workplace & Support Services, Saxo Bank
 Keepit’s customer-focused services met all of Saxo Bank's needs and process requirements from the very start. As Saxo Bank continues to implement more Microsoft 365 features, Keepit will continue to safeguard their cloud SaaS data.
@@ -1877,8 +1851,8 @@ ScalePad now has one solution, one dashboard, and a team that has already seen a
 
 Source URL: https://www.keepit.com/customers/sgf/
 Content type: Web page
-Last modified: 2025-11-28T13:17:04+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T20:54:30+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -1887,7 +1861,6 @@ SGF, a recognized partner in the global automotive industry, required backup and
 European data centers as the clincher
 With increasing regulations, compliance was top of mind for SGF when selecting a backup and recovery provider. “The ‘Right to be Forgotten’ feature and the presence of data centers in Europe are particularly important for us. These aspects help us meet essential regulations and standards such as GDPR and TISAX, which are critical for our compliance requirements,” says Johannes Stärk, Team leader of IT Infrastructure and Helpdesk at SGF.
 Keepit operates its own data centers in multiple regions, across the Americas, Europe, UK, and Asia-Pacific. The data center regions are completely isolated from one another, offering full data sovereignty.
-One of the standout features for us is the platform’s ease of use. It makes managing backups straightforward and efficient, which is a big plus for our team.
 - Johannes Stärk, 
 Team leader of IT Infrastructure and Helpdesk at SGF
 Ease of use to support efficiency
@@ -2144,8 +2117,8 @@ Infrastructure Manager, The National Gallery
 
 Source URL: https://www.keepit.com/customers/trumpf/
 Content type: Web page
-Last modified: 2026-04-16T22:03:46+02:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-18T16:53:13+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -2154,7 +2127,6 @@ For TRUMPF, a global leader in machine tools and laser technology, data protecti
 Protecting sensitive data across a global workforceâ¯
 TRUMPF handles a wide range of data every day. That data is not only essential to delivering high-quality products andâ¯services;â¯it’sâ¯alsoâ¯highly sensitive. The company mustâ¯comply withâ¯GDPR and other regional regulations, protect intellectual property, and guard against increasing cyberthreats.â¯
 With thousands of employees collaborating across markets, the amount of data stored in Exchange, SharePoint, OneDrive, and Teams is significant. Keeping that data safe and recoverable is a core priority for the IT organization.
-We work with informationâ¯that’sâ¯incredibly sensitive.â¯Ensuring confidentiality and compliance is essential to our operations.
 – Jonathan Gaiserâ¯ 
 Infrastructure Solutionsâ¯andâ¯Operationsâ¯atâ¯TRUMPFâ¯ 
 A clear need for stronger, more reliable SaaS protectionâ¯
@@ -2168,13 +2140,11 @@ Security features playedâ¯a major roleâ¯in the decision. Encryption and data
 Straightforward, intuitive protectionâ¯
 Keepit’sâ¯platform is designed to make backup andâ¯recoveryâ¯straightforward and intuitive. With fast setup, simple navigation, and seamless integration across key applications, TRUMPF can focus on what matters while ensuring its dataâ¯remainsâ¯compliant and easily recoverable with minimal effort.â¯
 This simplicity proved valuable for the IT team. Features like granular restore, SSO and MFA integration, and an intuitive web interfaceâ¯makeâ¯day-to-day management easier. The team can now perform precise, item-level recoveries quickly and give users a smoother experience when something needs to be restored. TRUMPF alsoâ¯benefitsâ¯fromâ¯Keepit’sâ¯right to be forgottenâ¯feature, helping support compliance requirements.
-Keepit’sâ¯granular restore and the intuitive interface were big advantages for us. They make the work faster and more efficient.
 – Jonathan Gaiserâ¯ 
 Infrastructure Solutionsâ¯andâ¯Operationsâ¯atâ¯TRUMPFâ¯ 
 Strengthening compliance and business continuityâ¯
 Keepit’sâ¯platform prioritizes cloud data integrity and provides an independent, immutable backup environment with flexible access control and retention options. For TRUMPF, this helps ensure transparency, audit readiness, and alignment with regulatory standards.â¯
 Today, recovery is faster, support workload is lower, and the team can respond more quickly to incidents without disruption to production or service operations.â¯
-Automating our backups and improving recovery speed has hadâ¯a big impact.â¯We’veâ¯reduced risk and improved continuity across the organization.
 – Jonathan Gaiserâ¯ 
 Infrastructure Solutionsâ¯andâ¯Operationsâ¯atâ¯TRUMPFâ¯ 
 Advice for organizations evaluating SaaS backupâ¯

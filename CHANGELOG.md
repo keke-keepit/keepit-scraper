@@ -1,5 +1,38 @@
 # Keepit KB Changelog
 
+## 2026-12-27
+
+Added (2):
+- https://lp.keepit.com/hubfs/Administration/KeepitTechnicalandOrganizationalMeasures.pdf
+- https://lp.keepit.com/hubfs/Administration/Keepit_USA_Inc_Business_Associate_Agreement.pdf
+
+Modified (25):
+- https://www.keepit.com/customers/
+- https://www.keepit.com/customers/alfred-talke/
+- https://www.keepit.com/customers/alpla/
+- https://www.keepit.com/customers/deutscher-arzteverlag/
+- https://www.keepit.com/customers/deutsches-rotes-kreutz/
+- https://www.keepit.com/customers/emmi/
+- https://www.keepit.com/customers/hdi/
+- https://www.keepit.com/customers/jacops/
+- https://www.keepit.com/customers/lasselsberger/
+- https://www.keepit.com/customers/lauda/
+- https://www.keepit.com/customers/porsche-holding/
+- https://www.keepit.com/customers/saxo-bank/
+- https://www.keepit.com/customers/sgf/
+- https://www.keepit.com/customers/trumpf/
+- https://www.keepit.com/data-processing-agreement/
+- https://www.keepit.com/partners/partners-stories/fellowmind/
+- https://www.keepit.com/partners/partners-stories/gtp-works/
+- https://www.keepit.com/partners/partners-stories/if-blueprint/
+- https://www.keepit.com/partners/partners-stories/it-relation/
+- https://www.keepit.com/partners/partners-stories/quorum/
+- https://www.keepit.com/partners/partners-stories/sep/
+- https://www.keepit.com/partners/partners-stories/serviceware/
+- https://www.keepit.com/partners/partners-stories/upheads/
+- https://www.keepit.com/pricing/
+- https://www.keepit.com/resources/
+
 ## 2026-12-20
 
 Added (8):

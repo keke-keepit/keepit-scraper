@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/customers/sgf/
 Content type: Web page
-Last modified: 2025-11-28T13:17:04+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T20:54:30+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -10,7 +10,6 @@ SGF, a recognized partner in the global automotive industry, required backup and
 European data centers as the clincher
 With increasing regulations, compliance was top of mind for SGF when selecting a backup and recovery provider. “The ‘Right to be Forgotten’ feature and the presence of data centers in Europe are particularly important for us. These aspects help us meet essential regulations and standards such as GDPR and TISAX, which are critical for our compliance requirements,” says Johannes Stärk, Team leader of IT Infrastructure and Helpdesk at SGF.
 Keepit operates its own data centers in multiple regions, across the Americas, Europe, UK, and Asia-Pacific. The data center regions are completely isolated from one another, offering full data sovereignty.
-One of the standout features for us is the platform’s ease of use. It makes managing backups straightforward and efficient, which is a big plus for our team.
 - Johannes Stärk, 
 Team leader of IT Infrastructure and Helpdesk at SGF
 Ease of use to support efficiency

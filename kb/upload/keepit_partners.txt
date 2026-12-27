@@ -1,5 +1,5 @@
 KEEPIT KNOWLEDGE BASE — PARTNERS
-Generated: 2026-12-20
+Generated: 2026-12-27
 Pages: 15
 ============================================================
 
@@ -185,8 +185,8 @@ Validated by partners from around the world, Keepit is your most trusted ally wi
 
 Source URL: https://www.keepit.com/partners/partners-stories/fellowmind/
 Content type: Web page
-Last modified: 2024-03-27T23:46:13+01:00
-Retrieved: 2026-08-02
+Last modified: 2026-04-23T16:17:32+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -198,7 +198,6 @@ Mr. Johansen explains the importance of securing your Office 365 data with backu
 Fellowmind is working with some of the largest companies in Denmark. These customers lean on Fellowmind as a trusted advisor, giving the individual customer exactly the right recommendation. The consultancy process varies depending on the individual customer, but common to all of them is that NO customers tolerate losing important emails. Being able to recreate emails or other important data and documents is absolutely mandatory, and Mr. Johansen concludes, “Backup isn’t sexy. But backup is necessary!”
 Fellowmind chose Keepit as the Best Backup Solution
 Each time Fellowmind enters into a commitment to help a customer in a cloud transition, it becomes relevant to discuss backup with the customer. It goes without saying that whenever backup is needed of emails and documents moving to the cloud via Office 365, then the backup solution and setup is also most often transferred from an on-premise solution to the cloud. And this is exactly where Fellowmind has entered into a strong partnership with Keepit’s cloud backup services:
-We have chosen Keepit to help cover this important area of data security because we believe that Keepit is the best backup product on the Danish market.
 Jesper Johansen
 Director of Cloud,
 Infrastructure & Security at Fellowmind
@@ -211,7 +210,6 @@ He explains that Keepit is quick and easy to set up, with a very clear user inte
 Mr. Johansen emphasizes the importance of the backup solution offering a simple and easy search function, as well as fast data recovery. In his own words, Keepit is a quick and sleek backup solution that can do whatever it takes with regards to data backup, search, and recovery.
 Dynamic Collaborator
 The world is constantly changing, demanding flexibility and tight deadlines. Fellowmind recommends Keepit as an agile and flexible partner who can deliver within a very short deadline. Mr. Johansen tells a story from a situation where Fellowmind had to give a bid for a public framework agreement within hours:
-Keepit immediately set up a task force and a swat team. They just did what it took in a very short time! Providing customers with the best solutions is an important part of Fellowmind's DNA at all times. And that's why I see a close collaboration and important constellation with Keepit, helping us in offering the best solution to our customers.
 Jesper Johansen
 Director of Cloud,
 Infrastructure & Security at Fellowmind
@@ -223,8 +221,8 @@ GDPR's set of rules must be respected: in addition to the legal requirements, th
 
 Source URL: https://www.keepit.com/partners/partners-stories/gtp-works/
 Content type: Web page
-Last modified: 2024-03-28T00:04:29+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-04-23T16:07:10+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -234,7 +232,6 @@ The importance of proper backup
 Both GTP Works and Keepit believe in educating companies and organizations on the importance of a solid, secure backup of your cloud-based data. Mr. Venianakis references the case of a client who relied solely on Microsoft’s backup capabilities to restore lost Outlook data. It turned out they could only restore conversations sent within the past 20 days, which wasn Ìt nearly enough to cover their needs.
 24/7 Support
 Keepit offers tailored support solutions with service agents that speak your language and go the extra mile to make sure that any question gets answered promptly and correctly. According to Mr. Venianakis, Keepit provides a high level of support in a timely fashion.
-I’ve even had cases where I’ve started a support case in the middle of the night and it’s been addressed immediately. That is impressive.
 George Venianakis
 Managing Director, GTP Works
 Simple, fully transparent pricing – the way it should be
@@ -245,8 +242,8 @@ As well as Keepit’s best-in-class SaaS backup solution, Mr Venianakis is also 
 
 Source URL: https://www.keepit.com/partners/partners-stories/if-blueprint/
 Content type: Web page
-Last modified: 2024-03-27T23:39:19+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-04-23T16:01:00+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -255,18 +252,15 @@ IF-Blueprint is an IT service provider and Microsoft Partner offering a managed 
 When it comes to their customers’ Microsoft 365 data, Head of Managed Services at IF-Blueprint Stefan Hefele shares why backup for Azure AD is imperative to securing consistent access.
 Azure AD: The backbone of Microsoft 365
 As an identity provider, Azure AD ensures that your users have password-protected access to their Microsoft 365 data.â¯Without this access, employees may lose access to data, bringing business to a halt.â¯IF-Blueprint shares that Keepit's Azure AD backup solution ensures that their customers never lose access to their Microsoft 365 data, allowing them to keep their businesses running even when passwords become lost or hacked.
-Without access to Azure AD, there’s no way to access the entire M365 environment.
 Stefan Hefele
 Head of Managed Services, IF-Blueprint
 Easy to delete, difficult to recover
 In Stefan’s experience, Azure AD data can be deleted more easily than in other Microsoft apps, making the need for backup even more pressing. While apps like Exchange and SharePoint have recycling bins, Azure AD does not — in many cases — offer this function, making it even more difficult to access your Microsoft data if Azure AD data is accidentally deleted. As a side note, while a recycling bin can function as a “quick fix” for accidentally deleting a single file in some apps, it is far from enough to protect your company’s data from a ransomware attack or larger scale data deletions.
 Once Azure AD data is deleted, it has much larger implications than just deleting a file. You may not even be able to login to your account — or even your computer, making it impossible to continue working as normal.
-If Azure AD becomes compromised, it has much larger implications than just deleting a file. You may not even be able to log in to your computer, making it impossible to work.
 Stefan Hefele
 Head of Managed Services, IF-Blueprint
 Avoid recovery headaches
 Without backup for Azure AD, it can take hours just to reset one PC — and days to reset all the PCs in an organization — after a cyberattack. This reset could include creating a new Azure AD environment and potentially rescripting everything. In short, it’s a lot of work. IF-Blueprint recommends Keepit for Azure AD for this reason; when your Azure AD data is backed up with Keepit, you’ll never, ever lose access to your Microsoft 365 data.
-If a single machine gets corrupted, it can take up to 4 hours to reset the whole machine (without automations in place). Imagine translating this downtime to hundreds or thousands of machines across an entire organization.
 Stefan Hefele
 Head of Managed Services, IF-Blueprint
 
@@ -302,8 +296,8 @@ Infrastructure and Applications Consultant at Inycom
 
 Source URL: https://www.keepit.com/partners/partners-stories/it-relation/
 Content type: Web page
-Last modified: 2024-03-27T23:52:08+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-04-23T16:15:31+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -311,7 +305,6 @@ Retrieved: 2026-07-21
 "It’s really easy to collaborate with Keepit. We’ve created a strong partnership built on trust that has surpassed 10 years." Anders Kaad, CTO of IT Relation
 Serving Customers’ Cloud Data Needs
 According to IT Relation CTO Anders Kaag, it is key to choose partners who are constantly evolving and adapting to the market. The partnership with Keepit began with the monitoring software Sysorb and is to this day, the best solution to remain competitive in the changing market is Keepit.
-Partnering with Keepit means always being at the forefront of cloud SaaS data protection
 Anders Kaag
 CTO of IT Relation
 Highest Level of Data Security
@@ -329,14 +322,13 @@ IT Relation supports over 75,000+ users across 55 countries, IT Relation is one 
 
 Source URL: https://www.keepit.com/partners/partners-stories/quorum/
 Content type: Web page
-Last modified: 2024-03-27T23:39:39+01:00
-Retrieved: 2026-08-02
+Last modified: 2026-04-23T16:03:35+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 Why Austrian IT Security Specialist Quorum is Both a Keepit Partner and Customer
 As one of the country’s leading IT security specialists, Quorum ensures businesses throughout Austria meet complex data security and availability requirements. The decision to offer Keepit as part of their portfolio was a given. After all, Quorum themselves use Keepit to protect their business-critical data.
-As both a Keepit customer and partner, 
 we are the ultimate proof of concept.
 Alexander Paral
 Managing Director, Quorum
@@ -344,7 +336,6 @@ A Strong, Straightforward Partnership
 For Mr. Paral, it’s vital that Quorum maintains competitive margins in its go-to-market strategy. Keepit’s partner-oriented program and collaborative approach help it do just that, while also ensuring Quorum’s customers are secure and compliant.
 The Best Support in the Business
 According to Mr. Paral, offering competent support in a timely fashion shouldn’t be a key differentiator in the industry, but it does set Keepit apart. Keepit teams take pride in offering truly best-in-class support to customers.
-Partnering directly with Keepit rather than through Veritas greatly improved our customer offering. It’s much easier to deal directly with Keepit –we get a fair price, competitive margins and an easy-to-use partner-friendly platform.
 Alexander Paral
 Managing Director, Quorum
 Trust Us, We Trust Keepit
@@ -355,14 +346,13 @@ Quorum trusts Keepit’s cloud backup offering to protect its own business-criti
 
 Source URL: https://www.keepit.com/partners/partners-stories/sep/
 Content type: Web page
-Last modified: 2024-03-27T23:35:01+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-04-23T16:09:46+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
 German Backup Specialist SEP Partners with Keepit to Provide Highest Level of Data Security
 SEP, one of Germany’s most prominent backup providers, provides enterprise companies with backup and disaster recovery solutions and services. In partnering with Keepit, SEP can provide their customers with a trusted platform to protect and manage SaaS cloud applications like Microsoft 365.
-With the SEP Cloud Application Protection Service powered by Keepit, we can now offer backup for cloud applications like Microsoft 365, Dynamics 365, Salesforce, and Google Workspace to our clients, which is a huge benefit.
 Susanne Moosreiner
 Administration Director at SEP
 It Simply Works!
@@ -378,8 +368,8 @@ By partnering with Keepit, SEP has chosen to handle everything from sales to imp
 
 Source URL: https://www.keepit.com/partners/partners-stories/serviceware/
 Content type: Web page
-Last modified: 2024-03-27T23:37:47+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-04-23T16:20:57+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -390,7 +380,6 @@ Only those who know the needs and problems of their customers can provide them w
 In the realm of sales, the customer’s needs come first. The more aligned a company’s sales strategy is with its customers’ needs, the better the sales results are likely to be.
 For this reason, large IT companies and IT service specialists must maintain a balanced product and service portfolio that includes the right solution for every customer request.
 There are, however, fundamental requirements, like business continuity management, that all companies have to address, since reliable backup is a key element in this area.
-As an important part of our data management concepts, Keepit fits perfectly into our managed backup service. The simple implementation, usability and reliability of the solution are unparalleled in the market.
 Lars Linden,
 Sales Director of Serviceware Infrastructure, Data Management, Cybersecurity and Digital Experience
 How Keepit and Serviceware identified their synergies
@@ -408,7 +397,6 @@ Such an emergency plan not only helps to take the right steps promptly in this -
 Unfortunately, customers still underestimate the risk of losing data within a SaaS application and neglect their responsibility as owners of the data.
 “Many companies are not aware that the responsibility for their data in the cloud lies with themselves. Those responsible for security rely completely on the cloud provider - a fatal error,” says Michael Heuer, VP Central Europe (DACH) at Keepit, and adds: “After a migration of company data to the cloud, you often have even less control than before.”
 Therefore, the essential, expert advice of the Serviceware consultants makes the decisive difference for the joint customers - and often saves them from the existential risks of a cyberattack.
-Many companies are not aware that the responsibility for their data in the cloud lies with themselves. Those responsible for security rely completely on the cloud provider - a fatal error, (...) After a migration of company data to the cloud, you often have even less control than before.
 Michael Heuer,
 VP Central Europe (DACH) at Keepit
 The right chemistry
@@ -417,7 +405,6 @@ The dedicated product managers are in regular contact with each other and thus e
 Shaping the future together
 The two specialists have taken the opportunity of being a part of this trusting cooperation to look to the future together. One particular project of note involves combining the ITSM product interfaces from the Serviceware portfolio with Keepit’s backup solution. This should enable customers to hand over their data recovery requirements even more easily via the user helpdesk service portal.
 Joint, industry-specific campaigns and approaches are also planned to tap into new market segments. With these words, Keepit’s Michael Heuer sums up the fruitful cooperation and looks forward to a promising future with Serviceware.
-We are very satisfied with the professional and goal-oriented cooperation with Serviceware. Our joint customers benefit from the strong synergies and can continue to rely on the highest quality of service and data security in the future.
 Michael Heuer,
 VP Central Europe (DACH) at Keepit
 
@@ -425,8 +412,8 @@ VP Central Europe (DACH) at Keepit
 
 Source URL: https://www.keepit.com/partners/partners-stories/upheads/
 Content type: Web page
-Last modified: 2024-03-27T23:59:21+01:00
-Retrieved: 2026-08-02
+Last modified: 2026-04-23T16:13:14+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -434,7 +421,6 @@ Upheads Chooses Keepit for Their Partner-Driven Strategy
 World-Class Addition to Upheads’ Portfolio
 Upheads previously relied on an on-premises backup solution, which according to Upheads CTO Henning Malmin, was both cumbersome and expensive – and not scalable in any way.
 The hardware’s limited lifetime meant recurring maintenance and licensing costs; moving data from one storage to another was not flexible. Altogether, this was the reasoning behind why Upheads looked towards Keepit.
-With Keepit, supporting our global clients 
 has become an easy task.
 Henning Malmin
 CTO of Upheads
@@ -442,13 +428,11 @@ With Keepit’s cloud SaaS backup for Microsoft 365, Upheads can provide their c
 Security Bundle Works!
 Upheads sells Keepit’s backup and recovery service as part of their Security Employee Bundle, which includes Microsoft 365, secure backup and storage, service desk, antivirus, and additional services, making it a very attractive offering for their clients.
 Adding Keepit—including the unlimited data retention offering—to the Security Employee Bundle is the biggest added value for Upheads, and they offer it to all existing and new customers.
-Our clients pay one single fee for this service bundle, allowing them to focus on their business instead of cumbersome admin tasks.
 Henning Malmin
 CTO of Upheads
 Looking Ahead: One Partnership to Cover All SaaS Cloud Solutions
 Although Upheads is a Microsoft-driven company, they are seeing an increasing interest for consultancy services that cover additional SaaS applications, like Google Workspace. Since Keepit provides data protection of all major SaaS applications, including Salesforce, Dynamics 365, and more importantly Google Workspace, this creates new possibilities for Upheads by ensuring their security bundle meets market needs at all times.
 Upheads is one of Norway’s largest IT consulting company delivering managed IT services to small and medium businesses. With 20+ years of IT experience, Upheads provides attentive and world-class services to over 2000 customers worldwide all while remaining on the frontline when it comes to local legislation and security requirements.
-We don’t compete with Keepit, we succeed together. An equal partnership was the goal from the very beginning.
 Henning Malmin
 CTO of Upheads
 

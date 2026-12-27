@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/customers/lauda/
 Content type: Web page
-Last modified: 2025-11-28T13:20:47+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-05-07T20:29:06+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -10,13 +10,11 @@ LAUDA, a German temperature equipment and systems company, was in search of a re
 Reliability and compliance as key differentiators
 “Keepit impressed us with its ease of use, reliable data backup, and fast recovery options. We also appreciated the independent data storage outside the Microsoft infrastructure and compliance with the European General Data Protection Regulation (GDPR),” says Jürgen Irmer, Manager IT-Infrastructure at LAUDA Dr. R. Wobser GmbH & Co KG. LAUDA.
 Data backup and recovery are integral to compliance. European born and operated, Keepit specializes in backup management and disaster recovery and prioritizes compliance by designing services to make complying with regulations like GDPR and NIS2 easier for customers. Keepit runs its own data centers in seven regions, ensuring data sovereignty.
-Keepit impressed us with its ease of use, reliable data backup, and fast recovery options.
 – Jürgen Irmer, 
 Manager IT-Infrastructure at LAUDA
 Fast and granular recovery combined with a user-friendly interface
 Keepit was able to offer LAUDA with a platform that included all the features they needed, including comprehensive daily backups, fast and granular restore options, a user-friendly interface, comprehensive search functions, and detailed audit logs.
 The Keepit platform requires no training and ensures every step is easy for the end user from setup to continuous monitoring
-Keepit ensures that we can quickly restore Entra ID access in the event of an emergency.
 – Jürgen Irmer, 
 Manager IT-Infrastructure at LAUDA
 Securing Microsoft Entra ID was paramount

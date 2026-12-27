@@ -1,0 +1,280 @@
+Source URL: https://lp.keepit.com/hubfs/Administration/Keepit_USA_Inc_Business_Associate_Agreement.pdf
+Content type: PDF document
+Title: unknown
+Pages: 4
+Retrieved: 2026-12-27
+
+============================================================
+
+September 2026 
+ 
+ 
+BUSINESS ASSOCIATE AGREEMENT 
+Last updated September 2026 
+ 
+This Business Associate Agreement (this “Agreement”) by and between Customer (as specified in the applicable Order 
+Form) (“Covered Entity”) and between Keepit USA INC. (“Business Associate”), is entered into on the date of acceptance 
+of the Terms of Service (“Effective Date”), for the purposes of complying with the Health Insurance Portability and 
+Accountability Act of 1996 and regulations promulgated thereunder (“HIPAA”) and the security provisions of the American 
+Recovery and Reinvestment Act of 2009, also known as the Health Information Technology for Economic and Clinical Health 
+Act (the “HITECH Act”). 
+ 
+WITNESSETH 
+ 
+WHEREAS, Covered Entity is a covered entity as such term is defined under HIPAA and as such is required to comply with the 
+requirements thereof regarding the confidentiality and privacy of Protected Health Information; and 
+WHEREAS, Covered Entity has entered or may enter into the Terms of Service or other agreement (s) with Business Associate 
+(collectively, “Service Agreement”) for access and use Business Associate’s cloud backup services, pursuant to which 
+Business Associate may receive Protected Health Information for or on behalf of Covered Entity; and 
+WHEREAS, by providing services pursuant to the Service Agreement and receiving Protected Health Information for or on behalf 
+of Covered Entity, Business Associate shall become a business associate of Covered Entity, as such term is defined under 
+HIPAA, and will therefore have obligations regarding the confidentiality and privacy of Protected Health Information that 
+Business Associate receives from or on behalf of, Covered Entity. 
+NOW THEREFORE, in consideration of the mutual covenants, promises, and agreements contained herein, the parties hereto 
+agree as follows: 
+1. 
+DEFINITIONS 
+1.1. 
+For the purposes of this Agreement, capitalized terms shall have the meanings ascribed to them below.  All 
+capitalized terms used but not otherwise defined herein will have the meaning ascribed to them by HIPAA. 
+1.1.1. 
+“Protected Health Information” or “PHI” is any information, whether oral or recorded in any form or medium that is 
+created, received, maintained, or transmitted by Business Associate for or on behalf of Covered Entity, that 
+identifies an individual or might reasonably be used to identify an individual and relates to: (i) the individual’s past, 
+present or future physical or mental health; (ii) the provision of health care to the individual; or (iii) the past, present 
+or future payment for health care. 
+1.1.2. 
+“Secretary” shall refer to the Secretary of the U.S. Department of Health and Human Services. 
+1.1.3. 
+“Unsecured PHI” shall mean PHI that is not rendered unusable, unreadable, or indecipherable to unauthorized 
+individuals through the use of a technology or methodology specified by the Secretary (e.g., encryption).  This 
+definition applies to both hard copy PHI and electronic PHI. 
+2. 
+OBLIGATIONS OF BUSINESS ASSOCIATE 
+2.1. 
+General Compliance with Law  
+2.1.1. 
+Business Associate represents and warrants that it, its agents and its subcontractors:  (i) shall use or disclose PHI 
+only in connection with fulfilling its duties and obligations under this Agreement and the Service Agreement; (ii) shall 
+not use or disclose PHI other than as permitted or required by this Agreement or required by law; (iii) shall not use 
+or disclose PHI in any manner that violates applicable federal and state laws or would violate such laws if used or 
+disclosed in such manner by Covered Entity; and (iv) shall only use and disclose the minimum necessary PHI for its 
+specific purposes. 
+2.2. 
+Use and Disclosure of Protected Health Information  
+2.2.1. 
+Subject to the restrictions set forth throughout this Agreement, Business Associate may use PHI received from 
+Covered Entity if necessary for (i) the proper management and administration of Business Associates; or (ii) to carry 
+out the legal responsibilities of Business Associate. 
+2.2.2. 
+Subject to the restrictions set forth throughout this Agreement, Business Associate may disclose PHI for the proper 
+management and administration of Business Associates, provided that: (i) disclosures are required by law, or (ii) 
+Business Associate obtains reasonable assurances from the person or entity to whom the information is disclosed 
+that it will remain confidential and used or further disclosed only as Required by Law or for the purpose for which it
+
+September 2026 
+Page 2 of 4 
+ 
+was disclosed to the person or entity, and the person or entity notifies the Business Associate of any instances of 
+which it is aware in which the confidentiality of the information has been breached. 
+2.2.3. 
+Business Associate acknowledges that, as between Business Associate and Covered Entity, all PHI shall be and 
+remain the sole property of Covered Entity, including any and all forms thereof developed by Business Associate in 
+the course of its fulfillment of its obligations pursuant to the Agreement and Service Agreement.  
+2.3. 
+Covered Entity Obligations 
+2.3.1. 
+To the extent that Business Associate is to carry out any of Covered Entity’s obligations that are regulated by 
+HIPAA, Business Associate shall comply with the HIPAA requirements that apply to the Covered Entity in the 
+performance of such obligation. 
+2.4. 
+Safeguards 
+2.4.1. 
+Business Associate shall employ appropriate administrative, technical and physical safeguards, consistent with the 
+size and complexity of Business Associate’s operations, to protect the confidentiality of PHI and to prevent the use 
+or disclosure of PHI in any manner inconsistent with the terms of this Agreement.  Business Associate shall comply, 
+where applicable, with Subpart C of 45 C.F.R. Part 164 with respect to electronic PHI to prevent use or disclosure 
+of such electronic PHI other than as provided for by this Agreement. 
+2.5. 
+Availability of Books and Records  
+2.5.1. 
+Business Associate shall permit the Secretary and other regulatory authorities to audit Business Associate’s internal 
+practices, books and records at reasonable times as they pertain to the use and disclosure of PHI in order to ensure 
+that Covered Entity and/or Business Associate is in compliance with the requirements of HIPAA. 
+2.6. 
+Individuals’ Rights to Their PHI 
+2.6.1. 
+Access to Information. Given the nature of Business Associate’s services and given that Covered Entity has 
+access to all Covered Entity PHI maintained by Business Associate, Covered Entity is solely responsible for 
+responding to a request by an Individual for access to PHI pursuant to 45 CFR Section 164.524. In the event that 
+any Individual requests access to PHI directly from Business Associate, Business Associate shall forward such 
+request to Covered Entity within ten (10) business days. Covered Entity will be responsible for making all 
+determinations regarding the grant or denial of an Individual’s request for PHI and Business Associate will make no 
+such determinations.  Except as Required by Law, only Covered Entity will be responsible for releasing PHI to an 
+Individual pursuant to such a request.  Any denial of access to PHI determined by Covered Entity pursuant to 45 
+CFR Section 164.524, and conveyed to Business Associate by Covered Entity, shall be the responsibility of 
+Covered Entity, including resolution or reporting of all appeals and/or complaints arising from denials. 
+2.6.2. 
+Amendment of Information. Given the nature of Business Associate’s services and given that Covered Entity has 
+access to all Covered Entity PHI maintained by Business Associate, Covered Entity is solely responsible for 
+responding to a request by an Individual for an amendment to PHI. In the event that any Individual requests 
+amendment of PHI directly from Business Associate, Business Associate shall forward such request to Covered 
+Entity within ten (10) business days. Covered Entity will be responsible for making all determinations regarding the 
+grant or denial of an Individual’s request for an amendment to PHI and Business Associate will make no such 
+determinations.  Any denial of amendment to PHI determined by Covered Entity pursuant to 45 CFR Section 
+164.526, and conveyed to Business Associate by Covered Entity, shall be the responsibility of Covered Entity, 
+including resolution or reporting of all appeals and/or complaints arising from denials. Covered Entity is solely 
+responsible for amending an individual’s PHI through Business Associate’s services.  
+2.6.3. 
+Accounting of Disclosures. In order to allow Covered Entity to respond to a request by an Individual for an 
+accounting pursuant to 45 CFR Section 164.528, Business Associate shall, within ten (10) business days of a 
+written request by Covered Entity for an accounting of disclosures of PHI about an Individual, make available to 
+Covered Entity such PHI.  At a minimum, Business Associate shall provide Covered Entity with the following 
+information: (a) the date of the disclosure; (b) the name of the entity or person who received the PHI, and if known, 
+the address of such entity or person; (c) a brief description of the PHI disclosed (if known); and (d) a brief statement 
+of the purpose of such disclosure. In the event that any Individual requests an accounting of disclosures of PHI 
+directly from Business Associate, Business Associate shall forward such request to Covered Entity within ten (10) 
+business days. Covered Entity will be responsible for preparing and delivering an accounting to Individual. Business 
+Associate shall implement an appropriate record keeping process to enable it to comply with the requirements of 
+this Agreement. 
+2.6.4. 
+Disclosure to Subcontractors and Agents. Subject to the restrictions set forth in this provision, Business 
+Associate may use subcontractors and agents to fulfill its obligations under this Agreement.  Business Associate
+
+September 2026 
+Page 3 of 4 
+ 
+shall obtain and maintain a written agreement with each subcontractor or agent that has or will have access to PHI, 
+which is received from, or created or received by, Business Associate for or on behalf of Covered Entity, pursuant 
+to which such subcontractor and agent agrees to be bound by the same or substantially similar restrictions, terms, 
+and conditions that apply to Business Associate under this Agreement with respect to such PHI. 
+2.6.5. 
+Reporting Obligations.  
+2.6.5.1. In the event of a Breach of any Unsecured PHI that Business Associate accesses, maintains, retains, modifies, 
+records, or otherwise holds or uses on behalf of Covered Entity, Business Associate shall report such Breach to 
+Covered Entity as soon as practicable without unreasonable delay following discovery of the Breach, but in no 
+event later than five (5) business days after the date the Breach is discovered.  Notice of a Breach shall include, to 
+the extent such information is available to Business Associate: (i) the date of the Breach, if known, and the date of 
+discovery of the Breach; (ii) the scope of the Breach; and (iii) the Business Associate’s response to the Breach. 
+Given the nature of Business Associate’s services, Business Associate cannot provide the identification of 
+individuals PHI that may have been the subject of a Breach.  
+2.6.5.2. In the event of a use or disclosure of PHI that is improper under this Agreement but does not constitute a Breach, 
+Business Associate shall report such use or disclosure to Covered Entity within ten (10) business days after the 
+date on which Business Associate becomes aware of such use or disclosure. 
+2.6.5.3. In the event of any successful Security Incident, Business Associate shall report such Security Incident in writing to 
+Covered Entity within ten (10) business days of the date on which Business Associate becomes aware of such 
+Security Incident.  The parties acknowledge that unsuccessful Security Incidents that occur within the normal 
+course of business shall not be further reported pursuant to this Agreement. Such unsuccessful Security Incidents 
+include, but are not limited to, port scans or “pings,” and unsuccessful log-on attempts, broadcast attacks on 
+Business Associate’s firewall, denials of service or any combination thereof if such incidents are detected and 
+neutralized by Business Associate’s anti-virus and other defensive software and not allowed past Business 
+Associate’s firewall. 
+2.6.5.4. Business Associate will identify and respond internally to any suspected or known Breach of any Unsecured PHI, 
+Security Incident or other improper use or disclosure of PHI, and will mitigate, to the extent practicable, their harmful 
+effects, document their outcomes, and provide documentation of any successful Security Incident and Breach of 
+any Unsecured PHI to Covered Entity upon request. 
+3. 
+OBLIGATIONS OF COVERED ENTITY 
+3.1. 
+Permissible Requests 
+3.1.1. 
+Covered Entity shall not request Business Associate to use or disclose PHI in any manner that would violate 
+applicable federal and state laws if such use or disclosure were made by Covered Entity.  
+3.2. 
+Notifications 
+3.2.1. 
+Covered Entity shall notify Business Associate of any limitation in any applicable notice of privacy practices in 
+accordance with 45 CFR Section 164.520, to the extent that such limitation may affect Business Associate’s use or 
+disclosure of PHI. 
+3.2.2. 
+Covered Entity shall notify Business Associate of any changes in, or revocation of, permission by individual to use 
+or disclose PHI, to the extent that such changes may affect Business Associate’s use or disclosure of PHI. 
+3.2.3. 
+Covered Entity shall notify Business Associate of any restriction to the use or disclosure of PHI that Covered Entity 
+has agreed to in accordance with 45 CFR Section 164.522, to the extent that such restriction may affect Business 
+Associate’s use or disclosure of PHI. 
+4. 
+TERM AND TERMINATION 
+4.1. 
+General Term and Termination   
+4.1.1. 
+This Agreement shall become effective on the Effective Date set forth above and shall terminate upon the 
+termination or expiration of the Service Agreement and when all PHI provided by either party to the other or created 
+or received by Business Associate on behalf of Covered Entity is, in accordance with this Section, destroyed or 
+returned to Covered Entity. 
+4.2. 
+Material Breach   
+4.2.1. 
+Where either party materially breaches any of its obligations under the Agreement and the breach cannot 
+reasonably be remedied within thirty (30) days, the parties shall, in good faith, discuss the possibilities and the time 
+frame for when such remedy can be completed. However, if the parties cannot agree, the party not in breach shall 
+be entitled to terminate this Agreement and the portion(s) of the Service Agreement affected by the breach with 
+immediate effect upon written notice to the other party if the party in breach has not rectified the breach within forty-
+
+September 2026 
+Page 4 of 4 
+ 
+five (45) days after being notified of the breach in writing. The notice shall state the nature of the breach and any 
+claim for compensation.  
+4.3. 
+Return or Destruction of PHI  
+4.3.1. 
+Upon termination of expiry of the Service Agreement or this Agreement, the Business Associate shall at the choice 
+of the Covered Entity either: (i) return all backup data, including PHI, processed under the Service Agreement and 
+this Agreement and any copies thereof to the Covered Entity, in which case the Business Associate shall be entitled 
+to an hourly fee of USD 150 for the work performed or (ii) delete/destroy all backup data, including PHI, processed 
+under the Service Agreement and this Agreement and certify to the Covered Entity that this has been done, 
+including for avoidance of doubt, delete/destroy such backup data from any computer, server, and/or any other 
+storage device or media.  
+4.3.2. 
+Notwithstanding the abovementioned, the Business Associate will retain all backup data, including PHI, processed 
+under the Service Agreement and this Agreement for 30 days after the deletion of the Covered Entity’s account or 
+termination thereof. This ’deletion retention period’ will ensure that the Covered Entity’s access to its backup data, 
+including PHI, can be re-established after any conceivable targeted attack against the Covered Entity’s primary data 
+and backup data. After expiration of the ‘deletion retention’ period, Business Associate will delete/destroy all 
+records of the backup data, including PHI, without undue delay. 
+5. 
+MISCELLANEOUS 
+5.1. 
+Amendment   
+5.1.1. 
+If any of the regulations promulgated under HIPAA or the HITECH Act are amended or interpreted in a manner that 
+renders this Agreement inconsistent therewith, the parties shall amend this Agreement to the extent necessary to 
+comply with such amendments or interpretations. 
+5.2. 
+Interpretation 
+5.2.1. 
+Any ambiguity in this Agreement shall be resolved to permit the parties to comply with HIPAA and the HITECH Act. 
+5.3. 
+Conflicting Terms  
+5.3.1. 
+In the event that any terms of this Agreement conflict with any terms of the Service Agreement, the terms of this 
+Agreement shall govern and control. 
+5.4. 
+Notices   
+5.4.1. 
+Any notice or other communication required or permitted under this Agreement, the Service Agreement and 
+intended to have legal effect must be given in writing to the other Party at the e-mail address set forth below. Each 
+party may change its contact information from time to time upon written notice to the other party. Notices shall be 
+deemed given upon receipt.  
+If to Covered Entity: 
+Entity: Customer (as specified in the applicable Order 
+Form) 
+Att.: Entered and kept up to date by the Customer 
+within the Services 
+E-Mail: Entered and kept up to date by the Customer 
+within the Services 
+If to Business Associate: 
+Keepit USA Inc.  
+Att.: Compliance Team 
+E-Mail: dpo@keepit.com  
+ 
+ 
+5.5. 
+Severability   
+ 
+5.5.1. 
+If any provision of the Agreement is held to be invalid or unenforceable, the valid or enforceable portion thereof and 
+the remaining provisions of the Agreement will remain in full force and effect. The parties to the Agreement are 
+independent contractors, and no agency, partnership, franchise, joint venture or employee-employer relationship is 
+intended or created by the Agreement.

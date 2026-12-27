@@ -1,7 +1,7 @@
 Source URL: https://www.keepit.com/partners/partners-stories/serviceware/
 Content type: Web page
-Last modified: 2024-03-27T23:37:47+01:00
-Retrieved: 2026-07-21
+Last modified: 2026-04-23T16:20:57+02:00
+Retrieved: 2026-12-27
 
 ============================================================
 
@@ -12,7 +12,6 @@ Only those who know the needs and problems of their customers can provide them w
 In the realm of sales, the customer’s needs come first. The more aligned a company’s sales strategy is with its customers’ needs, the better the sales results are likely to be.
 For this reason, large IT companies and IT service specialists must maintain a balanced product and service portfolio that includes the right solution for every customer request.
 There are, however, fundamental requirements, like business continuity management, that all companies have to address, since reliable backup is a key element in this area.
-As an important part of our data management concepts, Keepit fits perfectly into our managed backup service. The simple implementation, usability and reliability of the solution are unparalleled in the market.
 Lars Linden,
 Sales Director of Serviceware Infrastructure, Data Management, Cybersecurity and Digital Experience
 How Keepit and Serviceware identified their synergies
@@ -30,7 +29,6 @@ Such an emergency plan not only helps to take the right steps promptly in this -
 Unfortunately, customers still underestimate the risk of losing data within a SaaS application and neglect their responsibility as owners of the data.
 “Many companies are not aware that the responsibility for their data in the cloud lies with themselves. Those responsible for security rely completely on the cloud provider - a fatal error,” says Michael Heuer, VP Central Europe (DACH) at Keepit, and adds: “After a migration of company data to the cloud, you often have even less control than before.”
 Therefore, the essential, expert advice of the Serviceware consultants makes the decisive difference for the joint customers - and often saves them from the existential risks of a cyberattack.
-Many companies are not aware that the responsibility for their data in the cloud lies with themselves. Those responsible for security rely completely on the cloud provider - a fatal error, (...) After a migration of company data to the cloud, you often have even less control than before.
 Michael Heuer,
 VP Central Europe (DACH) at Keepit
 The right chemistry
@@ -39,6 +37,5 @@ The dedicated product managers are in regular contact with each other and thus e
 Shaping the future together
 The two specialists have taken the opportunity of being a part of this trusting cooperation to look to the future together. One particular project of note involves combining the ITSM product interfaces from the Serviceware portfolio with Keepit’s backup solution. This should enable customers to hand over their data recovery requirements even more easily via the user helpdesk service portal.
 Joint, industry-specific campaigns and approaches are also planned to tap into new market segments. With these words, Keepit’s Michael Heuer sums up the fruitful cooperation and looks forward to a promising future with Serviceware.
-We are very satisfied with the professional and goal-oriented cooperation with Serviceware. Our joint customers benefit from the strong synergies and can continue to rely on the highest quality of service and data security in the future.
 Michael Heuer,
 VP Central Europe (DACH) at Keepit
